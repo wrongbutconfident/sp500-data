@@ -250,10 +250,10 @@ def write_report(res, out_dir=None) -> Path:
     settings = {k: getattr(strat, k) for k in ("name", "start", "end", "cash", "schedule", "schedule_when", "entry_lag", "fill",
                                                "cost_bps", "slippage_bps", "cash_rate", "benchmark", "universe", "min_history",
                                                "min_dollar_volume", "sell_if_not_eligible") if not callable(getattr(strat, k))}
-    (out / "summary.json").write_text(json.dumps(dict(settings=settings, params=strat.params, stats=clean), indent=2, default=str))
-    (out / "summary.txt").write_text(summary_text(res))
+    (out / "summary.json").write_text(json.dumps(dict(settings=settings, params=strat.params, stats=clean), indent=2, default=str), encoding="utf-8")
+    (out / "summary.txt").write_text(summary_text(res), encoding="utf-8")
     if res.log:
-        (out / "log.txt").write_text("\n".join(f"{d.date()}  {m}" for d, m in res.log))
+        (out / "log.txt").write_text("\n".join(f"{d.date()}  {m}" for d, m in res.log), encoding="utf-8")
 
     # ---- html -------------------------------------------------------------
     def card(label, val, sub=""):
@@ -322,5 +322,5 @@ pre.code{{background:#171a21;border:1px solid #262a33;border-radius:8px;padding:
 <h2>Files</h2><div class=note>equity.csv · trades.csv · round_trips.csv · holdings.csv · yearly.csv · summary.json in <span class=mono>{out}</span></div>
 <div class=note style="margin-top:20px">All figures pre-tax. Fills at {strat.fill} {strat.entry_lag} trading day(s) after the signal, {strat.cost_bps:g} bps per side. Book marked daily on dividend- and split-adjusted total returns. Point-in-time S&amp;P 500 membership; no-trade days skipped; delistings closed at the last real trade.</div>
 </body></html>"""
-    (out / "report.html").write_text(html)
+    (out / "report.html").write_text(html, encoding="utf-8")
     return out / "report.html"

@@ -316,7 +316,10 @@ class Strategy:
     universe: str | list = "sp500"                  # "sp500" | "etfs" | "all" | [tickers]
     min_history: int = 0                            # days of prices required before eligible
     min_dollar_volume: float = 0.0                  # 63-day median $ volume floor
+    min_trade_value: float = 1.0
+    min_trade_bps: float = 5.0
     sell_if_not_eligible: bool = False              # auto-sell names that drop out of the universe
+    sell_if_not_member: bool = False
     buy_order_ttl: int = 5                          # days an unfilled buy is retried before it is dropped
 
     def __init__(self, **overrides):
@@ -394,6 +397,8 @@ class Strategy:
         # sells first so cash is available for buys
         order = sorted(targets.items(), key=lambda kv: kv[1])
         for t, w in order:
+            if w == 0 and t not in pf.positions:
+                continue
             j = m.tidx.get(t)
             if j is None:
                 continue
@@ -402,7 +407,12 @@ class Strategy:
                 continue
             cur_w = pf.weight(t)
             delta = w * total - cur_w * total
-            if abs(delta) < max(1.0, 0.0005 * total):   # ignore dust (< 5 bps)
+            min_trade = max(
+                self.min_trade_value,
+                self.min_trade_bps * total / 10000
+            )
+
+            if w != 0 and abs(delta) <= max(1e-8, min_trade):
                 continue
             side = 1 if delta > 0 else -1
             px = self._fill_price(i, t, side)
@@ -413,6 +423,8 @@ class Strategy:
                 delta = max(pf.cash - 1.0, 0.0)
                 if delta <= 0:
                     continue
+            if w == 0:
+                delta = -pf.positions[t].shares * px
             shares = delta / px
             fee = abs(delta) * cost_rate
             pf.cash -= delta + fee
@@ -481,6 +493,11 @@ class Strategy:
             # 2. fills due today (+ retries)
             todo = dict(carry)
             todo.update(pending.pop(i, {}))
+            if self.sell_if_not_member:
+                todo = {
+                    t: w for t, w in todo.items()
+                    if w == 0 or m.member[i, m.tidx[t]]
+                }
             if todo:
                 left = self._execute(i, todo)
                 carry = {}
@@ -501,20 +518,43 @@ class Strategy:
                                                weights=self.portfolio.weights.round(4).to_dict(),
                                                invested=round(self.portfolio.invested, 4)))
             self.on_day(ctx)
+            
+            # Scheduled or strategy-generated full target book.
             if ctx.orders is not None:
                 tgt = dict(ctx.orders)
+
                 if self.sell_if_not_eligible:
-                    elig = set(ctx.universe)
-                    tgt.update({t: 0.0 for t in self.portfolio.positions if t not in elig and t not in tgt})
-                # names we hold but are not in the full target book are sold
+                    eligible = set(ctx.universe)
+
+                    for t in self.portfolio.positions:
+                        if t not in eligible and t not in tgt:
+                            tgt[t] = 0.0
+
+                # Positions omitted from a full target book
+                # are intended to be liquidated.
                 for t in self.portfolio.positions:
                     tgt.setdefault(t, 0.0)
-                if self.entry_lag <= 0:                       # fill at today's close
+            else:
+                # No rebalance requested.
+                tgt = {}
+
+            # Independent daily index-membership check.
+            if self.sell_if_not_member:
+                for t in self.portfolio.positions:
+                    if not ctx.in_index(t):
+                        tgt[t] = 0.0
+
+            # Execute or schedule only the requested orders.
+            if tgt:
+                if self.entry_lag <= 0:
                     left = self._execute(i, tgt)
                     carry.update(left)
-                    equity_now = self.portfolio.mark(i)
+                    self.portfolio.mark(i)
                 else:
-                    pending.setdefault(i + self.entry_lag, {}).update(tgt)
+                    pending.setdefault(
+                        i + self.entry_lag, {}
+                    ).update(tgt)
+
             equity[k] = self.portfolio.value
             cash_s[k] = self.portfolio.cash
             if verbose and k % 1000 == 0:
