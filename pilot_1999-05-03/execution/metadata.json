@@ -20,5 +20,26 @@
     "Alcoa": "not run",
     "Union Pacific Resources Group": "not run",
     "Perkin-Elmer": "not run"
+  },
+  "prompt_deviation": {
+    "observed": "Initial API prompt omitted the full refined definitions, clarifications, and general assessment rules. The output consequently stated that the criteria were undefined.",
+    "resolution": "Added researcher_prompt_template.md with the complete definitions, clarifications, rules, and output requirements verbatim. Existing Dayton Hudson raw response and incomplete attempt remain unchanged."
+  },
+  "user_reported_observed_expenditure": {
+    "api_usd": 0.05,
+    "subscription_credits": 1
+  },
+  "proposed_remaining_execution": {
+    "researchers": 4,
+    "model": "gpt-6-luna",
+    "reasoning_effort": "high",
+    "max_output_tokens": 6000,
+    "max_tool_calls": 2,
+    "sequential": true,
+    "retries": 0,
+    "prompt": "researcher_prompt_template.md with company/CIK substitutions",
+    "estimated_api_usd": 0.2,
+    "execution_started": false,
+    "note": "Estimate based on user-reported $0.05 pilot cost; tool search-content tokens are not hard-capped, so this is not a guaranteed dollar ceiling."
   }
 }
