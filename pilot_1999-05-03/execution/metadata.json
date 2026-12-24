@@ -1,0 +1,24 @@
+{
+  "model_id": "gpt-6-luna",
+  "availability_verified": true,
+  "reasoning_effort": "high",
+  "model_detail_endpoint": "https://api.openai.com/v1/models/gpt-6-luna",
+  "pricing_source": "https://developers.openai.com/api/docs/pricing.md",
+  "research_tool": "web_search_preview",
+  "research_tool_availability_verified_by_completed_response": true,
+  "pilot_status": "one_completed_company; four unrun",
+  "api_spend_usd_estimate": {
+    "lower": 0.0366,
+    "upper": 0.0666,
+    "basis": "token-rate calculation plus up to three unpreserved web search calls on incomplete first attempt; not billing-ledger data"
+  },
+  "subscription_credits_consumption": "not observable",
+  "portfolio_eligibility_formula": "Essential == Yes AND Durable Compounding == Yes AND (Inelastic Demand == Yes OR Adverse == Yes OR Scarcity == Yes)",
+  "companies": {
+    "Dayton Hudson": "completed; not eligible",
+    "Kansas City Southern Industries": "not run",
+    "Alcoa": "not run",
+    "Union Pacific Resources Group": "not run",
+    "Perkin-Elmer": "not run"
+  }
+}

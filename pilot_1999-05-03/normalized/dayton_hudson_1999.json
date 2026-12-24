@@ -1,0 +1,93 @@
+{
+  "company": "Dayton Hudson Corporation",
+  "cik": "27419",
+  "assessment_year": 1999,
+  "cutoff": "Immediately before 1999-05-03; evidence published on or before 1999-05-02 only.",
+  "segments": [
+    {
+      "name": "Target",
+      "share": "About 75% of fiscal 1998 revenue",
+      "description": "Upscale discount retail chain; the corporation\u2019s primary growth and profit driver."
+    },
+    {
+      "name": "Mervyn\u2019s",
+      "share": "About 13% of fiscal 1998 revenue",
+      "description": "Middle-market promotional department stores."
+    },
+    {
+      "name": "Department Store Division",
+      "share": "Together with Mervyn\u2019s, about 25% of revenue and profit",
+      "description": "Dayton\u2019s, Hudson\u2019s, and Marshall Field\u2019s traditional department stores."
+    },
+    {
+      "name": "Other and guest credit",
+      "share": "Associated Merchandising Corporation and Rivertown Trading together contributed about 1% of 1998 revenue; guest credit supported retail operations.",
+      "description": "Sourcing and direct-marketing capabilities, plus credit-card and related finance-charge activity."
+    }
+  ],
+  "judgments": [
+    {
+      "criterion": "Essential",
+      "value": "No",
+      "rationale": "The core is broad general-merchandise retail, including discretionary apparel and home goods, rather than an essential service; some everyday necessities do not make demand for the overall business essential. ([media.corporate-ir.net](https://media.corporate-ir.net/media_files/NYS/dh/98an/dhc_ar_1998.pdf?utm_source=openai#page=28))"
+    },
+    {
+      "criterion": "Durable Compounding",
+      "value": "Yes",
+      "rationale": "As of the cutoff, results showed a plausible reinvestment engine: fiscal 1998 revenue was $30.951 billion, net earnings $935 million, and operating cash flow $1.862 billion; Target added 55 net stores. This case rests mainly on Target and is not proof that the pace would persist. ([media.corporate-ir.net](https://media.corporate-ir.net/media_files/NYS/dh/98an/dhc_ar_1998.pdf?utm_source=openai#page=3))"
+    },
+    {
+      "criterion": "Inelastic Demand",
+      "value": "No",
+      "rationale": "Retail demand was exposed to consumer spending, seasonality, and weather; a contemporaneous report noted that holiday weeks generated about one-quarter of retailers\u2019 annual sales. ([latimes.com](https://www.latimes.com/archives/la-xpm-1998-oct-14-fi-32236-story.html?utm_source=openai))"
+    },
+    {
+      "criterion": "Adverse",
+      "value": "No",
+      "rationale": "The filings describe retail and guest-credit businesses, not a material business that earns from recurring harmful events or adverse conditions. Discount positioning might offer resilience in some downturns, but the available evidence does not establish material benefit from them. ([media.corporate-ir.net](https://media.corporate-ir.net/media_files/NYS/dh/98an/dhc_ar_1998.pdf?utm_source=openai#page=28))"
+    },
+    {
+      "criterion": "Scarcity",
+      "value": "Yes",
+      "rationale": "Primarily at Target: its differentiated brand, national store base, scale, and integrated guest-credit and sourcing capabilities were meaningful assets that would take time and investment to reproduce. The evidence supports a relative advantage, not a monopoly or insurmountable moat. ([media.corporate-ir.net](https://media.corporate-ir.net/media_files/NYS/dh/98an/dhc_ar_1998.pdf?utm_source=openai#page=4))"
+    },
+    {
+      "criterion": "Innovative",
+      "value": "No",
+      "rationale": "The company pursued internet retailing, direct marketing, sourcing, and store initiatives, but the pre-cutoff record does not establish a sustained stream of commercially valuable innovation; the acquired support businesses were small. ([media.corporate-ir.net](https://media.corporate-ir.net/media_files/NYS/dh/98an/dhc_ar_1998.pdf?utm_source=openai#page=4))"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Dayton Hudson Corporation, Form 10-K for fiscal year ended 1999-01-30 (filed 1999-04-12)",
+      "url": "https://www.sec.gov/Archives/edgar/data/27419/000104746999014435/0001047469-99-014435-index.htm",
+      "publication_date": "1999-04-12",
+      "citation": "([sec.gov](https://www.sec.gov/Archives/edgar/data/27419/000104746999014435/0001047469-99-014435-index.htm?utm_source=openai))"
+    },
+    {
+      "title": "Dayton Hudson Corporation, Annual Report 1998",
+      "url": "https://media.corporate-ir.net/media_files/NYS/dh/98an/dhc_ar_1998.pdf",
+      "publication_date": "1999; included with the 1999-04-12 Form 10-K",
+      "citation": "([media.corporate-ir.net](https://media.corporate-ir.net/media_files/NYS/dh/98an/dhc_ar_1998.pdf?utm_source=openai#page=1))"
+    },
+    {
+      "title": "Clock Is Ticking on Lackluster Mervyn\u2019s, Los Angeles Times",
+      "url": "https://www.latimes.com/archives/la-xpm-1998-oct-14-fi-32236-story.html",
+      "publication_date": "1998-10-14",
+      "citation": "([latimes.com](https://www.latimes.com/archives/la-xpm-1998-oct-14-fi-32236-story.html?utm_source=openai))"
+    },
+    {
+      "title": "Home Depot, Dayton Hudson Report Gains, Los Angeles Times",
+      "url": "https://www.latimes.com/archives/la-xpm-1998-nov-18-fi-44008-story.html",
+      "publication_date": "1998-11-18",
+      "citation": "([latimes.com](https://www.latimes.com/archives/la-xpm-1998-nov-18-fi-44008-story.html?utm_source=openai))"
+    }
+  ],
+  "limitations": [
+    "This is a qualitative, company-wide screen; the criteria are not defined in the request, so judgments use their ordinary business/investment sense.",
+    "The 10-K and annual report are company disclosures; reported strategic strengths are not independent proof of competitive advantage.",
+    "The assessment excludes subsequent information and does not assess valuation, expected stock returns, or whether results persisted."
+  ],
+  "portfolio_eligible": false,
+  "normalization_note": "Judgments transcribed from the completed independent API researcher output without changing classifications."
+}

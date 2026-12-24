@@ -1,0 +1,22 @@
+{
+  "response_id": "resp_0903c63065b6934d016b2d792e076487d198c1258b809fb0d2",
+  "model": "gpt-6-luna",
+  "reasoning_effort": "high",
+  "status": "incomplete",
+  "configuration": {
+    "max_output_tokens": 1400,
+    "max_tool_calls": 3,
+    "store": false
+  },
+  "usage": {
+    "input_tokens": 22527,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": 4597,
+    "output_tokens": 1349,
+    "reasoning_tokens": 1349,
+    "total_tokens": 23876
+  },
+  "elapsed_seconds": 19.22,
+  "failure": "Output budget was exhausted by reasoning tokens before a final message was emitted. This response did not provide usable company classifications.",
+  "preservation_note": "The API response had store=false and was not saved locally before the corrected Dayton Hudson request replaced the local capture. This file preserves the observed metadata; the original response body is unavailable."
+}
