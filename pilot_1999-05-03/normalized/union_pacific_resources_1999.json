@@ -1,0 +1,53 @@
+{
+  "historical_company_name": "Union Pacific Resources Group Inc.",
+  "cik": "0000949061",
+  "assessment_year": 1999,
+  "information_cutoff": "Immediately before 1999-05-03",
+  "material_business_segments": [
+    "Exploration and production: oil, natural gas, natural gas liquids",
+    "Minerals",
+    "Gas gathering, processing, NGL pipelines and marketing activities (not a separate reportable segment)"
+  ],
+  "judgments": [
+    {
+      "criterion": "Essential",
+      "value": "Yes",
+      "rationale": "Oil, natural gas and NGLs served important household and industrial uses; substituting suppliers does not make the underlying offerings dispensable."
+    },
+    {
+      "criterion": "Durable Compounding",
+      "value": "No",
+      "rationale": "Production growth required drilling, acquisitions and investment against a depleting reserve base; 1998 results did not establish a durable self-reinforcing mechanism."
+    },
+    {
+      "criterion": "Inelastic Demand",
+      "value": "No",
+      "rationale": "Commodity-priced output exposed the company to market prices and demand conditions."
+    },
+    {
+      "criterion": "Adverse",
+      "value": "No",
+      "rationale": "No actual recurring economic benefit from adverse conditions was established."
+    },
+    {
+      "criterion": "Scarcity",
+      "value": "Yes",
+      "rationale": "Specific mineral rights, producing properties and acreage positions could not be duplicated and conferred a qualified advantage."
+    },
+    {
+      "criterion": "Innovative",
+      "value": "No",
+      "rationale": "Technical projects and facilities did not establish sustained commercially valuable innovation at company scale."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Union Pacific Resources Group Inc. Form 10-K for FY ended 1998-12-31",
+      "publication_date": "1999-03-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/949061/000095013499001659/0000950134-99-001659-index.htm"
+    }
+  ],
+  "information_availability_limitations": "Researcher relied principally on FY1998 Form 10-K and annual report. Closing status of announced asset sales was not established. Independent verification pending.",
+  "portfolio_eligible": false,
+  "portfolio_eligibility_reason": "Durable Compounding is No."
+}

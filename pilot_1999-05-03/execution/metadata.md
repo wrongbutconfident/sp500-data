@@ -38,3 +38,13 @@ The completed API response identifies its sources and publication dates; its qua
 - Target two search calls per company. Research tool content tokens remain variable and are billed at model input rates, so these settings bound output and search-call count but cannot provide a strict dollar ceiling.
 - Estimate: using observed $0.05 per completed researcher as the planning rate, four remaining assessments cost about $0.20 total (plus one credit each if credit use repeats). At the published pricing, two search calls are $0.02 per company before token charges; token charges near the completed run's reported volume add roughly $0.004, suggesting about $0.10 total if tool content and output usage are similar. Budget planning should use the $0.20 estimate and retain the remaining $0.30 headroom. This is an estimate, not a guarantee.
 - No further paid calls were made pending review of this proposal.
+
+## Sequential run results
+
+- Kansas City Southern Industries completed; 21,615 input tokens, 5,677 output tokens, 3 web searches observed; estimated $0.034615. Its raw output repeated the full criteria/rules verbatim.
+- Alcoa incomplete; 13,594 input tokens, 5,918 output tokens (all reasoning), 2 web searches; estimated $0.023933. No retry. No classifications available.
+- Union Pacific Resources Group completed; 13,426 input tokens, 5,159 output tokens, 2 web searches; estimated $0.023537. Output allowance was increased to 8,000 after Alcoa's incomplete response.
+- Perkin-Elmer completed; 13,632 input tokens, 6,578 output tokens, 2 web searches; estimated $0.024267.
+- Cumulative estimate including user-reported initial $0.05: **$0.156352**, leaving an estimated **$0.343648** against the $0.50 limit. This is a usage-plus-search-rate reconstruction, not a billing ledger. Actual pilot expenditure may differ.
+- Search-call deviation: Kansas City Southern Industries produced 3 search calls despite `max_tool_calls=2`; subsequent requests used `max_tool_calls=1` and produced 2 search calls each. All observed search calls are included in estimates.
+- No retries. All calls were sequential. Subscription-credit use for these calls is not observed in this environment; initial user-reported pilot use was one credit.

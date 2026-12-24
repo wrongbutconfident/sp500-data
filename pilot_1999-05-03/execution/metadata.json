@@ -41,5 +41,143 @@
     "estimated_api_usd": 0.2,
     "execution_started": false,
     "note": "Estimate based on user-reported $0.05 pilot cost; tool search-content tokens are not hard-capped, so this is not a guaranteed dollar ceiling."
+  },
+  "api_calls": [
+    {
+      "company": "Kansas City Southern Industries",
+      "response_id": "resp_028b69d79ba664a4016b2d7e45ce2887d1823353d6d4f05f0a",
+      "status": "completed",
+      "elapsed_seconds": 45.15,
+      "model": "gpt-6-luna",
+      "reasoning_effort": "high",
+      "configured_max_output_tokens": 6000,
+      "configured_max_tool_calls": 2,
+      "configured_search_context_size": "low",
+      "reported_web_search_calls": 3,
+      "usage": {
+        "input_tokens": 21615,
+        "input_tokens_details": {
+          "cache_write_tokens": 566,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 566
+          },
+          "cached_tokens": 4435
+        },
+        "output_tokens": 5677,
+        "output_tokens_details": {
+          "reasoning_tokens": 4390
+        },
+        "total_tokens": 27292
+      },
+      "estimated_usd_from_usage_and_search_calls": 0.034615,
+      "deviation": "Reported search calls (3) exceeded configured max_tool_calls (2); all three charged in estimate."
+    },
+    {
+      "company": "Alcoa",
+      "response_id": "resp_0223d9b0eb7284e3016b2d7ea77fd887d1becb30ec100f1b31",
+      "status": "incomplete",
+      "elapsed_seconds": 46.34,
+      "model": "gpt-6-luna",
+      "reasoning_effort": "high",
+      "configured_max_output_tokens": 6000,
+      "configured_max_tool_calls": 1,
+      "configured_search_context_size": "low",
+      "reported_web_search_calls": 2,
+      "usage": {
+        "input_tokens": 13594,
+        "input_tokens_details": {
+          "cache_write_tokens": 564,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 564
+          },
+          "cached_tokens": 4435
+        },
+        "output_tokens": 5918,
+        "output_tokens_details": {
+          "reasoning_tokens": 5918
+        },
+        "total_tokens": 19512
+      },
+      "estimated_usd_from_usage_and_search_calls": 0.023933,
+      "deviation": "Incomplete; entire output allowance consumed by reasoning tokens; no retry per configuration."
+    },
+    {
+      "company": "Union Pacific Resources Group",
+      "response_id": "resp_009e5c38c5a5cfc6016b2d7ef5d91087d1b89ddf57530299ad",
+      "status": "completed",
+      "elapsed_seconds": 48.56,
+      "model": "gpt-6-luna",
+      "reasoning_effort": "high",
+      "configured_max_output_tokens": 8000,
+      "configured_max_tool_calls": 1,
+      "configured_search_context_size": "low",
+      "reported_web_search_calls": 2,
+      "usage": {
+        "input_tokens": 13426,
+        "input_tokens_details": {
+          "cache_write_tokens": 566,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 566
+          },
+          "cached_tokens": 4435
+        },
+        "output_tokens": 5159,
+        "output_tokens_details": {
+          "reasoning_tokens": 3485
+        },
+        "total_tokens": 18585
+      },
+      "estimated_usd_from_usage_and_search_calls": 0.023537,
+      "deviation": "Output allowance increased from 6000 to 8000 after Alcoa exhausted 6000 tokens entirely in reasoning; 2 search calls observed."
+    },
+    {
+      "company": "Perkin-Elmer",
+      "response_id": "resp_01c3e59c2beccad9016b2d7f48420c87d19a34c25d72466662",
+      "status": "completed",
+      "elapsed_seconds": 51.44,
+      "model": "gpt-6-luna",
+      "reasoning_effort": "high",
+      "configured_max_output_tokens": 8000,
+      "configured_max_tool_calls": 1,
+      "configured_search_context_size": "low",
+      "reported_web_search_calls": 2,
+      "usage": {
+        "input_tokens": 13632,
+        "input_tokens_details": {
+          "cache_write_tokens": 566,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 566
+          },
+          "cached_tokens": 4435
+        },
+        "output_tokens": 6578,
+        "output_tokens_details": {
+          "reasoning_tokens": 5188
+        },
+        "total_tokens": 20210
+      },
+      "estimated_usd_from_usage_and_search_calls": 0.024267,
+      "deviation": "Output allowance increased from 6000 to 8000 after Alcoa exhausted 6000 tokens entirely in reasoning; 2 search calls observed."
+    }
+  ],
+  "cumulative_api_spend_estimate_usd": 0.156352,
+  "remaining_budget_usd": 0.343648,
+  "next_three_reserve_usd": 0.33,
+  "continue_gate": "Proceed only while cumulative estimate plus $0.11 reserve per remaining company stays <= $0.50.",
+  "next_two_reserve_usd": 0.22,
+  "final_status": {
+    "completed_assessments": [
+      "Kansas City Southern Industries",
+      "Union Pacific Resources Group",
+      "Perkin-Elmer"
+    ],
+    "incomplete": [
+      "Alcoa"
+    ],
+    "no_retries": true
   }
 }

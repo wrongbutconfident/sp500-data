@@ -1,0 +1,10 @@
+{
+  "historical_company_name": "Alcoa",
+  "cik": "000004281",
+  "assessment_year": 1999,
+  "information_cutoff": "Immediately before 1999-05-03",
+  "status": "incomplete",
+  "response_id": "resp_0223d9b0eb7284e3016b2d7ea77fd887d1becb30ec100f1b31",
+  "usable_classifications": false,
+  "note": "Output allowance was exhausted by reasoning before a final answer. No retry was attempted under the sequential no-retries configuration."
+}

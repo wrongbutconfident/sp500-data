@@ -1,0 +1,59 @@
+{
+  "historical_company_name": "Perkin-Elmer Corporation",
+  "cik": "0000077551",
+  "assessment_year": 1999,
+  "information_cutoff": "Immediately before 1999-05-03",
+  "material_business_segments": [
+    "Analytical Instruments",
+    "Life Sciences / PE Biosystems",
+    "Celera Genomics-related initiative (strategic opportunity; not asserted as separate verified operating segment)"
+  ],
+  "pending_structural_change": "Agreement to sell Analytical Instruments to EG&G on 1999-03-08 for $425 million, pending closing conditions at cutoff.",
+  "judgments": [
+    {
+      "criterion": "Essential",
+      "value": "Yes",
+      "rationale": "Measurement and research functions in consequential applications; supplier substitutability does not make the underlying needs dispensable."
+    },
+    {
+      "criterion": "Durable Compounding",
+      "value": "Unknown",
+      "rationale": "Life-sciences/genetic-analysis potential did not establish a durable repeatable earnings mechanism; divestiture and strategic redirection added uncertainty."
+    },
+    {
+      "criterion": "Inelastic Demand",
+      "value": "No",
+      "rationale": "Capital-goods purchases could be deferred as customer budgets tightened; no company-wide pricing resilience shown."
+    },
+    {
+      "criterion": "Adverse",
+      "value": "No",
+      "rationale": "No material recurring economic benefit from adverse conditions established."
+    },
+    {
+      "criterion": "Scarcity",
+      "value": "Unknown",
+      "rationale": "Sources did not establish durable capabilities competitors could not readily replicate or substitute."
+    },
+    {
+      "criterion": "Innovative",
+      "value": "Yes",
+      "rationale": "Multi-year shift toward genetic information, with investment in PE Biosystems and Celera Genomics, showed a commercially oriented innovation effort, though product returns were not fully established."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Perkin Elmer To Sell Analytical Instruments Division",
+      "publication_date": "1999-02-03",
+      "url": "https://www.bioprocessonline.com/doc/perkin-elmer-to-sell-analytical-instruments-d-0001"
+    },
+    {
+      "title": "Perkin-Elmer to Sell Instruments Unit to EG&G",
+      "publication_date": "March 1999; agreement dated 1999-03-08",
+      "url": "https://www.photonics.com/Articles/Perkin-Elmer-to-Sell-Instruments-Unit-to-EG/a3465"
+    }
+  ],
+  "information_availability_limitations": "Researcher lacked a verified pre-cutoff filing with a complete segment table and detailed segment margins, customer concentration, recurring revenue, elasticity, recession performance, and product/patent comparisons. Independent verification pending.",
+  "portfolio_eligible": false,
+  "portfolio_eligibility_reason": "Durable Compounding is Unknown."
+}

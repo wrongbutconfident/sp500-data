@@ -1,0 +1,52 @@
+{
+  "historical_company_name": "Kansas City Southern Industries, Inc.",
+  "cik": "0000054480",
+  "assessment_year": 1999,
+  "information_cutoff": "1999-05-02",
+  "material_business_segments": [
+    "Transportation / railroad operations",
+    "Financial services / asset management and DST data-processing services"
+  ],
+  "judgments": [
+    {
+      "criterion": "Essential",
+      "value": "Yes",
+      "rationale": "Rail freight could be difficult for some shippers to forgo without significant disruption."
+    },
+    {
+      "criterion": "Durable Compounding",
+      "value": "Unknown",
+      "rationale": "Network expansion and recurring asset-management fees were plausible, but the available record did not establish durable compounding across the mixed businesses."
+    },
+    {
+      "criterion": "Inelastic Demand",
+      "value": "No",
+      "rationale": "Rail traffic and asset-management results were exposed to economic activity, alternatives, assets under management, and investment demand."
+    },
+    {
+      "criterion": "Adverse",
+      "value": "No",
+      "rationale": "No material benefit from recurring adverse conditions was established."
+    },
+    {
+      "criterion": "Scarcity",
+      "value": "Yes",
+      "rationale": "The operating railroad network and routes were not readily reproducible and could confer meaningful advantage."
+    },
+    {
+      "criterion": "Innovative",
+      "value": "Unknown",
+      "rationale": "The available information did not establish sustained commercially valuable innovation."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Kansas City Southern Industries, Inc. Form 10-K for year ended 1997-12-31",
+      "publication_date": "1998-03-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/54480/0000054480-98-000004-index.htm"
+    }
+  ],
+  "information_availability_limitations": "Researcher reported no verified pre-cutoff record covering the full period through 1999-05-02; relied on 1997 Form 10-K. Independent source verification remains pending.",
+  "portfolio_eligible": false,
+  "portfolio_eligibility_reason": "Essential is Yes, but Durable Compounding is Unknown; Unknown does not satisfy the required condition."
+}
