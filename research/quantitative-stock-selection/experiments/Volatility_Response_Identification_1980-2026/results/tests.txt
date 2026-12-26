@@ -1,0 +1,11 @@
+test_asymmetric (__main__.Tests.test_asymmetric) ... ok
+test_beta_decomposition (__main__.Tests.test_beta_decomposition) ... ok
+test_causal_prefix (__main__.Tests.test_causal_prefix) ... ok
+test_elasticity (__main__.Tests.test_elasticity) ... ok
+test_missing (__main__.Tests.test_missing) ... ok
+test_rank (__main__.Tests.test_rank) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.008s
+
+OK
