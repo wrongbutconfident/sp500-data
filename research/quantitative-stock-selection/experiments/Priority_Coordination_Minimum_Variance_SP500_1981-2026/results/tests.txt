@@ -1,0 +1,10 @@
+test_covariance_offdiag (test_optimizer.TestOptimizer.test_covariance_offdiag) ... ok
+test_insufficient (test_optimizer.TestOptimizer.test_insufficient) ... ok
+test_locked_priority_and_backfill (test_optimizer.TestOptimizer.test_locked_priority_and_backfill) ... ok
+test_no_priority (test_optimizer.TestOptimizer.test_no_priority) ... ok
+test_priority_only (test_optimizer.TestOptimizer.test_priority_only) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 1.490s
+
+OK
