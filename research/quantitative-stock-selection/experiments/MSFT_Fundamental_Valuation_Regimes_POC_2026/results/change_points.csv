@@ -1,0 +1,8 @@
+series,frequency,method,boundary,alarm,delay_observations,score
+annual_close,annual,online,2000-09-30,2006-08-31,6,15.850269916422137
+annual_close,annual,online,2011-07-31,2024-07-31,13,14.593954104278417
+annual_adj_close,annual,online,2000-09-30,2007-08-31,7,14.660874623229793
+annual_adj_close,annual,online,2011-07-31,2025-07-31,14,15.068363453264846
+annual_revenue_ps,annual,online,2000-09-30,2004-09-30,4,14.509123325489448
+annual_ocf_ps,annual,online,2001-09-30,2019-08-31,18,14.573166677507674
+annual_fcf_ps,annual,online,2001-09-30,2023-07-31,22,14.737383670323664
