@@ -1,0 +1,11 @@
+{
+  "events": 7809,
+  "ledger": 756046,
+  "observed": 746178,
+  "common": 687464,
+  "scored_events": 7607,
+  "prediction_rows": 60856,
+  "opposite_mean_direction": 2,
+  "missing_top": 11145,
+  "min_peer_abs_return": 0.002934077432244839
+}
