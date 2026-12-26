@@ -1,0 +1,54 @@
+PRIOR MATCH
+           cagr_new  sharpe_new  drawdown_new  oneway_turnover_new  cagr_prior  sharpe_prior  drawdown_prior  oneway_turnover_prior  cagr_diff  sharpe_diff  drawdown_diff  oneway_turnover_diff
+cost_bps                                                                                                                                                                                       
+0         0.140269    0.759364     -0.365406             0.757796    0.140269      0.759364       -0.365406               0.757796        0.0          0.0            0.0                   0.0
+10        0.138541    0.747799     -0.367789             0.757796    0.138541      0.747799       -0.367789               0.757796        0.0          0.0            0.0                   0.0
+25        0.135953    0.730385     -0.371347             0.757796    0.135953      0.730385       -0.371347               0.757796        0.0          0.0            0.0                   0.0
+50        0.131647    0.701198     -0.377241             0.757796    0.131647      0.701198       -0.377241               0.757796        0.0          0.0            0.0                   0.0
+PRIMARY 2Y 10BP
+                      model     cagr   sharpe      vol  drawdown  oneway_turnover
+              unrestricted 0.138541 0.747799 0.132189 -0.367789         0.757796
+                      corr 0.135749 0.724933 0.133147 -0.392272         0.740865
+                event_beta 0.134861 0.720602 0.132793 -0.382366         0.715454
+                   adverse 0.131930 0.691778 0.135011 -0.374781         0.650072
+                     union 0.137496 0.736809 0.133072 -0.391322         0.739451
+              intersection 0.135588 0.725670 0.132737 -0.363382         0.712721
+       ordinary_event_beta 0.126229 0.640361 0.138754 -0.385459         0.550604
+      ordinary_annual_beta 0.139720 0.756624 0.131985 -0.367789         0.759757
+               random_corr 0.136700 0.716551 0.136507 -0.404564         0.897593
+         random_event_beta 0.131739 0.671641 0.139800 -0.414561         0.956558
+            random_adverse 0.132896 0.662912 0.144097 -0.446612         1.019996
+              random_union 0.134394 0.706240 0.135406 -0.411039         0.873234
+       random_intersection 0.138711 0.728313 0.136773 -0.414730         0.954419
+random_ordinary_event_beta 0.136221 0.608157 0.168095 -0.521675         1.123442
+PRIMARY PAIRED
+               model                    control  years  mean_annual_return_lift  positive_years  blocks  nominal_p   holm_p
+               corr               unrestricted     45                -0.003698              23       9   0.019531 0.234375
+               corr                random_corr     45                -0.001205              23       9   0.457031 1.000000
+         event_beta               unrestricted     45                -0.004337              17       9   0.148438 1.000000
+         event_beta          random_event_beta     45                 0.002638              18       9   0.632812 1.000000
+            adverse               unrestricted     45                -0.007530              18       9   0.199219 1.000000
+            adverse             random_adverse     45                -0.003314              23       9   0.609375 1.000000
+              union               unrestricted     45                -0.001294              23       9   0.535156 1.000000
+              union               random_union     45                 0.003156              23       9   0.261719 1.000000
+       intersection               unrestricted     45                -0.004017              18       9   0.105469 0.949219
+       intersection        random_intersection     45                -0.003670              21       9   0.585938 1.000000
+ordinary_event_beta               unrestricted     45                -0.012768              18       9   0.089844 0.898438
+ordinary_event_beta random_ordinary_event_beta     45                -0.014406              17       9   0.054688 0.601562
+BACKFILL
+                             mean_priority  years_backfilled  mean_available
+model                                                                      
+adverse                         35.466667                21      114.600000
+corr                            50.000000                 0      346.200000
+event_beta                      50.000000                 0      275.733333
+intersection                    50.000000                 0      272.533333
+ordinary_annual_beta            50.000000                 0      275.733333
+ordinary_event_beta             33.088889                23       37.911111
+random_adverse                  35.466667                21      114.600000
+random_corr                     50.000000                 0      346.200000
+random_event_beta               50.000000                 0      275.733333
+random_intersection             50.000000                 0      272.533333
+random_ordinary_event_beta      33.088889                23       37.911111
+random_union                    50.000000                 0      361.355556
+union                           50.000000                 0      361.355556
+unrestricted                     0.000000                45        0.000000
