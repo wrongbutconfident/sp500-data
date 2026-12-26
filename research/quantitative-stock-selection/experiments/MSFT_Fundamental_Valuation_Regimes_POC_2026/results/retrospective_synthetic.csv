@@ -1,0 +1,15 @@
+frequency,scenario,reps,any_boundary,mean_boundaries,median_nearest_boundary_error
+monthly,null,100,0.0,0.0,
+monthly,drift_shift_0.5sd,100,0.98,0.98,6.5
+monthly,drift_shift_1sd,100,1.0,1.0,2.0
+monthly,level_jump_5sd,100,0.0,0.0,
+monthly,temporary_shock,100,0.0,0.0,
+monthly,variance_shift,100,0.02,0.02,274.5
+monthly,ar1_null,100,0.2,0.26,145.5
+annual,null,100,0.0,0.0,
+annual,drift_shift_0.5sd,100,0.04,0.04,3.0
+annual,drift_shift_1sd,100,0.39,0.39,1.0
+annual,level_jump_5sd,100,0.0,0.0,
+annual,temporary_shock,100,0.0,0.0,
+annual,variance_shift,100,0.0,0.0,
+annual,ar1_null,100,0.04,0.04,7.5
