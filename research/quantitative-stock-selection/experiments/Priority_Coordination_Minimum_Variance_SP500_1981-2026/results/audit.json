@@ -1,0 +1,54 @@
+{
+  "source_hashes": {
+    "prices.parquet": "f0a4a3f656cd9b2e22b5b9ef2eb1b83dc1181ca9767ec7fa01fba3563b0f2a4e",
+    "no_trade_days.csv": "b02752ed51a1fa7b19b0f90771e28cc87a9e546da1e87d8fd559d669da383821",
+    "coord/inputs/membership.parquet": "24b0c3f6aaf82765e58d7567ac596a2dc1a1170331b3ec38ec512908a116d241",
+    "coord/inputs/benchmark_returns.parquet": "c78b2068d03155076dbf15638fc2cee59096160f6683bbe5c32294efea69661c"
+  },
+  "calendar_sha256": "5ebdcb935972bb32f83bfb9ab9c19ebbf5ea930de75d07790656568c8462aa1f",
+  "engine_sha256": "fedf7e1f397a7cd807123de4c28e87c4fea72f84c7c8b529d2dd592a89ce533f",
+  "prior_engine_sha256": "a1bf22bb30d1996b05c4aa07dca2e29be32390f0d242c5a439add83837d4c2c1",
+  "lookbacks": [
+    1,
+    2,
+    3,
+    5,
+    10
+  ],
+  "models": [
+    "unrestricted",
+    "corr",
+    "event_beta",
+    "adverse",
+    "union",
+    "intersection",
+    "ordinary_event_beta",
+    "ordinary_annual_beta",
+    "random_corr",
+    "random_event_beta",
+    "random_adverse",
+    "random_union",
+    "random_intersection",
+    "random_ordinary_event_beta"
+  ],
+  "costs": [
+    0,
+    10,
+    25,
+    50
+  ],
+  "years": [
+    1981,
+    2025
+  ],
+  "provisional_cutoff": "2026-12-21",
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "pyarrow": "25.0.1"
+  },
+  "portfolios": 70,
+  "annual_holdings": 161000,
+  "annual_selections": 3220
+}
