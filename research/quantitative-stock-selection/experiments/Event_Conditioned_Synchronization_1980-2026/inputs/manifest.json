@@ -1,0 +1,5 @@
+{
+  "sp500_returns.parquet": "671ec1ea684b170a5ce4f9358b2b27e7b4d59eebb3d0dd8f0b93863925ec2db4",
+  "membership.parquet": "24b0c3f6aaf82765e58d7567ac596a2dc1a1170331b3ec38ec512908a116d241",
+  "benchmark_returns.parquet": "c78b2068d03155076dbf15638fc2cee59096160f6683bbe5c32294efea69661c"
+}
