@@ -40,3 +40,6 @@ Archived 2026-12-26 from 24 completed research ZIPs in ChatGPT Library (22 resea
 
 ## Experimental extension on this branch only
 - [Event-conditioned synchronization resistance](experiments/Event_Conditioned_Synchronization_1980-2026/README.md): 7,809 directional events, 756,046 stock-event ledger rows, annual causal groups, history below ordinary beta in all four primary 21-day comparisons. [Verified full ZIP](https://drive.google.com/file/d/1IcSh4E6EmvrsVBf-H1iC0nOKhg0qYYqy/view). Original archive and manifest remain unchanged outside this experimental branch.
+
+## Cumulative low-coordination eligibility extension
+- [Point-in-time investable universe](experiments/Low_Coordination_Investable_Universe_SP500_1980-2026/README.md): 149 events, 1,235 historical qualifying identifiers, 380 eligible at frozen 2026-12-22 cutoff. [Full ZIP](https://drive.google.com/file/d/1QcCcz8ACSf_naVCXBDMUYTqHkFRNpEzo/view). Fixed threshold, strictly post-event eligibility and membership intervals; not a validated portfolio.
