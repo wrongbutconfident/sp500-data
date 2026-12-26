@@ -1,0 +1,9 @@
+test_corr_shrink_psd (__main__.Tests.test_corr_shrink_psd) ... ok
+test_minmax (__main__.Tests.test_minmax) ... ok
+test_scale (__main__.Tests.test_scale) ... ok
+test_scenarios_psd (__main__.Tests.test_scenarios_psd) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.982s
+
+OK
