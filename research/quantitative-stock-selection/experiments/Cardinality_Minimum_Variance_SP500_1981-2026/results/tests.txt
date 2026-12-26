@@ -1,0 +1,4 @@
+Variable size dominates fixed candidates; continuous bounds checked against all discrete combinations (3/7/9 names).
+Known inverse-variance, capped and independent equal-risk cases passed.
+Negative-correlation pair correctly beats adding high-risk asset.
+Weighted execution: 60/40 NAV, forced stale exit and subsequent renormalization/deadband passed.
