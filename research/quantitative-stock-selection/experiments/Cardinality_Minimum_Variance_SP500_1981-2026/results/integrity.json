@@ -1,0 +1,11 @@
+{
+  "unique_holdings": true,
+  "weights": true,
+  "prior_control_exact": true,
+  "prior_daily_all_fields_exact": true,
+  "lower_bound_not_above_incumbent": true,
+  "origin_lag": true,
+  "primary_tests": 13,
+  "selections": 1932,
+  "holdings": 214962
+}
