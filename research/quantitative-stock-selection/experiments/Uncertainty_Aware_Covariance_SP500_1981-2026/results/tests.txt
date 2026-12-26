@@ -1,0 +1,4 @@
+24 synthetic exhaustive-enumeration certificates valid; C++ objective and seed domination verified
+bootstrap deterministic and PSD
+cold start, adaptive blocks and positive scaling verified
+risk penalty distinguishes stable from unstable portfolio
