@@ -1,0 +1,10 @@
+test_censor (__main__.Test.test_censor) ... ok
+test_embargo (__main__.Test.test_embargo) ... ok
+test_identity (__main__.Test.test_identity) ... ok
+test_no_future_in_event (__main__.Test.test_no_future_in_event) ... ok
+test_peer (__main__.Test.test_peer) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.003s
+
+OK
