@@ -1,0 +1,38 @@
+evaluating event 368
+evaluating event 841
+evaluating event 1193
+evaluating event 1585
+evaluating event 1946
+evaluating event 2495
+evaluating event 2921
+evaluating event 3305
+evaluating event 3957
+evaluating event 4344
+evaluating event 4655
+evaluating event 5121
+evaluating event 5582
+evaluating event 6128
+evaluating event 6328
+evaluating event 6715
+evaluating event 7282
+evaluating event 7679
+PRIMARY
+  direction   metric  events  history  baseline  combined      lift  quiet_ic  conditional_ic
+        -1     beta      27 0.590688  0.670649  0.662982 -0.007667  0.636477        0.601532
+        -1     corr      27 0.451451  0.552190  0.542570 -0.009620  0.515483             NaN
+        -1      cov      27 0.476677  0.670643  0.628865 -0.041778  0.636474             NaN
+        -1 exposure      27 0.247627  0.351615  0.332748 -0.018867  0.335850        0.312793
+         1     beta      38 0.574580  0.664753  0.651116 -0.013637  0.620678        0.530950
+         1     corr      38 0.456267  0.521918  0.526332  0.004414  0.488939             NaN
+         1      cov      38 0.499457  0.664750  0.630139 -0.034610  0.620677             NaN
+         1 exposure      38 0.145573  0.263965  0.231785 -0.032180  0.230111        0.226971
+PAIRED
+  direction   metric  years  events      lift  nominal_p  holm_p
+        -1     beta     13      27 -0.007667     0.1250  0.5000
+        -1     corr     13      27 -0.009620     0.0625  0.5000
+        -1      cov     13      27 -0.041778     0.0625  0.5000
+        -1 exposure     13      27 -0.018867     0.1250  0.5000
+         1     beta     13      38 -0.013637     0.1875  0.5000
+         1     corr     13      38  0.004414     0.6875  0.6875
+         1      cov     13      38 -0.034610     0.0625  0.5000
+         1 exposure     13      38 -0.032180     0.0625  0.5000
