@@ -1,0 +1,54 @@
+{
+  "archives": [
+    {
+      "local": "adverse.zip",
+      "drive_id": "1WTJhvrkwPGDgf7pwqBeqqJTAbaMyItra",
+      "sha256": "47b8af8fc1c37c0485fd1a3113f71ab407b4af0bb7095aba23695ccf3fd6e3b9"
+    },
+    {
+      "local": "Event_Conditioned_Synchronization_1980-2026.zip",
+      "drive_id": "1IcSh4E6EmvrsVBf-H1iC0nOKhg0qYYqy",
+      "sha256": "552e64a9aae25bfd6b8bf31faf5e17c063224d22867138fa6af5dc357c2ecf7e"
+    },
+    {
+      "local": "Low_Coordination_Investable_Universe_SP500_1980-2026.zip",
+      "drive_id": "1QcCcz8ACSf_naVCXBDMUYTqHkFRNpEzo",
+      "sha256": "936209c266434c3ab858df54bfdbdab787d7b6de8863d60a68ed8b0fbfe9daaf"
+    },
+    {
+      "local": "prior_minvar.zip",
+      "drive_id": "158s82_k2d7ouurOUvdqp-apie6yfyiKa",
+      "sha256": "f194f37686fc1858d7d14b3c182c65b5a4533366074f6b8b6fa6fe9405970774"
+    }
+  ],
+  "price_parts": [
+    {
+      "local": "part0",
+      "drive_id": "1yTugpr3zmLstAXl9NOoqnrAkcrtBlbSx",
+      "sha256": "b0089f6174a68476c18fd3a18e22dd34008a83ca8143b0d54637b36073362259"
+    },
+    {
+      "local": "part1",
+      "drive_id": "1hSzUoiSlTDQYM5PehJ-f6nSY3sveEUEE",
+      "sha256": "0cceb1aa6b552632f2117ef674e2bdf8ea5014d3b2193b24371ffec6c2d132d4"
+    },
+    {
+      "local": "part2",
+      "drive_id": "1b9kAoPlFA1w4Xcomkq4-jq-umO9gGw_4",
+      "sha256": "025bd882f734ec2eafdd4ce0f84e55f0df94302c5d8b312f84c49357440e1c00"
+    }
+  ],
+  "no_trade_days_drive_id": "1RQDVm2EQ-der2ftqWI1axc8XOvZgjLNq",
+  "inputs": {
+    "prices.parquet": "f0a4a3f656cd9b2e22b5b9ef2eb1b83dc1181ca9767ec7fa01fba3563b0f2a4e",
+    "no_trade_days.csv": "b02752ed51a1fa7b19b0f90771e28cc87a9e546da1e87d8fd559d669da383821",
+    "coord/inputs/membership.parquet": "24b0c3f6aaf82765e58d7567ac596a2dc1a1170331b3ec38ec512908a116d241",
+    "coord/inputs/benchmark_returns.parquet": "c78b2068d03155076dbf15638fc2cee59096160f6683bbe5c32294efea69661c",
+    "coord/inputs/sp500_returns.parquet": "671ec1ea684b170a5ce4f9358b2b27e7b4d59eebb3d0dd8f0b93863925ec2db4",
+    "coord/inputs/manifest.json": "18b33fb588a535591724d810eb20822fbc57eedeb0f9a33be9ecfdfbff07ac82",
+    "coord/results/event_ledger.parquet": "f752ade303e9a63810a497b82d523e5423100fd98fc9d2ed8a7121f887dce3c7",
+    "coord/results/events.csv": "c0993e431310e5ddf6b94faaebc723d8efebf56425d21893a754917289e45d76",
+    "universe/results/qualification_events.csv": "89a23f4d42e44ab0680da0a9dc9f1900b266b10d9300d62c77671386822366e2",
+    "universe/results/eligibility_intervals.csv": "01aa455c4bf10cc46206267f9206c075cdcbf4ad1f4886c48bad293f47f1b187"
+  }
+}
