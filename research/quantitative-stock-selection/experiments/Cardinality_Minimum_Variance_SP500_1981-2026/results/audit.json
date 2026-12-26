@@ -1,0 +1,39 @@
+{
+  "hashes": {
+    "prices.parquet": "f0a4a3f656cd9b2e22b5b9ef2eb1b83dc1181ca9767ec7fa01fba3563b0f2a4e",
+    "no_trade_days.csv": "b02752ed51a1fa7b19b0f90771e28cc87a9e546da1e87d8fd559d669da383821",
+    "coord/inputs/membership.parquet": "24b0c3f6aaf82765e58d7567ac596a2dc1a1170331b3ec38ec512908a116d241",
+    "coord/inputs/benchmark_returns.parquet": "c78b2068d03155076dbf15638fc2cee59096160f6683bbe5c32294efea69661c"
+  },
+  "engine": "74feea6a6ba7de4b61022c03eff34c086b62a541b23d39ff834142c78a7dc882",
+  "predecessor": "fedf7e1f397a7cd807123de4c28e87c4fea72f84c7c8b529d2dd592a89ce533f",
+  "lookbacks": [
+    2,
+    3,
+    5
+  ],
+  "models": [
+    "ew5",
+    "ew10",
+    "ew20",
+    "ew30",
+    "ew50",
+    "ew75",
+    "ew100",
+    "ew150",
+    "ew200",
+    "ew300",
+    "ew_all",
+    "ew_variable",
+    "gmv",
+    "gmv_cap2"
+  ],
+  "paths": 42,
+  "selections": 1932,
+  "holdings": 214962,
+  "cutoff": "2026-12-21",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "pyarrow": "25.0.1"
+}
