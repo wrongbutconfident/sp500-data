@@ -1,0 +1,21 @@
+{
+  "source_sha256": {
+    "events": "c0993e431310e5ddf6b94faaebc723d8efebf56425d21893a754917289e45d76",
+    "ledger": "f752ade303e9a63810a497b82d523e5423100fd98fc9d2ed8a7121f887dce3c7",
+    "membership": "24b0c3f6aaf82765e58d7567ac596a2dc1a1170331b3ec38ec512908a116d241",
+    "returns": "671ec1ea684b170a5ce4f9358b2b27e7b4d59eebb3d0dd8f0b93863925ec2db4"
+  },
+  "window": 21,
+  "relative_quantile": 0.2,
+  "absolute_corr_ceiling": 0.25,
+  "cutoff": "2026-12-22",
+  "events": 149,
+  "qualifications": 6391,
+  "unique_qualified": 1235,
+  "intervals": 1265,
+  "current_eligible": 380,
+  "current_members": 503,
+  "year_end_2025": 389,
+  "first_qualification": "1980-03-17",
+  "checks": "membership, no same-day entry, no eligibility beyond membership interval, unique latest, daily subset bound"
+}
