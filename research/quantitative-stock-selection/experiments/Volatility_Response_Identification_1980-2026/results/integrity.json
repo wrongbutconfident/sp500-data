@@ -1,0 +1,13 @@
+{
+  "rows": 282089,
+  "origins": 563,
+  "observed": 281431,
+  "missing": 658,
+  "unique_and_membership": true,
+  "calendar_discipline": true,
+  "independent_checks": 100,
+  "primary_comparisons": 8,
+  "all_180_months": true,
+  "no_positive_holm_below_005": true,
+  "portfolio_run": false
+}
