@@ -1,0 +1,11 @@
+test_clustering_counts_event (test_regime.Tests.test_clustering_counts_event) ... ok
+test_constant (test_regime.Tests.test_constant) ... ok
+test_prefix (test_regime.Tests.test_prefix) ... ok
+test_publication (test_regime.Tests.test_publication) ... ok
+test_segmented (test_regime.Tests.test_segmented) ... ok
+test_step (test_regime.Tests.test_step) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.337s
+
+OK
