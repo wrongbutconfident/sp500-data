@@ -1,0 +1,10 @@
+{
+  "unique_holdings": true,
+  "weights": true,
+  "prior_controls_exact": true,
+  "lower_bound_not_above_incumbent": true,
+  "publication_lag": true,
+  "primary_tests": 11,
+  "selections": 1104,
+  "holdings": 55200
+}
