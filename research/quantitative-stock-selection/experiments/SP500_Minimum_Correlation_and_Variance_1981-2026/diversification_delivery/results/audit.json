@@ -1,0 +1,21 @@
+{
+  "annual_max_abs_error": 9.974659986866641e-17,
+  "configuration_count": 896,
+  "cost_paths": 3584,
+  "selection_count": 30912,
+  "all_50_unique": true,
+  "all_target_weights_sum_1": true,
+  "all_target_caps_met": true,
+  "nested_cap_objective_monotonic": true,
+  "signal_cutoff_passed": true,
+  "annual_rosters_exact": 46,
+  "all_costs_monotonic": true,
+  "max_weight_solver_iter_limit_events": 258,
+  "equal_swap_limit_events": 0,
+  "optimized_swap_limit_events": 26,
+  "selection_untradeable_events": 426,
+  "max_stale_weight": 0.3344109220704195,
+  "min_held": 35,
+  "max_held": 52,
+  "forward_diagnostics_rows": 119952
+}

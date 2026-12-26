@@ -1,0 +1,16 @@
+import pathlib,sys
+import pandas as pd,numpy as np
+p=pathlib.Path(sys.argv[1] if len(sys.argv)>1 else 'results');s=pd.read_csv(p/'summary.csv');x=pd.read_csv(p/'selection.csv');f=pd.read_csv(p/'freshness_forecasts.csv');d=pd.read_csv(p/'forward_diagnostics.csv.gz')
+full=s.query("period=='1981-2025'").copy();q=full.query('cost_bps==10')
+print('BEST CAGR');print(q.nlargest(12,'cagr')[['strategy','cagr','daily_vol','daily_excess_sharpe','daily_max_drawdown','mean_annual_oneway_turnover']].to_string(index=False))
+print('BEST SHARPE');print(q.nlargest(12,'daily_excess_sharpe')[['strategy','cagr','daily_vol','daily_excess_sharpe','daily_max_drawdown','mean_annual_oneway_turnover']].to_string(index=False))
+print('BEST EACH METHOD');b=q.sort_values('cagr',ascending=False).groupby('method').head(1);print(b[['strategy','cagr','daily_vol','daily_excess_sharpe','daily_max_drawdown','mean_annual_oneway_turnover']].to_string(index=False))
+print('BEST EACH COST');print(full.sort_values('cagr',ascending=False).groupby('cost_bps').head(1)[['strategy','cost_bps','cagr','daily_excess_sharpe']].to_string(index=False))
+print('AVERAGE METHOD');m=q.groupby('method').agg(mean_cagr=('cagr','mean'),mean_sharpe=('daily_excess_sharpe','mean'),mean_vol=('daily_vol','mean'),mean_dd=('daily_max_drawdown','mean'),mean_turnover=('mean_annual_oneway_turnover','mean'));print(m.to_string());m.to_csv(p/'method_means.csv')
+print('MEAN BY KERNEL AND METHOD');v=q.pivot_table(index='kernel',columns='method',values='cagr');print(v.to_string());v.to_csv(p/'kernel_method_cagr_means.csv')
+print('SIGNAL FRESHNESS');fm=f.groupby(['kernel','horizon_months']).agg(rho_rank_ic=('rho_rank_ic','mean'),rho_rmse=('rho_rmse','mean'),rho_bias=('rho_bias','mean'),vol_rank_ic=('vol_rank_ic','mean'),log_vol_rmse=('log_vol_rmse','mean'),n_complete=('n_complete','mean'),origins=('date','count')).reset_index();fm.to_csv(p/'freshness_summary.csv',index=False);print(fm.to_string(index=False))
+print('FORWARD MEANS (12m)');dm=d.groupby(['kernel','method','horizon_months']).agg(past_corr=('past_risk_weighted_corr','mean'),future_corr=('forward_risk_weighted_corr','mean'),future_vol=('forward_vol','mean'),amplitude_cv=('forward_amplitude_cv','mean'),baseline_growth=('stock_log_growth_annualized','mean'),portfolio_growth=('portfolio_log_growth_annualized','mean'),jensen_gap=('jensen_gap_annualized','mean'),coverage=('coverage','mean')).reset_index();dm.to_csv(p/'forward_summary.csv',index=False);print(dm.query('horizon_months==12').groupby('method').mean(numeric_only=True).to_string())
+print('BEST METHOD EACH SUBPERIOD');print(s.query("cost_bps==10 and period in ['1981-1994','1995-2009','2010-2025']").sort_values('cagr',ascending=False).groupby(['period','method']).head(1)[['period','strategy','cagr','daily_excess_sharpe']].to_string(index=False))
+print('BEST COMMON SCHEDULE');print(q.groupby(['reselect','rebalance']).cagr.mean().to_string())
+print('SELECTION AVERAGES');print(x.groupby('method')[['mean_prior_percentile','estimated_risk_weighted_corr','estimated_vol','diversification_ratio','amplitude_cv','effective_holdings']].mean().to_string())
+print('YTD 2026');u=s.query("period=='2026-2026' and cost_bps==10");print(b[['strategy','cagr']].merge(u[['strategy','total_return']],on='strategy').to_string(index=False))

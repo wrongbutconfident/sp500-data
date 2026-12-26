@@ -1,0 +1,295 @@
+{
+  "archive": "Durable_Growth_Trend_Departures_1981-2026.zip",
+  "archive_sha256": "7652b95d003596e466b1bb3306940fcb33f83879edd217d8dec5352d29c3726a",
+  "archive_bytes": 90949156,
+  "entries": [
+    {
+      "path": "trend_research/README.md",
+      "bytes": 12663,
+      "sha256": "2847ed4fdc7130f268280e2ef24916051f615dfd2e932a979f3171a08d79c90a"
+    },
+    {
+      "path": "trend_research/audit.py",
+      "bytes": 1321,
+      "sha256": "14cebd5a568324693e2261fdcd780ec6e15db5b35a8e82edd59e8a3037ed2623"
+    },
+    {
+      "path": "trend_research/common.py",
+      "bytes": 2178,
+      "sha256": "95fad2e8b6f04111f7dbc66750b56d27c84793b8024f5c7fe0fcfb9cc746e601"
+    },
+    {
+      "path": "trend_research/departure.py",
+      "bytes": 10994,
+      "sha256": "097e48f8fbd9c295a680b2a96315bbf5f2d0e87bb24a4184300203ba04b4e598"
+    },
+    {
+      "path": "trend_research/durable.py",
+      "bytes": 4955,
+      "sha256": "7a140d8b794ba84fe5891115de9859a161e503ad703e33b7c821b8d47da74a11"
+    },
+    {
+      "path": "trend_research/extras.py",
+      "bytes": 5599,
+      "sha256": "01166e7452a38e75d33166f0130eeb06fe793d08c6ed78b714f33520d0a72467"
+    },
+    {
+      "path": "trend_research/refresh_growth_inference.py",
+      "bytes": 556,
+      "sha256": "6e7123dd6e91ad8bab4a0bd8b90584eacb9d924279653fb42e2b6cecb8fc5f26"
+    },
+    {
+      "path": "trend_research/risk_sensitivity.py",
+      "bytes": 2321,
+      "sha256": "086c870a29551da0143ed6fdeaa2bafe21e2b6f5d4e7e1b643ced542b29695bb"
+    },
+    {
+      "path": "trend_research/summarize.py",
+      "bytes": 3391,
+      "sha256": "4a4ce7456bf16ec7b6983587f3b27b54b9c7d3f9c9cb8a1548ceb478dc17143c"
+    },
+    {
+      "path": "trend_research/inputs/sp_prices.parquet",
+      "bytes": 69936781,
+      "sha256": "2781c722b912387240f8420bc584f38730018ebd31b3997a537eae245369cf3e"
+    },
+    {
+      "path": "trend_research/inputs/benchmark_returns.parquet",
+      "bytes": 381470,
+      "sha256": "c78b2068d03155076dbf15638fc2cee59096160f6683bbe5c32294efea69661c"
+    },
+    {
+      "path": "trend_research/inputs/prior_sync_findings.md",
+      "bytes": 3332,
+      "sha256": "08793d624ea993ba91af4932c2b3e110f1d42b9c90d11866c61519fc5fe9a141"
+    },
+    {
+      "path": "trend_research/inputs/world_prices.parquet",
+      "bytes": 3766694,
+      "sha256": "ca653d130a2037f678c55ed40490a28f0f307d581827ce558cab562cf33fb07e"
+    },
+    {
+      "path": "trend_research/inputs/membership.parquet",
+      "bytes": 36606,
+      "sha256": "555b4461ce48007fbd88e06c851556980b3f8be4424289f7c71362179f538556"
+    },
+    {
+      "path": "trend_research/inputs/SP_stock_year.parquet",
+      "bytes": 3481346,
+      "sha256": "e219ea33451051426230128de083d081cf62e7c98603e57f22a300ccef46416e"
+    },
+    {
+      "path": "trend_research/inputs/all_input_hashes.json",
+      "bytes": 1037,
+      "sha256": "f368638ff9e7041575144b2b62986debb3277130bb97916a252873c8bc7a886c"
+    },
+    {
+      "path": "trend_research/inputs/calendar_rf.csv",
+      "bytes": 1096919,
+      "sha256": "5ebdcb935972bb32f83bfb9ab9c19ebbf5ea930de75d07790656568c8462aa1f"
+    },
+    {
+      "path": "trend_research/inputs/prior_adverse_locks.csv",
+      "bytes": 285,
+      "sha256": "8c6ffd41b91dfc36694e3e76d3b554928d93ebe9673e7866251678db4c51552d"
+    },
+    {
+      "path": "trend_research/inputs/new_manifest.json",
+      "bytes": 1005,
+      "sha256": "76314c8a1dcfb9a41cd59fed39aa6e38252ac68f861abc03a9c6826ea27cffd9"
+    },
+    {
+      "path": "trend_research/inputs/World_stock_year.parquet",
+      "bytes": 402258,
+      "sha256": "a79b0c249e440091bc444c5fa7d8177949cd989d8db34d8db5a735d9926ad49d"
+    },
+    {
+      "path": "trend_research/inputs/derived_hashes.json",
+      "bytes": 368,
+      "sha256": "9546739d186dacdf46239c14c77fc2360f220185bc2c9439c9c811f7d481b490"
+    },
+    {
+      "path": "trend_research/results/episode_stock_results.parquet",
+      "bytes": 1247987,
+      "sha256": "5a58deb9e2e5df040a3790575f39962c50abf5d48f6d2259b2f473c78718013e"
+    },
+    {
+      "path": "trend_research/results/response_origin.parquet",
+      "bytes": 2598662,
+      "sha256": "e9282578dff44bba50729c8a1a661261de0c5e29f992d763d6b7e0501a4dcd1b"
+    },
+    {
+      "path": "trend_research/results/SP_growth_workload.csv",
+      "bytes": 203409,
+      "sha256": "a59fdf5cebd4da867c1f5228f8e2bb642c56cbb01b2160ba580101d44c207811"
+    },
+    {
+      "path": "trend_research/results/audit.json",
+      "bytes": 1664,
+      "sha256": "95f951957f06180fe84e7c8aeb54da9840c1945bde18c3b02a423cadb52ff2df"
+    },
+    {
+      "path": "trend_research/results/original_source_hash_audit.json",
+      "bytes": 595,
+      "sha256": "d9c6e47692d8ddd3efb771e445eaa6fbd3cd7378d81f68e59c93997b314df0c1"
+    },
+    {
+      "path": "trend_research/results/World_growth_forward.parquet",
+      "bytes": 465614,
+      "sha256": "28cfa6913c5604c203c289a3ebe47c383fadd28a21aecf6984183c03b97b184b"
+    },
+    {
+      "path": "trend_research/results/SP_growth_persistence.csv",
+      "bytes": 6515,
+      "sha256": "cd444b51b6f29cae74e955dee03d00674dbdf568b3c6fac17043d1b356e847ca"
+    },
+    {
+      "path": "trend_research/results/World_growth_states.parquet",
+      "bytes": 71932,
+      "sha256": "0f74cdc4b47ec7deca210d982ee46091b06469825ac2385ca071539117752eeb"
+    },
+    {
+      "path": "trend_research/results/World_growth_persistence.csv",
+      "bytes": 6509,
+      "sha256": "a1bd108879432c03e94e187db8fc65eabccc670097f389cef71884e00b2579a0"
+    },
+    {
+      "path": "trend_research/results/World_growth_workload.csv",
+      "bytes": 201549,
+      "sha256": "c8557697d0f1c989b1cfc50dbc136fc95fa854b9b9dc317fccf45823eb19f8ec"
+    },
+    {
+      "path": "trend_research/results/heldout_2026_scores.csv",
+      "bytes": 1658,
+      "sha256": "c144b468cd81b5a88308203daa11efaba6bb5dc87d7528fccb8af769f8c0be7e"
+    },
+    {
+      "path": "trend_research/results/episode_persistence.csv",
+      "bytes": 11366,
+      "sha256": "2d9b2f0806235e492b1666d21f068db474c75421c6364ec529889dcac4aca199"
+    },
+    {
+      "path": "trend_research/results/episode_company_summary.csv",
+      "bytes": 766302,
+      "sha256": "df4fdb0ead9afdee50394e229f0c5bc52bccf419de71a5059dc492cf5277c76d"
+    },
+    {
+      "path": "trend_research/results/SP_growth_forward.parquet",
+      "bytes": 1767192,
+      "sha256": "ae1a0306d4a4a039d5a2d6fb831da4d23c6b4fc6bdea68ace48a0fe2e7fc42dc"
+    },
+    {
+      "path": "trend_research/results/episodes.csv",
+      "bytes": 7306,
+      "sha256": "3bf4540533b09f48f3d6252c79948738706364e3d5ed238c42d86c765a16e48f"
+    },
+    {
+      "path": "trend_research/results/market_trend_departures.png",
+      "bytes": 268470,
+      "sha256": "810651b166dff55872360c0392d991a5be80e0d9ee1bec5e96356082074e75fd"
+    },
+    {
+      "path": "trend_research/results/locked_prediction.png",
+      "bytes": 36737,
+      "sha256": "5ce8e8ec586608d70ba2941973cb89b4714e7ee5ec12679fe2072cb16f8275fd"
+    },
+    {
+      "path": "trend_research/results/SP_growth_states.parquet",
+      "bytes": 940946,
+      "sha256": "27970ee4718620de99aa7ce47eaa65bc2d26ab5415bd89d5c3af73db174df3e7"
+    },
+    {
+      "path": "trend_research/results/episode_screen_descriptive.csv",
+      "bytes": 81745,
+      "sha256": "b1e012bd8393bc008d83bba94b0e1ff715c65d73467f427d320690c2bc23b059"
+    },
+    {
+      "path": "trend_research/results/episode_coverage.csv",
+      "bytes": 615,
+      "sha256": "929df333400e5aebc0699a3a26f355164171adac99b3808470e5e657f0c97bd5"
+    },
+    {
+      "path": "trend_research/results/SP_growth_summary.csv",
+      "bytes": 743336,
+      "sha256": "110e51e37837c2cc50d9344ece3c2f9bb193b064f8f3bbc3cbe1111dada4e367"
+    },
+    {
+      "path": "trend_research/results/synthetic.csv",
+      "bytes": 8813,
+      "sha256": "845bee2ddd0c8f9b14aad84f7073e5bc485b11f9204987ce5309d567c85b53cb"
+    },
+    {
+      "path": "trend_research/results/prior_control_origin.csv",
+      "bytes": 169479,
+      "sha256": "17e0253b75dc593fd765e0018ba3332e09c689281533a7ae878102ff1050fe3d"
+    },
+    {
+      "path": "trend_research/results/World_growth_summary.csv",
+      "bytes": 736923,
+      "sha256": "2d59316b568dca2af48eff7587e540fac525ca15b316a70c9f00284af63a31d1"
+    },
+    {
+      "path": "trend_research/results/development_locked_response.csv",
+      "bytes": 17629,
+      "sha256": "b7449909c8db25d6a0a07c9c039652c064662eb63f8ee29abb3de3d60e9b8b86"
+    },
+    {
+      "path": "trend_research/results/SP_growth_scores.parquet",
+      "bytes": 4750226,
+      "sha256": "38c7989e1bb3dfbe7e9dbf83e5d63031b1d20caff1097abd6dbd33c855506b32"
+    },
+    {
+      "path": "trend_research/results/response_summary.csv",
+      "bytes": 5680932,
+      "sha256": "8e33e30eb8291f02051ac960d84a34a0eb42ee6b2c5f76b848b49a775a334e2d"
+    },
+    {
+      "path": "trend_research/results/market_states.csv",
+      "bytes": 253889,
+      "sha256": "b9695ad267a5c873f8798538f8fca224c48cf703df77e796b878144401b3d5f4"
+    },
+    {
+      "path": "trend_research/results/response_endpoint_sensitivity.csv",
+      "bytes": 6707869,
+      "sha256": "dd7ac37fd4da108a0673e4d943c371302fd35da699974ecbd7c7a42f1a0f93cd"
+    },
+    {
+      "path": "trend_research/results/heldout_diagnostics.csv",
+      "bytes": 1954726,
+      "sha256": "8e2ba4ba77a1d21cd59c0a20880730eae1929dea04314fb30102996c69e86d4d"
+    },
+    {
+      "path": "trend_research/results/World_growth_scores.parquet",
+      "bytes": 542282,
+      "sha256": "fe7e556c0f99e582a400691ccca8c381c52c1c71cc946829f4574e3933e3ad1f"
+    },
+    {
+      "path": "trend_research/results/growth_validation.png",
+      "bytes": 45290,
+      "sha256": "fad48382175b7a0c350a8f50757c89f252f56b4c8041708dc76f7f17eb1cbb15"
+    }
+  ],
+  "git_included": [
+    "trend_research/README.md",
+    "trend_research/audit.py",
+    "trend_research/common.py",
+    "trend_research/departure.py",
+    "trend_research/durable.py",
+    "trend_research/extras.py",
+    "trend_research/refresh_growth_inference.py",
+    "trend_research/risk_sensitivity.py",
+    "trend_research/summarize.py",
+    "trend_research/inputs/prior_sync_findings.md",
+    "trend_research/inputs/all_input_hashes.json",
+    "trend_research/inputs/new_manifest.json",
+    "trend_research/inputs/derived_hashes.json",
+    "trend_research/results/audit.json",
+    "trend_research/results/original_source_hash_audit.json",
+    "trend_research/results/SP_growth_persistence.csv",
+    "trend_research/results/World_growth_persistence.csv",
+    "trend_research/results/episode_persistence.csv",
+    "trend_research/results/episode_coverage.csv",
+    "trend_research/results/synthetic.csv",
+    "trend_research/results/development_locked_response.csv"
+  ]
+}

@@ -1,0 +1,247 @@
+{
+  "archive": "Durable_Compounding_Screen_1981-2026.zip",
+  "archive_sha256": "7ebfef051b752079466c1af6b6cf54a75f80b1c7abd9a243557168658ae53a23",
+  "archive_bytes": 93742674,
+  "entries": [
+    {
+      "path": "durable_screen/inputs/old_manifest.json",
+      "bytes": 1324,
+      "sha256": "4640d8417881d6af716a8b0c54bff795a733500a6e31f11a6ef3463131ba1b6c"
+    },
+    {
+      "path": "durable_screen/inputs/sp_prices.parquet",
+      "bytes": 69936781,
+      "sha256": "2781c722b912387240f8420bc584f38730018ebd31b3997a537eae245369cf3e"
+    },
+    {
+      "path": "durable_screen/inputs/world_prices.parquet",
+      "bytes": 3766694,
+      "sha256": "ca653d130a2037f678c55ed40490a28f0f307d581827ce558cab562cf33fb07e"
+    },
+    {
+      "path": "durable_screen/inputs/membership.parquet",
+      "bytes": 36606,
+      "sha256": "555b4461ce48007fbd88e06c851556980b3f8be4424289f7c71362179f538556"
+    },
+    {
+      "path": "durable_screen/inputs/calendar_rf.csv",
+      "bytes": 1096919,
+      "sha256": "5ebdcb935972bb32f83bfb9ab9c19ebbf5ea930de75d07790656568c8462aa1f"
+    },
+    {
+      "path": "durable_screen/inputs/original_control.csv",
+      "bytes": 19242,
+      "sha256": "c98ec57de24b17eda7cc9ba25cd1a553a445114354b5f42e1355d08b257a2560"
+    },
+    {
+      "path": "durable_screen/inputs/new_manifest.json",
+      "bytes": 1005,
+      "sha256": "76314c8a1dcfb9a41cd59fed39aa6e38252ac68f861abc03a9c6826ea27cffd9"
+    },
+    {
+      "path": "durable_screen/inputs/derived_hashes.json",
+      "bytes": 368,
+      "sha256": "9546739d186dacdf46239c14c77fc2360f220185bc2c9439c9c811f7d481b490"
+    },
+    {
+      "path": "durable_screen/engine_original.cpp",
+      "bytes": 6134,
+      "sha256": "a1bf22bb30d1996b05c4aa07dca2e29be32390f0d242c5a439add83837d4c2c1"
+    },
+    {
+      "path": "durable_screen/engine.cpp",
+      "bytes": 6536,
+      "sha256": "3486385c4dd7870bf8a53d62e99a9e1bb6ff14210b5558c0999dff9a0f3fc8d1"
+    },
+    {
+      "path": "durable_screen/results/SP_persistence.csv",
+      "bytes": 6938,
+      "sha256": "2424654a28b4b1e1afd6f5fe94c417e892d28bdb362f4fe9b1f223b6cc3a208a"
+    },
+    {
+      "path": "durable_screen/results/World_recovery_summary.csv",
+      "bytes": 44543,
+      "sha256": "31376198e038f6de9e6de22e0200f8ef107cbb61365a29dce069e3ec5c3eeaa9"
+    },
+    {
+      "path": "durable_screen/results/World_persistence.csv",
+      "bytes": 7007,
+      "sha256": "918aeed947b0f05e248c30d63a0c99b2cad52b2f6ba13ed44a3f8d7b47487813"
+    },
+    {
+      "path": "durable_screen/results/portfolio_eligibility.csv",
+      "bytes": 78055,
+      "sha256": "123eb8ec3e1e64c404f009bdce986054d613a7a1ec3f9a7bc37d3faab300abb7"
+    },
+    {
+      "path": "durable_screen/results/portfolio_annual.csv",
+      "bytes": 1103726,
+      "sha256": "7fe34265dbbdc514bd87dcec172db0596d3815b0c4b12877c3bbcbecb0eb43ef"
+    },
+    {
+      "path": "durable_screen/results/SP_states.parquet",
+      "bytes": 748203,
+      "sha256": "67be28829684c15f00db7a3c027364f8018d8b23604e220647ac2dbe66d590b8"
+    },
+    {
+      "path": "durable_screen/results/screen_audit.json",
+      "bytes": 1989,
+      "sha256": "e3c4c5b00f9a4feb77f0deb9a4e6ed1c21fa0a57915f9c18e41048d43374e263"
+    },
+    {
+      "path": "durable_screen/results/portfolio_sharpe.png",
+      "bytes": 113132,
+      "sha256": "f2b2ef43a042d97f908a9293c4612f47a287a0ebb4b13af70525850bd4117b6d"
+    },
+    {
+      "path": "durable_screen/results/portfolio_audit.json",
+      "bytes": 220,
+      "sha256": "278d13dd51275787300a582824aef85613df351e10e400ac904a664ed6635367"
+    },
+    {
+      "path": "durable_screen/results/World_recovery_spells.csv",
+      "bytes": 374561,
+      "sha256": "9acd9e45e43afef3b94eaed5c04b93b3542592b18fdb3745419a4397da7faa01"
+    },
+    {
+      "path": "durable_screen/results/portfolio_paths.npz",
+      "bytes": 6207803,
+      "sha256": "1096cd04b431a1422a2876b811250dc78012231a1da2e5ed620b796e7f0da3cf"
+    },
+    {
+      "path": "durable_screen/results/SP_forward_summary.csv",
+      "bytes": 3694366,
+      "sha256": "052fb64791faf8771cdb11599c348ed773963cdfb9d81db31dc47b7f59cbc325"
+    },
+    {
+      "path": "durable_screen/results/portfolio_summary.csv",
+      "bytes": 644507,
+      "sha256": "ae139258dedff2ab14ba7e78622e981520d05a8017e9b4836843d4d13fad8bd3"
+    },
+    {
+      "path": "durable_screen/results/SP_stock_year.parquet",
+      "bytes": 3481346,
+      "sha256": "e219ea33451051426230128de083d081cf62e7c98603e57f22a300ccef46416e"
+    },
+    {
+      "path": "durable_screen/results/World_workload.csv",
+      "bytes": 79959,
+      "sha256": "11ff8ce3c2d31f28e9ada5e37b3159febeb5be5bab8f1e0b2fd82398746991d5"
+    },
+    {
+      "path": "durable_screen/results/World_annual_screen.csv",
+      "bytes": 592918,
+      "sha256": "c1c2c4b77de55e99a35b2eb427363a5fc3164e2aab0931fbde6968c55983442c"
+    },
+    {
+      "path": "durable_screen/results/screen_tradeoff.png",
+      "bytes": 223616,
+      "sha256": "60c418397a2b0e7c1486d29c755ae041e996cea600bd50bf7880d5d1fabee9af"
+    },
+    {
+      "path": "durable_screen/results/portfolio_holdings.csv",
+      "bytes": 3111140,
+      "sha256": "f4facffefa67967c737a2f1974d63c120790308a813265f6721e49b3e4da5d4b"
+    },
+    {
+      "path": "durable_screen/results/SP_recovery_summary.csv",
+      "bytes": 45613,
+      "sha256": "1bd2412ebabc7539bea89691df6d24bd52d00a1c6746f05ccae43031f339cd93"
+    },
+    {
+      "path": "durable_screen/results/SP_workload.csv",
+      "bytes": 80392,
+      "sha256": "cc782403a2d08b53b714098dbef0f2c2b44ab2a2d9b1d1177d5f580599234162"
+    },
+    {
+      "path": "durable_screen/results/World_stock_year.parquet",
+      "bytes": 402258,
+      "sha256": "a79b0c249e440091bc444c5fa7d8177949cd989d8db34d8db5a735d9926ad49d"
+    },
+    {
+      "path": "durable_screen/results/World_forward_summary.csv",
+      "bytes": 3651697,
+      "sha256": "aeb2ea89cf7f0efa0f237dd5a31c7fb576ff7f8a310344d2983a5ca97f6c4cfd"
+    },
+    {
+      "path": "durable_screen/results/SP_recovery_spells.csv",
+      "bytes": 4116071,
+      "sha256": "73876e07ac950c73158b8f85717e49b75f0270a9ac223132c0b1e43e044be0f0"
+    },
+    {
+      "path": "durable_screen/results/SP_forward_by_year.parquet",
+      "bytes": 6592766,
+      "sha256": "7581cdc78a14f1e8b5fba125d637ee9067d7908fce1dc50ad15df51d2a856c83"
+    },
+    {
+      "path": "durable_screen/results/World_forward_by_year.parquet",
+      "bytes": 1592372,
+      "sha256": "c9676dc7d1c49dc74cdbc9a800915c9ee311a8ab45e0c4d3ccae1b4e07d08a88"
+    },
+    {
+      "path": "durable_screen/results/SP_annual_screen.csv",
+      "bytes": 595018,
+      "sha256": "d18744298c735bf5f1480ec903058dd6a7c6b68de659b12375f4bb03865ad558"
+    },
+    {
+      "path": "durable_screen/results/World_states.parquet",
+      "bytes": 49889,
+      "sha256": "af0f51c142493cffea5f786059dfafc17c81c1a65e11c35cf39b494691c13fe2"
+    },
+    {
+      "path": "durable_screen/visualize.py",
+      "bytes": 2873,
+      "sha256": "27586fe37268ebb4eecdcaac59892b9bd06566a18b667f26c1fc537ef9597c8f"
+    },
+    {
+      "path": "durable_screen/README.md",
+      "bytes": 8359,
+      "sha256": "d859da180855adc830cfd1da63598a10f0b80c2a27a0fc83b58491f32cc42b0c"
+    },
+    {
+      "path": "durable_screen/screen.py",
+      "bytes": 3044,
+      "sha256": "6b13b16d29a7b4eb58713162a89cebb7168adfd0dbbc1e7bd16094c6b7d81f4f"
+    },
+    {
+      "path": "durable_screen/audit.py",
+      "bytes": 984,
+      "sha256": "b51dfe2926bded9b1d2f440e86ddc90afccbf3449b9cbe2271b26889dc266bd8"
+    },
+    {
+      "path": "durable_screen/prepare.py",
+      "bytes": 2298,
+      "sha256": "c4e30651ffa9ae8c9e933cfb298273331816402d1b16babc7f5999fea2316197"
+    },
+    {
+      "path": "durable_screen/portfolio.py",
+      "bytes": 5655,
+      "sha256": "6afea5659052df8a51a195cc59a3face673b9464b115b2614caddf9d501d79b1"
+    },
+    {
+      "path": "durable_screen/analyze.py",
+      "bytes": 7018,
+      "sha256": "bae58b844b5411762ed83411b80be7d75f609ef3cfdf116d251dfbe6da6f8519"
+    }
+  ],
+  "git_included": [
+    "durable_screen/inputs/old_manifest.json",
+    "durable_screen/inputs/new_manifest.json",
+    "durable_screen/inputs/derived_hashes.json",
+    "durable_screen/engine_original.cpp",
+    "durable_screen/engine.cpp",
+    "durable_screen/results/SP_persistence.csv",
+    "durable_screen/results/World_recovery_summary.csv",
+    "durable_screen/results/World_persistence.csv",
+    "durable_screen/results/screen_audit.json",
+    "durable_screen/results/portfolio_audit.json",
+    "durable_screen/results/SP_recovery_summary.csv",
+    "durable_screen/visualize.py",
+    "durable_screen/README.md",
+    "durable_screen/screen.py",
+    "durable_screen/audit.py",
+    "durable_screen/prepare.py",
+    "durable_screen/portfolio.py",
+    "durable_screen/analyze.py"
+  ]
+}

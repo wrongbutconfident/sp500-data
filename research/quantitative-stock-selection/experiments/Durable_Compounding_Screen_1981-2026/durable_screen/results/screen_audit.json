@@ -1,0 +1,82 @@
+{
+  "SP": {
+    "member_years": 22544,
+    "distinct_tickers": 1506,
+    "eligible_by_lookback": {
+      "5": 21049,
+      "7": 20179,
+      "10": 18680
+    },
+    "forward_coverage": {
+      "1": {
+        "origin_observations": 18680,
+        "has_start_quote": 18678,
+        "observed_proxy": 18678,
+        "no_endpoint_quote": 489,
+        "membership_exit": 808
+      },
+      "3": {
+        "origin_observations": 17744,
+        "has_start_quote": 17742,
+        "observed_proxy": 17742,
+        "no_endpoint_quote": 1484,
+        "membership_exit": 2284
+      },
+      "5": {
+        "origin_observations": 16827,
+        "has_start_quote": 16825,
+        "observed_proxy": 16825,
+        "no_endpoint_quote": 2355,
+        "membership_exit": 3488
+      },
+      "10": {
+        "origin_observations": 14560,
+        "has_start_quote": 14558,
+        "observed_proxy": 14558,
+        "no_endpoint_quote": 3961,
+        "membership_exit": 5370
+      }
+    },
+    "matched_acceptance_counts": "passed"
+  },
+  "World": {
+    "member_years": 4005,
+    "distinct_tickers": 89,
+    "eligible_by_lookback": {
+      "5": 2368,
+      "7": 2180,
+      "10": 1912
+    },
+    "forward_coverage": {
+      "1": {
+        "origin_observations": 1912,
+        "has_start_quote": 1912,
+        "observed_proxy": 1912,
+        "no_endpoint_quote": 0,
+        "membership_exit": 0
+      },
+      "3": {
+        "origin_observations": 1740,
+        "has_start_quote": 1740,
+        "observed_proxy": 1740,
+        "no_endpoint_quote": 0,
+        "membership_exit": 0
+      },
+      "5": {
+        "origin_observations": 1572,
+        "has_start_quote": 1572,
+        "observed_proxy": 1572,
+        "no_endpoint_quote": 0,
+        "membership_exit": 0
+      },
+      "10": {
+        "origin_observations": 1180,
+        "has_start_quote": 1180,
+        "observed_proxy": 1180,
+        "no_endpoint_quote": 0,
+        "membership_exit": 0
+      }
+    },
+    "matched_acceptance_counts": "passed"
+  }
+}

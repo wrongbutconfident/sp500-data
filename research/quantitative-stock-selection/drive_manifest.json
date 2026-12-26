@@ -1,0 +1,425 @@
+[
+  {
+    "name": "Durable_Growth_Trend_Departures_1981-2026.zip",
+    "size": 90949156,
+    "sha256": "7652b95d003596e466b1bb3306940fcb33f83879edd217d8dec5352d29c3726a",
+    "md5": "02f6807e0d2881f65298c189c8452692",
+    "drive": {
+      "id": "1p6pn0iCtO0tE6WXXTG-AEVxkAgdPUEQ7",
+      "url": "https://drive.google.com/file/d/1p6pn0iCtO0tE6WXXTG-AEVxkAgdPUEQ7/view?usp=drivesdk",
+      "sha256": "7652b95d003596e466b1bb3306940fcb33f83879edd217d8dec5352d29c3726a",
+      "size": 90949156
+    },
+    "parts": []
+  },
+  {
+    "name": "Durable_Compounding_Screen_1981-2026.zip",
+    "size": 93742674,
+    "sha256": "7ebfef051b752079466c1af6b6cf54a75f80b1c7abd9a243557168658ae53a23",
+    "md5": "435986ea739cfd5e97500b4e227ba706",
+    "drive": {
+      "id": "11qBo26-Q534C9OwPFCO4HBvVFQTvFQHx",
+      "url": "https://drive.google.com/file/d/11qBo26-Q534C9OwPFCO4HBvVFQTvFQHx/view?usp=drivesdk",
+      "sha256": "7ebfef051b752079466c1af6b6cf54a75f80b1c7abd9a243557168658ae53a23",
+      "size": 93742674
+    },
+    "parts": []
+  },
+  {
+    "name": "SP500_World89_Minimum_Variance_1981-2026.zip",
+    "size": 1986536,
+    "sha256": "f194f37686fc1858d7d14b3c182c65b5a4533366074f6b8b6fa6fe9405970774",
+    "md5": "97e2d455c7fab65374d5af78dc0518f6",
+    "drive": {
+      "id": "158s82_k2d7ouurOUvdqp-apie6yfyiKa",
+      "url": "https://drive.google.com/file/d/158s82_k2d7ouurOUvdqp-apie6yfyiKa/view?usp=drivesdk",
+      "sha256": "f194f37686fc1858d7d14b3c182c65b5a4533366074f6b8b6fa6fe9405970774",
+      "size": 1986536
+    },
+    "parts": []
+  },
+  {
+    "name": "Market_Synchronization_Resistance_1980-2026.zip",
+    "size": 151365970,
+    "sha256": "ed93c7f50da75b1dbff067910b86199cc232086a56c799fc879872c87f40a6ce",
+    "md5": "35c14afdc3cd81658cb31deb32bd9b82",
+    "drive": null,
+    "parts": [
+      {
+        "name": "Market_Synchronization_Resistance_1980-2026.zip.part001",
+        "part": 1,
+        "size": 83886080,
+        "sha256": "536e601371aaaaa3114b2ef69d96d2e2eb5479741b2d88a02f76e506ebdbab28",
+        "drive": {
+          "id": "1S0-8J1kgiLUGNNAR1QywY7oBctlFpw2o",
+          "url": "https://drive.google.com/file/d/1S0-8J1kgiLUGNNAR1QywY7oBctlFpw2o/view?usp=drivesdk",
+          "sha256": "536e601371aaaaa3114b2ef69d96d2e2eb5479741b2d88a02f76e506ebdbab28",
+          "size": 83886080
+        }
+      },
+      {
+        "name": "Market_Synchronization_Resistance_1980-2026.zip.part002",
+        "part": 2,
+        "size": 67479890,
+        "sha256": "737c33643df93dab0975fe9d1296d72f1af3dc715894982bd93119606b2c70af",
+        "drive": {
+          "id": "1eEy6XGF-weN0hZza2d3WHCPUySXBPmCa",
+          "url": "https://drive.google.com/file/d/1eEy6XGF-weN0hZza2d3WHCPUySXBPmCa/view?usp=drivesdk",
+          "sha256": "737c33643df93dab0975fe9d1296d72f1af3dc715894982bd93119606b2c70af",
+          "size": 67479890
+        }
+      }
+    ]
+  },
+  {
+    "name": "Stock_Signal_Characterization_1981-2026.zip",
+    "size": 72899149,
+    "sha256": "e190a01c4555a002323c28c9b952843e6a9032a89519585fe40e53e3c9e24714",
+    "md5": "d4ff1d53abd423dbbf92e2af75df957e",
+    "drive": {
+      "id": "1J3FP9ZQHLM5TkWxgTmt1zAIEBhrCNXBH",
+      "url": "https://drive.google.com/file/d/1J3FP9ZQHLM5TkWxgTmt1zAIEBhrCNXBH/view?usp=drivesdk",
+      "sha256": "e190a01c4555a002323c28c9b952843e6a9032a89519585fe40e53e3c9e24714",
+      "size": 72899149
+    },
+    "parts": []
+  },
+  {
+    "name": "Nonlinear_Adverse_Condition_Beneficiaries_1980-2026.zip",
+    "size": 129608631,
+    "sha256": "6e8acfaf0b36ceab93b44b0ace72370fd20b6489655ba214c5e5eb85ccd431f8",
+    "md5": "43c2a04585b3b52f6cbf7a8a45cd87a5",
+    "drive": null,
+    "parts": [
+      {
+        "name": "Nonlinear_Adverse_Condition_Beneficiaries_1980-2026.zip.part001",
+        "part": 1,
+        "size": 83886080,
+        "sha256": "bf367a6ceb9457426cd6131890617e0f32f20b57cfba87c210325385498392e6",
+        "drive": {
+          "id": "16eenoWQf1PCFjNi8Qng9xxy9XdNXbGBh",
+          "url": "https://drive.google.com/file/d/16eenoWQf1PCFjNi8Qng9xxy9XdNXbGBh/view?usp=drivesdk",
+          "sha256": "bf367a6ceb9457426cd6131890617e0f32f20b57cfba87c210325385498392e6",
+          "size": 83886080
+        }
+      },
+      {
+        "name": "Nonlinear_Adverse_Condition_Beneficiaries_1980-2026.zip.part002",
+        "part": 2,
+        "size": 45722551,
+        "sha256": "9321304911a0529433d0a4c8f8e4c95a7d0f4744ffc5d39c41ebe299fd941d24",
+        "drive": {
+          "id": "1xuy4frSFgnNjPWkSts3OgzBSSgmjcqSu",
+          "url": "https://drive.google.com/file/d/1xuy4frSFgnNjPWkSts3OgzBSSgmjcqSu/view?usp=drivesdk",
+          "sha256": "9321304911a0529433d0a4c8f8e4c95a7d0f4744ffc5d39c41ebe299fd941d24",
+          "size": 45722551
+        }
+      }
+    ]
+  },
+  {
+    "name": "Price_Only_Adverse_Condition_Beneficiaries_1980-2026.zip",
+    "size": 65804255,
+    "sha256": "47b8af8fc1c37c0485fd1a3113f71ab407b4af0bb7095aba23695ccf3fd6e3b9",
+    "md5": "75a0a6f0e6108862e72c5bad498c18c6",
+    "drive": {
+      "id": "1WTJhvrkwPGDgf7pwqBeqqJTAbaMyItra",
+      "url": "https://drive.google.com/file/d/1WTJhvrkwPGDgf7pwqBeqqJTAbaMyItra/view?usp=drivesdk",
+      "sha256": "47b8af8fc1c37c0485fd1a3113f71ab407b4af0bb7095aba23695ccf3fd6e3b9",
+      "size": 65804255
+    },
+    "parts": []
+  },
+  {
+    "name": "Select_World_88_Inverse_Volatility_Backtest_1968-2026.zip",
+    "size": 14764443,
+    "sha256": "2e1ad19f8fa808b95f38b7c42e81cb33f1673a41eb9b7fa7a2e73d738845bf99",
+    "md5": "5cad321f8aac976faa10a5c2571d757c",
+    "drive": {
+      "id": "1alUFF0vu3t8jCbpPmzub5gF5oX2S63JG",
+      "url": "https://drive.google.com/file/d/1alUFF0vu3t8jCbpPmzub5gF5oX2S63JG/view?usp=drivesdk",
+      "sha256": "2e1ad19f8fa808b95f38b7c42e81cb33f1673a41eb9b7fa7a2e73d738845bf99",
+      "size": 14764443
+    },
+    "parts": []
+  },
+  {
+    "name": "SP500_Daily_Dual_Volatility_Deadband_1981-2026.zip",
+    "size": 46133992,
+    "sha256": "c06aea2ffa4ee3d9c12928ae6911ef7cfd0b51f385eb1f68d281c354f6f419de",
+    "md5": "10e869071940d1580665fc0c9955affb",
+    "drive": {
+      "id": "113pG9m04Ykbt-3_cfumroIUjD5HnWk37",
+      "url": "https://drive.google.com/file/d/113pG9m04Ykbt-3_cfumroIUjD5HnWk37/view?usp=drivesdk",
+      "sha256": "c06aea2ffa4ee3d9c12928ae6911ef7cfd0b51f385eb1f68d281c354f6f419de",
+      "size": 46133992
+    },
+    "parts": []
+  },
+  {
+    "name": "SP500_Variable_Cardinality_Pilot_1981-2026.zip",
+    "size": 21897980,
+    "sha256": "86ee2a02de8cd554549939bd256dd03b9705f66788430d3153642094f2b634fc",
+    "md5": "493e1ebad5b15bf7d6ba591ab65f3ccf",
+    "drive": {
+      "id": "113La2qC05PeRSjEfy00ueUB7b1SGMeqs",
+      "url": "https://drive.google.com/file/d/113La2qC05PeRSjEfy00ueUB7b1SGMeqs/view?usp=drivesdk",
+      "sha256": "86ee2a02de8cd554549939bd256dd03b9705f66788430d3153642094f2b634fc",
+      "size": 21897980
+    },
+    "parts": []
+  },
+  {
+    "name": "SP500_Fundamental_Subset_Pilot_1981-2026.zip",
+    "size": 24224701,
+    "sha256": "8543aee32be9c783da1b7ee0a48afdf2dd1aeb598c1c22a23fcda78eb272c5c8",
+    "md5": "5b57c3ebbb7fb48c5d549d637a804ca5",
+    "drive": {
+      "id": "1s6_hSziDAWQt2OlGSX4B2rydXHMVEbUT",
+      "url": "https://drive.google.com/file/d/1s6_hSziDAWQt2OlGSX4B2rydXHMVEbUT/view?usp=drivesdk",
+      "sha256": "8543aee32be9c783da1b7ee0a48afdf2dd1aeb598c1c22a23fcda78eb272c5c8",
+      "size": 24224701
+    },
+    "parts": []
+  },
+  {
+    "name": "SP500_Selection_Deadband_Daily_Paths_1981-2026.zip",
+    "size": 64491333,
+    "sha256": "299b295fa073c5fecb4c7ec7d934174cf7e5c152ae849ba1ee0c8ee33714404c",
+    "md5": "5de536b7ba93f604d0c1eb91c83efb75",
+    "drive": {
+      "id": "1rHE_-R1lifu6y-EReJS3GPQHEId8uYc1",
+      "url": "https://drive.google.com/file/d/1rHE_-R1lifu6y-EReJS3GPQHEId8uYc1/view?usp=drivesdk",
+      "sha256": "299b295fa073c5fecb4c7ec7d934174cf7e5c152ae849ba1ee0c8ee33714404c",
+      "size": 64491333
+    },
+    "parts": []
+  },
+  {
+    "name": "SP500_Adaptive_Selection_Deadband_1981-2026.zip",
+    "size": 14642557,
+    "sha256": "e929c440db6cf4c5a89fb977b0a900848435a6f8f39191abfc36fb10ec93afb4",
+    "md5": "0f39874994c3a89baf29a17e98db4e8d",
+    "drive": {
+      "id": "1frgc0N-oLFxp5KYjUINhKM7j3Xbzb0aR",
+      "url": "https://drive.google.com/file/d/1frgc0N-oLFxp5KYjUINhKM7j3Xbzb0aR/view?usp=drivesdk",
+      "sha256": "e929c440db6cf4c5a89fb977b0a900848435a6f8f39191abfc36fb10ec93afb4",
+      "size": 14642557
+    },
+    "parts": []
+  },
+  {
+    "name": "SP500_Deadband_Daily_Paths_1981-2026.zip",
+    "size": 79440347,
+    "sha256": "a90f2a175a313fa7e006b72c62f198264da8fef9e9f701f10ee34fb505dd521f",
+    "md5": "f69b93ca35b386d31675361e9ef6db81",
+    "drive": {
+      "id": "1hxBUjXGaHpoE-2lGhPYGDZD-77vOmoe9",
+      "url": "https://drive.google.com/file/d/1hxBUjXGaHpoE-2lGhPYGDZD-77vOmoe9/view?usp=drivesdk",
+      "sha256": "a90f2a175a313fa7e006b72c62f198264da8fef9e9f701f10ee34fb505dd521f",
+      "size": 79440347
+    },
+    "parts": []
+  },
+  {
+    "name": "SP500_Adaptive_Deadband_1981-2026.zip",
+    "size": 17748786,
+    "sha256": "73372d311594ba697914c9012010812dfb07affaec133abd7d732624d40824ce",
+    "md5": "abede01b6328cbe1ec07af1c7447a691",
+    "drive": {
+      "id": "1P8TcWR3fahRmzUfJvadnuKIGZv7wMWyH",
+      "url": "https://drive.google.com/file/d/1P8TcWR3fahRmzUfJvadnuKIGZv7wMWyH/view?usp=drivesdk",
+      "sha256": "73372d311594ba697914c9012010812dfb07affaec133abd7d732624d40824ce",
+      "size": 17748786
+    },
+    "parts": []
+  },
+  {
+    "name": "SP500_Signal_Freshness_Amplitude_Growth_1981-2026.zip",
+    "size": 87501450,
+    "sha256": "77d43597c8adeeebcfdd34db0cd38141712d68c2c74b6ab8a3bd934347bf90c0",
+    "md5": "ee4f63db9b497784582e3cfe8a99d80b",
+    "drive": {
+      "id": "1xedsIllACq7191cfENBRJL3663I182eL",
+      "url": "https://drive.google.com/file/d/1xedsIllACq7191cfENBRJL3663I182eL/view?usp=drivesdk",
+      "sha256": "77d43597c8adeeebcfdd34db0cd38141712d68c2c74b6ab8a3bd934347bf90c0",
+      "size": 87501450
+    },
+    "parts": []
+  },
+  {
+    "name": "SP500_Minimum_Correlation_and_Variance_1981-2026.zip",
+    "size": 39379736,
+    "sha256": "ffff0f33fad0a237bff70bc86b25d64d5aba862695948ae5a0d8601506586b6d",
+    "md5": "389be310a7c7eb18716771d6a638ffab",
+    "drive": {
+      "id": "1hH_HhQricYLFu5aTkLz19LHwFEAzd_ek",
+      "url": "https://drive.google.com/file/d/1hH_HhQricYLFu5aTkLz19LHwFEAzd_ek/view?usp=drivesdk",
+      "sha256": "ffff0f33fad0a237bff70bc86b25d64d5aba862695948ae5a0d8601506586b6d",
+      "size": 39379736
+    },
+    "parts": []
+  },
+  {
+    "name": "SP500_Reselection_Rebalancing_Frequency_1981-2026.zip",
+    "size": 35834702,
+    "sha256": "53e7d91f9c0d89ca5d8649ae0f19bd3074d8832e753a1a616a34e946b87a45ee",
+    "md5": "4644b662c9436806e6be4dd0d44e1dfa",
+    "drive": {
+      "id": "1dJHcZk_Ckkx6ocAF42SqJtrxTzR5Pswz",
+      "url": "https://drive.google.com/file/d/1dJHcZk_Ckkx6ocAF42SqJtrxTzR5Pswz/view?usp=drivesdk",
+      "sha256": "53e7d91f9c0d89ca5d8649ae0f19bd3074d8832e753a1a616a34e946b87a45ee",
+      "size": 35834702
+    },
+    "parts": []
+  },
+  {
+    "name": "SP500_Volatility_Correlation_Lookback_Grid_1981-2026.zip",
+    "size": 11565896,
+    "sha256": "663f8effc178775534c0fee71afbe88c64c7d6e34a364d82883c06522740b01f",
+    "md5": "37cdc9524e48e2c3e7f1be0d0195a418",
+    "drive": {
+      "id": "1GIPfp9FZo9_v6Of2oeYY5EBleGe6Tujo",
+      "url": "https://drive.google.com/file/d/1GIPfp9FZo9_v6Of2oeYY5EBleGe6Tujo/view?usp=drivesdk",
+      "sha256": "663f8effc178775534c0fee71afbe88c64c7d6e34a364d82883c06522740b01f",
+      "size": 11565896
+    },
+    "parts": []
+  },
+  {
+    "name": "SP500_Low_Volatility_Correlation_Experiment.zip",
+    "size": 364091,
+    "sha256": "49f58c3fd845cf7b37124cdbe7249a047cd3fe02d64832ea0b0e15e7095add34",
+    "md5": "77196a579de81cdb3356ad28f1863b5a",
+    "drive": {
+      "id": "1_wssT5yJkzTnCSy2-rTF3OJXbzZunSCm",
+      "url": "https://drive.google.com/file/d/1_wssT5yJkzTnCSy2-rTF3OJXbzZunSCm/view?usp=drivesdk",
+      "sha256": "49f58c3fd845cf7b37124cdbe7249a047cd3fe02d64832ea0b0e15e7095add34",
+      "size": 364091
+    },
+    "parts": []
+  },
+  {
+    "name": "SP500_Sharpe_50_Walk_Forward_1976-2026.zip",
+    "size": 14580680,
+    "sha256": "bfc432e692c0c8eedc7b103cb0958ad79a103f934eb458adcf2313b23ba7dfba",
+    "md5": "88b94479cb2a5412ecd160248365d364",
+    "drive": {
+      "id": "1TngD5XNUxGohmDPI6m0HYD5MR6UNTNGX",
+      "url": "https://drive.google.com/file/d/1TngD5XNUxGohmDPI6m0HYD5MR6UNTNGX/view?usp=drivesdk",
+      "sha256": "bfc432e692c0c8eedc7b103cb0958ad79a103f934eb458adcf2313b23ba7dfba",
+      "size": 14580680
+    },
+    "parts": []
+  },
+  {
+    "name": "SP500_Consistency_Deciles.zip",
+    "size": 3359322,
+    "sha256": "97c9aa15785917923a0fb65478c9d527ca91e0c0a778834fd61f380f969c3eef",
+    "md5": "eb60abea0177b18a6a8845edc2246b55",
+    "drive": {
+      "id": "1ZtxlWCQx1rkhpdo_BXQZlQqQVD6NwKvC",
+      "url": "https://drive.google.com/file/d/1ZtxlWCQx1rkhpdo_BXQZlQqQVD6NwKvC/view?usp=drivesdk",
+      "sha256": "97c9aa15785917923a0fb65478c9d527ca91e0c0a778834fd61f380f969c3eef",
+      "size": 3359322
+    },
+    "parts": []
+  },
+  {
+    "name": "SP500_Consistency_Walk_Forward_1995-2026.zip",
+    "size": 6731554,
+    "sha256": "a4e520e7a9d4d4409b8d832609b6384d3022d1b3bda57d77219b9087790b1c0b",
+    "md5": "9543b7967770682dbe133ff13bd2b3fc",
+    "drive": {
+      "id": "1bhgBl0j3vYaY0ueXVgoa-ioE7S9fQNrF",
+      "url": "https://drive.google.com/file/d/1bhgBl0j3vYaY0ueXVgoa-ioE7S9fQNrF/view?usp=drivesdk",
+      "sha256": "a4e520e7a9d4d4409b8d832609b6384d3022d1b3bda57d77219b9087790b1c0b",
+      "size": 6731554
+    },
+    "parts": []
+  },
+  {
+    "name": "SP500_Annual_Percentile_Study_1971-2026.zip",
+    "size": 4585709,
+    "sha256": "bc4813ea0982a50e2c6ddbf0832fdaf4dbfe641a73e3b5f4d27b2d9440c8f719",
+    "md5": "3a8bdd06fc3c85b8b9a6af5a9d853e1b",
+    "drive": {
+      "id": "18cr2R08SGipNkwdcsw3QPnYh6Eh3Y1XJ",
+      "url": "https://drive.google.com/file/d/18cr2R08SGipNkwdcsw3QPnYh6Eh3Y1XJ/view?usp=drivesdk",
+      "sha256": "bc4813ea0982a50e2c6ddbf0832fdaf4dbfe641a73e3b5f4d27b2d9440c8f719",
+      "size": 4585709
+    },
+    "parts": []
+  },
+  {
+    "name": "prices.parquet",
+    "size": 237390659,
+    "sha256": "f0a4a3f656cd9b2e22b5b9ef2eb1b83dc1181ca9767ec7fa01fba3563b0f2a4e",
+    "md5": "b32eaece33d9759a1eb8c04fb156fe3a",
+    "drive": null,
+    "parts": [
+      {
+        "name": "prices.parquet.part001",
+        "part": 1,
+        "size": 83886080,
+        "sha256": "b0089f6174a68476c18fd3a18e22dd34008a83ca8143b0d54637b36073362259",
+        "drive": {
+          "id": "1yTugpr3zmLstAXl9NOoqnrAkcrtBlbSx",
+          "url": "https://drive.google.com/file/d/1yTugpr3zmLstAXl9NOoqnrAkcrtBlbSx/view?usp=drivesdk",
+          "sha256": "b0089f6174a68476c18fd3a18e22dd34008a83ca8143b0d54637b36073362259",
+          "size": 83886080
+        }
+      },
+      {
+        "name": "prices.parquet.part002",
+        "part": 2,
+        "size": 83886080,
+        "sha256": "0cceb1aa6b552632f2117ef674e2bdf8ea5014d3b2193b24371ffec6c2d132d4",
+        "drive": {
+          "id": "1hSzUoiSlTDQYM5PehJ-f6nSY3sveEUEE",
+          "url": "https://drive.google.com/file/d/1hSzUoiSlTDQYM5PehJ-f6nSY3sveEUEE/view?usp=drivesdk",
+          "sha256": "0cceb1aa6b552632f2117ef674e2bdf8ea5014d3b2193b24371ffec6c2d132d4",
+          "size": 83886080
+        }
+      },
+      {
+        "name": "prices.parquet.part003",
+        "part": 3,
+        "size": 69618499,
+        "sha256": "025bd882f734ec2eafdd4ce0f84e55f0df94302c5d8b312f84c49357440e1c00",
+        "drive": {
+          "id": "1b9kAoPlFA1w4Xcomkq4-jq-umO9gGw_4",
+          "url": "https://drive.google.com/file/d/1b9kAoPlFA1w4Xcomkq4-jq-umO9gGw_4/view?usp=drivesdk",
+          "sha256": "025bd882f734ec2eafdd4ce0f84e55f0df94302c5d8b312f84c49357440e1c00",
+          "size": 69618499
+        }
+      }
+    ]
+  },
+  {
+    "name": "membership_intervals.parquet",
+    "size": 36152,
+    "sha256": "a68fc79922980db6545d2d23e2e2ad8ac90c0a03072efeeb3dcbe1f73349998b",
+    "md5": "a1572ba230dabb2ae1c1e8d9df2fac38",
+    "drive": {
+      "id": "1S0U-Ya5bYAZyh03bz-8qRmnoM2-ijk6j",
+      "url": "https://drive.google.com/file/d/1S0U-Ya5bYAZyh03bz-8qRmnoM2-ijk6j/view?usp=drivesdk",
+      "sha256": "a68fc79922980db6545d2d23e2e2ad8ac90c0a03072efeeb3dcbe1f73349998b",
+      "size": 36152
+    },
+    "parts": []
+  },
+  {
+    "name": "no_trade_days.csv",
+    "size": 203077,
+    "sha256": "b02752ed51a1fa7b19b0f90771e28cc87a9e546da1e87d8fd559d669da383821",
+    "md5": "4b8d6641ad1b8c0243ac7b58d2c928aa",
+    "drive": {
+      "id": "1RQDVm2EQ-der2ftqWI1axc8XOvZgjLNq",
+      "url": "https://drive.google.com/file/d/1RQDVm2EQ-der2ftqWI1axc8XOvZgjLNq/view?usp=drivesdk",
+      "sha256": "b02752ed51a1fa7b19b0f90771e28cc87a9e546da1e87d8fd559d669da383821",
+      "size": 203077
+    },
+    "parts": []
+  }
+]

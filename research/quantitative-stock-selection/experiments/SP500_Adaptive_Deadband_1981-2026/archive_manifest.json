@@ -1,0 +1,165 @@
+{
+  "archive": "SP500_Adaptive_Deadband_1981-2026.zip",
+  "archive_sha256": "73372d311594ba697914c9012010812dfb07affaec133abd7d732624d40824ce",
+  "archive_bytes": 17748786,
+  "entries": [
+    {
+      "path": "inputs/no_trade_days.csv",
+      "bytes": 203077,
+      "sha256": "b02752ed51a1fa7b19b0f90771e28cc87a9e546da1e87d8fd559d669da383821"
+    },
+    {
+      "path": "inputs/first_day_marks.csv",
+      "bytes": 4081715,
+      "sha256": "92ad4679c9caed895f1171ddfc71cda655f49f66fb21a9157b50148183fcd100"
+    },
+    {
+      "path": "inputs/membership_intervals.parquet",
+      "bytes": 36152,
+      "sha256": "a68fc79922980db6545d2d23e2e2ad8ac90c0a03072efeeb3dcbe1f73349998b"
+    },
+    {
+      "path": "inputs/prior_study_methodology.md",
+      "bytes": 8262,
+      "sha256": "7681078232cc0c10b0540af552f2728fa3405366d6ede6cb5d3943ceb8a3c242"
+    },
+    {
+      "path": "inputs/cap_weighted_total_return.csv",
+      "bytes": 683,
+      "sha256": "5c76bcab28ad8af81ffa011ede0daa802a6b61b9900b93db6584dc5c0f418f12"
+    },
+    {
+      "path": "inputs/cohort.csv",
+      "bytes": 6491963,
+      "sha256": "5675e2052c9b02f8b44756a74cbd33425fde456c390a3add7fd0aa4d44032547"
+    },
+    {
+      "path": "inputs/calendar_rf.csv",
+      "bytes": 1096919,
+      "sha256": "5ebdcb935972bb32f83bfb9ab9c19ebbf5ea930de75d07790656568c8462aa1f"
+    },
+    {
+      "path": "inputs/DTB3.csv",
+      "bytes": 236017,
+      "sha256": "85d6ec1de96c4a96f35f347d1a10bec9de47fb7e042b476ddd1ae1c5ae006426"
+    },
+    {
+      "path": "inputs/year_stats.csv",
+      "bytes": 9543509,
+      "sha256": "eb139f326c22296657cda71d3fbd84612de5b5370729efffd25482cc9d66d567"
+    },
+    {
+      "path": "inputs/prior_study_manifest.json",
+      "bytes": 3099,
+      "sha256": "25b7a650fc3721b284582f5baaa8c17e9dae0b8657bc34cf3c190a035dff2258"
+    },
+    {
+      "path": "engine.cpp",
+      "bytes": 3241,
+      "sha256": "74014fcc1dba59cc5e989e7cb3b84d468c49991095f81b2b4f035b59c2c16232"
+    },
+    {
+      "path": "results/calendar_reconciliation.csv",
+      "bytes": 2930,
+      "sha256": "bb8e7c4009b50bc6f49e85dd37137ec8410d638a192585a70aba4887eb256318"
+    },
+    {
+      "path": "results/summary.csv",
+      "bytes": 11032061,
+      "sha256": "9a9bd8e42508cb622d12ce1512bc0fa3129f914e404a26d298923cb8f7a3ce8e"
+    },
+    {
+      "path": "results/annual.csv",
+      "bytes": 14198704,
+      "sha256": "a850442de1ae24d08aa091560c3099ffc35fa1199b6bc3915a366ff5c8ef188b"
+    },
+    {
+      "path": "results/analysis.log",
+      "bytes": 5430,
+      "sha256": "801bbb1aa0b9223a502585ce2bdec01234e87838be623337131833d2671837d4"
+    },
+    {
+      "path": "results/manifest.json",
+      "bytes": 1373,
+      "sha256": "66ab8006435475f459bd4141405acef88c6b278c259cced628de7cc34c8d00e9"
+    },
+    {
+      "path": "results/rule_robustness.csv",
+      "bytes": 390682,
+      "sha256": "ab349954073e328c17bba2f0b3988f8aba5410e7c63f6b971681fe792a762839"
+    },
+    {
+      "path": "results/paired_comparison.csv",
+      "bytes": 17540899,
+      "sha256": "cf18cbe3cd61fb95b65ef6c7545b7fd6d0e45c0044b686707e31ffac707eadd9"
+    },
+    {
+      "path": "README.md",
+      "bytes": 7237,
+      "sha256": "5a6ba9a05d14424f8db8f926fdc799739c32f3a8633948c911cb591e446523de"
+    },
+    {
+      "path": "test_risk.py",
+      "bytes": 884,
+      "sha256": "89614dc1dd3540904e67fb3bfa163ae47587dc4018b8ed46dbe2cfae294afd01"
+    },
+    {
+      "path": "prior_manifest.json",
+      "bytes": 1324,
+      "sha256": "4640d8417881d6af716a8b0c54bff795a733500a6e31f11a6ef3463131ba1b6c"
+    },
+    {
+      "path": "experiment.py",
+      "bytes": 10068,
+      "sha256": "0650d2a6535426747c392f2a40a4a21cc6d819a4df495d812870ca0f6c47ee54"
+    },
+    {
+      "path": "prior/diversification/summary.csv",
+      "bytes": 11583026,
+      "sha256": "ba07bd1a4d042f35005621e8b3d4796fe868d714480b76cd8f5293595a0dd12b"
+    },
+    {
+      "path": "prior/signal/summary.csv",
+      "bytes": 4606333,
+      "sha256": "4959ac45258c9e395bd95356b3e63938bbeab51c53efd4d74f723962a5d23d9b"
+    },
+    {
+      "path": "prior/frequency/summary.csv",
+      "bytes": 1432158,
+      "sha256": "9a9e3d07bdc06544910d0cc61ef041f4d2486a6ddd7a05bee4e3ce7526c46671"
+    },
+    {
+      "path": "target_sources.sha256",
+      "bytes": 334,
+      "sha256": "6f22d8a1c5aa386f074f28750276873c989159b9fb2b8f506c7a6026de4fee57"
+    },
+    {
+      "path": "analyze.py",
+      "bytes": 3018,
+      "sha256": "6ea33c8739ca01fd391e3cc11bb465b55f3ed08f09c23b21f0e628fa455e0716"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 41,
+      "sha256": "ddbfd308cce59eec887302efd31823f60cd919d1cf52ae535d216c3a41fd7f8c"
+    },
+    {
+      "path": "targets.csv.gz",
+      "bytes": 750761,
+      "sha256": "2dc8e0905f95a2af0eec034b4943a3f7241d0efb5d9e72e45605566b194e5a2e"
+    }
+  ],
+  "git_included": [
+    "inputs/prior_study_methodology.md",
+    "inputs/prior_study_manifest.json",
+    "engine.cpp",
+    "results/calendar_reconciliation.csv",
+    "results/manifest.json",
+    "README.md",
+    "test_risk.py",
+    "prior_manifest.json",
+    "experiment.py",
+    "analyze.py",
+    "requirements.txt"
+  ]
+}

@@ -1,0 +1,11 @@
+lookback,mode,estimator,band,mean,count,criterion,lock
+5,kalman_return,welch,2-5d,0.4043206888316167,3,cancel_ic,best_dev
+2,raw_return,wavelet,5-21d,0.19544272797785975,3,cancel_ic,worst_dev
+10,rolling_level,welch,21-63d,0.08688663610258707,3,cancel_ic_lift,best_dev
+2,raw_return,wavelet,5-21d,-0.10815363030826579,3,cancel_ic_lift,worst_dev
+3,linear_level,welch,21-63d,0.03442013622674538,3,phase_lift,best_dev
+10,kalman_level,welch,5-21d,0.012111986081992045,3,phase_lift,worst_dev
+5,rolling_return,welch,2-5d,0.3762643870638893,3,coherence_ic,best_dev
+2,raw_return,wavelet,5-21d,0.06498943342570555,3,coherence_ic,worst_dev
+5,linear_return,welch,2-5d,0.40867909599804747,3,corr_ic,best_dev
+2,raw_return,wavelet,5-21d,0.19281737180255787,3,corr_ic,worst_dev

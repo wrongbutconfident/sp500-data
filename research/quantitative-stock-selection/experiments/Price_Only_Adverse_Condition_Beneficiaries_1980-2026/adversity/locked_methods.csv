@@ -1,0 +1,5 @@
+reference,lookback,frequency,q,metric,horizons,dev_ic,type
+equal,10,W,1.0,ordinary_neg_beta,3,0.42528351023215544,control
+equal,10,W,0.1,abs,3,0.41303327817045243,conditional
+cap,3,D,0.1,abs,3,0.40014615545636373,conditional
+cap,3,W,1.0,ordinary_neg_beta,3,0.39892348120880056,control

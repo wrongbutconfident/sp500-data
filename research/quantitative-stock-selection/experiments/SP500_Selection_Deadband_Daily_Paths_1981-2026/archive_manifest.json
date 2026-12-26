@@ -1,0 +1,83 @@
+{
+  "archive": "SP500_Selection_Deadband_Daily_Paths_1981-2026.zip",
+  "archive_sha256": "299b295fa073c5fecb4c7ec7d934174cf7e5c152ae849ba1ee0c8ee33714404c",
+  "archive_bytes": 64491333,
+  "entries": [
+    {
+      "path": "1y_3y_paths.npz",
+      "bytes": 6251032,
+      "sha256": "5cef114d30b295b822ba0bb31887fd8b5bd1052fa3eac0dda0d35efd00ec76d6"
+    },
+    {
+      "path": "1y_3y_replay_paths.npz",
+      "bytes": 6724377,
+      "sha256": "5260b02a2f5921cbc5c23c7c5922d8c577cbcdbe4c1defc3dd2491ff8f9713a3"
+    },
+    {
+      "path": "1y_3y_support.npz",
+      "bytes": 520847,
+      "sha256": "daf3f7d511eeff167063310e3cd10c10d97d6e346770569b524f52e8e4858d52"
+    },
+    {
+      "path": "2y_10y_paths.npz",
+      "bytes": 5944792,
+      "sha256": "9bb74a65fb681122c290ff30211d1d5bb85a5508b0f1910f3977f50ebcd3daa4"
+    },
+    {
+      "path": "2y_10y_replay_paths.npz",
+      "bytes": 6304510,
+      "sha256": "d95f735249847c1084d72f0a12b45e4f3c3625656fb16453b3042d73ed18b19c"
+    },
+    {
+      "path": "2y_10y_support.npz",
+      "bytes": 318522,
+      "sha256": "263a07ee756d5a431e13e070a94ab4e42b2ef1791fb4bc39a30d84f6fae417ef"
+    },
+    {
+      "path": "2y_2y_paths.npz",
+      "bytes": 6261094,
+      "sha256": "874391542a14360cf2967da0e0bafde9bb95aa534d624ae315697bfc2dc1c2fb"
+    },
+    {
+      "path": "2y_2y_replay_paths.npz",
+      "bytes": 6573106,
+      "sha256": "da333c123bb831a7cd4138831cab943dc3cddb26dcb9a0415f2762903c53071b"
+    },
+    {
+      "path": "2y_2y_support.npz",
+      "bytes": 489474,
+      "sha256": "7c3cfa84078ce5f97bfb580c966b1ea6c3ebb1ebda4bbdf5a7f16621d15c6a78"
+    },
+    {
+      "path": "2y_5y_paths.npz",
+      "bytes": 6025715,
+      "sha256": "74ec1149f22fa37f80ff88a0622ea313ed20036d199af14bc80b61f4e95dd074"
+    },
+    {
+      "path": "2y_5y_replay_paths.npz",
+      "bytes": 6370547,
+      "sha256": "15cfc50535ad05c32fd9321115f956124f0adaba25eb02bc67221264610f39a8"
+    },
+    {
+      "path": "2y_5y_support.npz",
+      "bytes": 366333,
+      "sha256": "c4a237e68e9579f5d93190b376f0d94f6161582838aff0974cd5ecc9ad869133"
+    },
+    {
+      "path": "5y_5y_paths.npz",
+      "bytes": 5956203,
+      "sha256": "ae01f9d86c6eab0d55157183f068b0983c8c79f9939d080d9b5ce1a703207d79"
+    },
+    {
+      "path": "5y_5y_replay_paths.npz",
+      "bytes": 6083220,
+      "sha256": "b9c40426babc4165b66dbb3874ebfece2154201b4306af4d88d9ab5715b8b7e1"
+    },
+    {
+      "path": "5y_5y_support.npz",
+      "bytes": 299073,
+      "sha256": "90f4b28fec36d3e5186cbbd7a5bfcc3c75545c83ec320209c48d2c3eb2c210dc"
+    }
+  ],
+  "git_included": []
+}

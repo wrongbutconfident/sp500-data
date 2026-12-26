@@ -1,0 +1,188 @@
+{
+  "archive": "SP500_Sharpe_50_Walk_Forward_1976-2026.zip",
+  "archive_sha256": "bfc432e692c0c8eedc7b103cb0958ad79a103f934eb458adcf2313b23ba7dfba",
+  "archive_bytes": 14580680,
+  "entries": [
+    {
+      "path": "README.md",
+      "bytes": 7731,
+      "sha256": "31dcfd5abd1308ec6126000cc2e3d9e328491e7b077acf94159e8c055481e584"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 48,
+      "sha256": "27f6350e3f9841b33d374566b69aeeaeac08ed7c76e37dc0206895fffb89a51a"
+    },
+    {
+      "path": "extract.py",
+      "bytes": 3807,
+      "sha256": "6692c57abfc2d86b452503baaca6b7cf82b16971cabe051f22f1c25841184191"
+    },
+    {
+      "path": "backtest_sharpe.py",
+      "bytes": 9848,
+      "sha256": "81f2530699cb73b6c6842611fda9c325f9b3904d491e756adcef2374b1905f50"
+    },
+    {
+      "path": "audit.py",
+      "bytes": 3250,
+      "sha256": "a4df1e9eb0ed6f148376ab5ea96664cdf82771ceda521b24eda02d70615e920d"
+    },
+    {
+      "path": "persistence_audit.py",
+      "bytes": 1509,
+      "sha256": "6259414cf711162bd3f83815bda5ae6d6bb428bff787b2eb4acd4ffc286ff9d0"
+    },
+    {
+      "path": "input/no_trade_days.csv",
+      "bytes": 203077,
+      "sha256": "b02752ed51a1fa7b19b0f90771e28cc87a9e546da1e87d8fd559d669da383821"
+    },
+    {
+      "path": "input/first_day_marks.csv",
+      "bytes": 4081715,
+      "sha256": "92ad4679c9caed895f1171ddfc71cda655f49f66fb21a9157b50148183fcd100"
+    },
+    {
+      "path": "input/prior_study_methodology.md",
+      "bytes": 8262,
+      "sha256": "7681078232cc0c10b0540af552f2728fa3405366d6ede6cb5d3943ceb8a3c242"
+    },
+    {
+      "path": "input/cap_weighted_total_return.csv",
+      "bytes": 683,
+      "sha256": "5c76bcab28ad8af81ffa011ede0daa802a6b61b9900b93db6584dc5c0f418f12"
+    },
+    {
+      "path": "input/cohort.csv",
+      "bytes": 6491963,
+      "sha256": "5675e2052c9b02f8b44756a74cbd33425fde456c390a3add7fd0aa4d44032547"
+    },
+    {
+      "path": "input/calendar_rf.csv",
+      "bytes": 1096919,
+      "sha256": "5ebdcb935972bb32f83bfb9ab9c19ebbf5ea930de75d07790656568c8462aa1f"
+    },
+    {
+      "path": "input/DTB3.csv",
+      "bytes": 236017,
+      "sha256": "85d6ec1de96c4a96f35f347d1a10bec9de47fb7e042b476ddd1ae1c5ae006426"
+    },
+    {
+      "path": "input/year_stats.csv",
+      "bytes": 9543509,
+      "sha256": "eb139f326c22296657cda71d3fbd84612de5b5370729efffd25482cc9d66d567"
+    },
+    {
+      "path": "input/prior_study_manifest.json",
+      "bytes": 3099,
+      "sha256": "25b7a650fc3721b284582f5baaa8c17e9dae0b8657bc34cf3c190a035dff2258"
+    },
+    {
+      "path": "results/signal_persistence.csv",
+      "bytes": 7408,
+      "sha256": "bfccf8a3519b3da4f43027229e965379ec034d1d04bb1581a249b801023b8969"
+    },
+    {
+      "path": "results/extreme_signal_selected.csv",
+      "bytes": 667,
+      "sha256": "b85fa359017dc9e232431eea611d8ae329f2a6f8e0c9f3462fc576aaf36077d3"
+    },
+    {
+      "path": "results/top50_signals_holdings.csv",
+      "bytes": 3708965,
+      "sha256": "ed8067639cfeedd4c5d3f0cee1af3f8fa742ed0fa3cf3edf27190161cd4acd19"
+    },
+    {
+      "path": "results/summary.csv",
+      "bytes": 392841,
+      "sha256": "a1b87934fc26a98594a694aa48e338d0b2b5e127e0d82ea68820ef2eaf12c2da"
+    },
+    {
+      "path": "results/manifest.json",
+      "bytes": 933,
+      "sha256": "129d4655dcbfb7530ca125ed8ce032c7890130bf65278587f9c1a258db3d078d"
+    },
+    {
+      "path": "results/overnight_stress.csv",
+      "bytes": 3242,
+      "sha256": "e897aa976a8a9bb8f3eecf4e0a22f6504285173d74960e8269699903d5bde7f2"
+    },
+    {
+      "path": "results/decade_rank_persistence.csv",
+      "bytes": 1366,
+      "sha256": "37f4a0014a3c6b56951845545b2071753d212ebaff3ecb98e494159c04bad01e"
+    },
+    {
+      "path": "results/top50_overlap.csv",
+      "bytes": 5009,
+      "sha256": "bb0a1343543b027274b6967dd331e6df62539174ade906501ae7f8090b21b2e3"
+    },
+    {
+      "path": "results/annual_results.csv",
+      "bytes": 656215,
+      "sha256": "acc80a978e6231bc9c7fda46c9c8c36375e6d8062030bdcfa9a2dcf40b6fbc1e"
+    },
+    {
+      "path": "results/eligibility.csv",
+      "bytes": 897,
+      "sha256": "4ff992c572620e925632db2631cdd68a7113793c74024a5cc94a38f18c0fc119"
+    },
+    {
+      "path": "results/suspension_flagged_holdings.csv",
+      "bytes": 50042,
+      "sha256": "5db3eb37712d9b1792e830a5aef2de5c122f762e219228675beaeb2f81e361e2"
+    },
+    {
+      "path": "results/exceptions.csv",
+      "bytes": 239573,
+      "sha256": "8a5c4bdd210579abae65169465f58bc654086f90dcc603b4bc70067084a4eb50"
+    },
+    {
+      "path": "results/signals.csv",
+      "bytes": 7155531,
+      "sha256": "fbe8094654eb92796b77ff97a3468bcc271bb79f7c898bcc00d8ae2c6fcd61ae"
+    },
+    {
+      "path": "results/holdings_audit.csv",
+      "bytes": 19308065,
+      "sha256": "55bf7deeb5dad81100b68f2e4b3d8277d6ad4d69993e31b1204c939fc49b959b"
+    },
+    {
+      "path": "results/forward_vol_ic_complete_year_only.csv",
+      "bytes": 7702,
+      "sha256": "e5b7ab59f8a69ec4a5a7c92a814915e064a5b2555ac76dfbc8965023ecf03a36"
+    },
+    {
+      "path": "results/decile_spreads.csv",
+      "bytes": 2789,
+      "sha256": "894b8a84b066ca8f85fd2a419908ecaacbee6da048e4c4e95fce58d60008b9da"
+    },
+    {
+      "path": "results/forward_rank_ic.csv",
+      "bytes": 7850,
+      "sha256": "8ee45cbb0eb401b8974b42909172bca5f7d6d55e8fb2b0cb6d8949e619a7c9be"
+    },
+    {
+      "path": "results/decade_forward_ic.csv",
+      "bytes": 1400,
+      "sha256": "d5f8ee86e2c05467b5c56434e76adc514ae6f5ae3aa5b0000cb776dfe4db96f4"
+    }
+  ],
+  "git_included": [
+    "README.md",
+    "requirements.txt",
+    "extract.py",
+    "backtest_sharpe.py",
+    "audit.py",
+    "persistence_audit.py",
+    "input/prior_study_methodology.md",
+    "input/prior_study_manifest.json",
+    "results/signal_persistence.csv",
+    "results/manifest.json",
+    "results/decade_rank_persistence.csv",
+    "results/forward_vol_ic_complete_year_only.csv",
+    "results/decile_spreads.csv",
+    "results/forward_rank_ic.csv"
+  ]
+}

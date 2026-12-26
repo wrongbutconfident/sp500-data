@@ -1,0 +1,68 @@
+{
+  "SP": {
+    "sampled_forward_recomputations": 2000,
+    "max_absolute_error": 2.220446049250313e-16,
+    "columns": 1747,
+    "date_start": "1970-01-02 00:00:00",
+    "date_end": "2026-12-21 00:00:00",
+    "counts": {
+      "1": {
+        "reported_rows": 22544,
+        "available_proxy": 22535,
+        "missing_endpoint": 647,
+        "membership_exit": 1032
+      },
+      "3": {
+        "reported_rows": 21538,
+        "available_proxy": 21529,
+        "missing_endpoint": 1938,
+        "membership_exit": 2906
+      },
+      "5": {
+        "reported_rows": 20530,
+        "available_proxy": 20521,
+        "missing_endpoint": 3057,
+        "membership_exit": 4434
+      },
+      "10": {
+        "reported_rows": 18005,
+        "available_proxy": 17997,
+        "missing_endpoint": 5160,
+        "membership_exit": 6901
+      }
+    }
+  },
+  "World": {
+    "sampled_forward_recomputations": 2000,
+    "max_absolute_error": 2.220446049250313e-16,
+    "columns": 89,
+    "date_start": "1970-01-02 00:00:00",
+    "date_end": "2026-12-21 00:00:00",
+    "counts": {
+      "1": {
+        "reported_rows": 4005,
+        "available_proxy": 3009,
+        "missing_endpoint": 3,
+        "membership_exit": 0
+      },
+      "3": {
+        "reported_rows": 3827,
+        "available_proxy": 2831,
+        "missing_endpoint": 2,
+        "membership_exit": 0
+      },
+      "5": {
+        "reported_rows": 3649,
+        "available_proxy": 2653,
+        "missing_endpoint": 1,
+        "membership_exit": 0
+      },
+      "10": {
+        "reported_rows": 3204,
+        "available_proxy": 2212,
+        "missing_endpoint": 1,
+        "membership_exit": 0
+      }
+    }
+  }
+}

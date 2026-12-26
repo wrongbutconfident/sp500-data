@@ -1,0 +1,9 @@
+        source         target  cost_bps  matched_pairs  mean_cagr_difference  fraction_cagr_improved  mean_vol_difference  mean_sharpe_difference  fraction_sharpe_improved
+       corr_eq        corr_iv        10             50              0.000352                    0.52            -0.019144                0.045843                      1.00
+       corr_iv         maxdiv        10             50              0.000415                    0.50             0.000715                0.000426                      0.48
+       corr_eq growth_corr_eq        10             50              0.006656                    0.84            -0.006522                0.049978                      0.86
+       corr_iv growth_corr_iv        10             50              0.006004                    0.86             0.000468                0.034068                      0.86
+        maxdiv  growth_maxdiv        10             50              0.000600                    0.60            -0.000349                0.004212                      0.62
+     growth_eq  growth_maxdiv        10             50              0.000367                    0.52            -0.043567                0.087905                      0.98
+growth_corr_eq growth_corr_iv        10             50             -0.000300                    0.44            -0.012154                0.029933                      1.00
+growth_corr_iv  growth_maxdiv        10             50             -0.004988                    0.10            -0.000102               -0.029430                      0.10

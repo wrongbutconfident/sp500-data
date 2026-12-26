@@ -1,0 +1,6 @@
+numpy>=1.26
+pandas>=2.2
+# Optional for regenerating first-day marks:
+duckdb>=1.0
+# Optional for plotting:
+matplotlib>=3.8

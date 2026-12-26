@@ -1,0 +1,12 @@
+test_daily_member_exit_one_trading_day_after_removal (test_recovered_engine.RecoveryTests.test_daily_member_exit_one_trading_day_after_removal) ... ok
+test_full_exit_ignores_minimum_trade_threshold (test_recovered_engine.RecoveryTests.test_full_exit_ignores_minimum_trade_threshold) ... ok
+test_large_minimum_suppresses_small_nonzero_target (test_recovered_engine.RecoveryTests.test_large_minimum_suppresses_small_nonzero_target) ... ok
+test_no_rebalance_on_non_signal_day (test_recovered_engine.RecoveryTests.test_no_rebalance_on_non_signal_day) ... ok
+test_pending_buy_canceled_when_membership_ends_before_fill (test_recovered_engine.RecoveryTests.test_pending_buy_canceled_when_membership_ends_before_fill) ... ok
+test_report_explicit_utf8 (test_recovered_engine.RecoveryTests.test_report_explicit_utf8) ... ok
+test_zero_minimum_allows_small_trade (test_recovered_engine.RecoveryTests.test_zero_minimum_allows_small_trade) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.113s
+
+OK

@@ -1,0 +1,13 @@
+{
+  "sp_prices.parquet": "2781c722b912387240f8420bc584f38730018ebd31b3997a537eae245369cf3e",
+  "benchmark_returns.parquet": "c78b2068d03155076dbf15638fc2cee59096160f6683bbe5c32294efea69661c",
+  "prior_sync_findings.md": "08793d624ea993ba91af4932c2b3e110f1d42b9c90d11866c61519fc5fe9a141",
+  "world_prices.parquet": "ca653d130a2037f678c55ed40490a28f0f307d581827ce558cab562cf33fb07e",
+  "membership.parquet": "555b4461ce48007fbd88e06c851556980b3f8be4424289f7c71362179f538556",
+  "SP_stock_year.parquet": "e219ea33451051426230128de083d081cf62e7c98603e57f22a300ccef46416e",
+  "calendar_rf.csv": "5ebdcb935972bb32f83bfb9ab9c19ebbf5ea930de75d07790656568c8462aa1f",
+  "prior_adverse_locks.csv": "8c6ffd41b91dfc36694e3e76d3b554928d93ebe9673e7866251678db4c51552d",
+  "new_manifest.json": "76314c8a1dcfb9a41cd59fed39aa6e38252ac68f861abc03a9c6826ea27cffd9",
+  "World_stock_year.parquet": "a79b0c249e440091bc444c5fa7d8177949cd989d8db34d8db5a735d9926ad49d",
+  "derived_hashes.json": "9546739d186dacdf46239c14c77fc2360f220185bc2c9439c9c811f7d481b490"
+}

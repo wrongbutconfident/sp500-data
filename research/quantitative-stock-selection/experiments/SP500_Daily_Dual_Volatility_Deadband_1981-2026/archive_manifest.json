@@ -1,0 +1,190 @@
+{
+  "archive": "SP500_Daily_Dual_Volatility_Deadband_1981-2026.zip",
+  "archive_sha256": "c06aea2ffa4ee3d9c12928ae6911ef7cfd0b51f385eb1f68d281c354f6f419de",
+  "archive_bytes": 46133992,
+  "entries": [
+    {
+      "path": "inputs/no_trade_days.csv",
+      "bytes": 203077,
+      "sha256": "b02752ed51a1fa7b19b0f90771e28cc87a9e546da1e87d8fd559d669da383821"
+    },
+    {
+      "path": "inputs/first_day_marks.csv",
+      "bytes": 4081715,
+      "sha256": "92ad4679c9caed895f1171ddfc71cda655f49f66fb21a9157b50148183fcd100"
+    },
+    {
+      "path": "inputs/membership_intervals.parquet",
+      "bytes": 36152,
+      "sha256": "a68fc79922980db6545d2d23e2e2ad8ac90c0a03072efeeb3dcbe1f73349998b"
+    },
+    {
+      "path": "inputs/prior_study_methodology.md",
+      "bytes": 8262,
+      "sha256": "7681078232cc0c10b0540af552f2728fa3405366d6ede6cb5d3943ceb8a3c242"
+    },
+    {
+      "path": "inputs/cap_weighted_total_return.csv",
+      "bytes": 683,
+      "sha256": "5c76bcab28ad8af81ffa011ede0daa802a6b61b9900b93db6584dc5c0f418f12"
+    },
+    {
+      "path": "inputs/cohort.csv",
+      "bytes": 6491963,
+      "sha256": "5675e2052c9b02f8b44756a74cbd33425fde456c390a3add7fd0aa4d44032547"
+    },
+    {
+      "path": "inputs/calendar_rf.csv",
+      "bytes": 1096919,
+      "sha256": "5ebdcb935972bb32f83bfb9ab9c19ebbf5ea930de75d07790656568c8462aa1f"
+    },
+    {
+      "path": "inputs/DTB3.csv",
+      "bytes": 236017,
+      "sha256": "85d6ec1de96c4a96f35f347d1a10bec9de47fb7e042b476ddd1ae1c5ae006426"
+    },
+    {
+      "path": "inputs/year_stats.csv",
+      "bytes": 9543509,
+      "sha256": "eb139f326c22296657cda71d3fbd84612de5b5370729efffd25482cc9d66d567"
+    },
+    {
+      "path": "inputs/prior_study_manifest.json",
+      "bytes": 3099,
+      "sha256": "25b7a650fc3721b284582f5baaa8c17e9dae0b8657bc34cf3c190a035dff2258"
+    },
+    {
+      "path": "engine.cpp",
+      "bytes": 9419,
+      "sha256": "16dbaf708b11b837cce2ada7f6d81609d2c843e991d6f6758df89d74f4bb9a50"
+    },
+    {
+      "path": "results/paths_traded_1999.npz",
+      "bytes": 5412656,
+      "sha256": "6d5a05725e51cf7cb4edf5ee02c0d14e26fb7db5158c003e2dbf92fa77ea4954"
+    },
+    {
+      "path": "results/paths_traded_2019.npz",
+      "bytes": 1541337,
+      "sha256": "51bb98396adab67d78a7a09ef1297fb7d8d07c53f5cb6f51627a29122bb3c105"
+    },
+    {
+      "path": "results/summary.csv",
+      "bytes": 8015768,
+      "sha256": "4b1c16019cdabb02053babce698ab64591edfdd54aaaac04ebf8bd4aa0338189"
+    },
+    {
+      "path": "results/fixed_count_reference.csv",
+      "bytes": 2930316,
+      "sha256": "469e6e275528991e930a7ad99b72014fb40fe57276878fb9717a14a534c84e94"
+    },
+    {
+      "path": "results/manifest.json",
+      "bytes": 2054,
+      "sha256": "dc2a2c58258a32b2b561b44bff70d0df98f56f888e4d94d73be60b88e721287d"
+    },
+    {
+      "path": "results/audit.csv",
+      "bytes": 7110,
+      "sha256": "117810dac5fca4b1ae39c50e98f84c7d41dd6215899aa0fa62be78bcc8d1550c"
+    },
+    {
+      "path": "results/paths_member_1981.npz",
+      "bytes": 8768553,
+      "sha256": "c780fa01a6dad306e8156dd68be6a94c70df1f619efe9a643223235f96332966"
+    },
+    {
+      "path": "results/latest_holdings.csv",
+      "bytes": 187954,
+      "sha256": "b96c9875e831e49ab8e47812653cab3cb8484d04cfd9f7d0d10030a731987408"
+    },
+    {
+      "path": "results/target_events.csv.gz",
+      "bytes": 145823,
+      "sha256": "483ad50b59be85f40c22338d1b450603b2c302db913575718b55c967c0704b3e"
+    },
+    {
+      "path": "results/input_tickers.csv",
+      "bytes": 1582,
+      "sha256": "7ff194cc05fd47d1889d4963037a51efbdcf826d88517d2ef90f56fb3483900e"
+    },
+    {
+      "path": "results/monthly_free_reference.csv",
+      "bytes": 1281991,
+      "sha256": "1542a400f004bb3a83a299400090967052f6723ea57483007117f94990d77e2e"
+    },
+    {
+      "path": "results/paths_member_2011.npz",
+      "bytes": 3080965,
+      "sha256": "f5f2c62c87bd7c68c7ee37b26dd1d3da2feef4019fe60dd0e805ebc23bb5634a"
+    },
+    {
+      "path": "results/paths_traded_1981.npz",
+      "bytes": 8829161,
+      "sha256": "b3a05fe196cee4ba36653d8e4523cc2dee8b80958124865a41afa500599a5daa"
+    },
+    {
+      "path": "results/paths_member_2019.npz",
+      "bytes": 1553106,
+      "sha256": "e86abb54cea6de1a39315b11ea0b6909f3bc70bb1e8107e1482591cf81fc96ca"
+    },
+    {
+      "path": "results/paths_member_1999.npz",
+      "bytes": 5385730,
+      "sha256": "5409caa9619f9829a130346bc5278375682ba286a5003c7364475aab4b57c912"
+    },
+    {
+      "path": "results/paths_traded_2011.npz",
+      "bytes": 3075360,
+      "sha256": "feb33cd98ad7c5517af7ab40d8d363b2aeb5f513c95c19d86a7cdc2578d27c2d"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5535,
+      "sha256": "4ab5bcceb0268e81b3a35297ecf1ddae17f41400b725f04eb2d4fded6a331f31"
+    },
+    {
+      "path": "prior_manifest.json",
+      "bytes": 1324,
+      "sha256": "4640d8417881d6af716a8b0c54bff795a733500a6e31f11a6ef3463131ba1b6c"
+    },
+    {
+      "path": "test_engine.py",
+      "bytes": 1211,
+      "sha256": "e79e357cc6cba3c6abc5989474e3bb6a6f6a7c9c5e98a8abfbfa7c171e3b10cd"
+    },
+    {
+      "path": "audit.py",
+      "bytes": 1752,
+      "sha256": "bd1d1d4a339e2c86492fc270fe70896266b7024067f5292418b3b81d550fedcd"
+    },
+    {
+      "path": "prepare.py",
+      "bytes": 2732,
+      "sha256": "d1b38449dd640ac344934d3a94250a7ccd9b1c44ca9ac9c3fa71a044c0cc3879"
+    },
+    {
+      "path": "run.py",
+      "bytes": 7556,
+      "sha256": "3586de7593853d8b0d3752287cdc22bee341bca4c5868662de89799a9e97d3fe"
+    },
+    {
+      "path": "S&P500_subset.ods",
+      "bytes": 30529,
+      "sha256": "5c1fd11a64ca0ca8ab6d20f611af7d64e72b49dba6d85ee05354cc2af2103f52"
+    }
+  ],
+  "git_included": [
+    "inputs/prior_study_methodology.md",
+    "inputs/prior_study_manifest.json",
+    "engine.cpp",
+    "results/manifest.json",
+    "results/audit.csv",
+    "README.md",
+    "prior_manifest.json",
+    "test_engine.py",
+    "audit.py",
+    "prepare.py",
+    "run.py"
+  ]
+}

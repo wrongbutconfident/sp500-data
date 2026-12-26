@@ -1,0 +1,16 @@
+{
+  "prior_source_hashes": {
+    "prices.parquet": "f0a4a3f656cd9b2e22b5b9ef2eb1b83dc1181ca9767ec7fa01fba3563b0f2a4e",
+    "membership_intervals.parquet": "a68fc79922980db6545d2d23e2e2ad8ac90c0a03072efeeb3dcbe1f73349998b",
+    "no_trade_days.csv": "b02752ed51a1fa7b19b0f90771e28cc87a9e546da1e87d8fd559d669da383821"
+  },
+  "frozen_inputs": {
+    "sp500_returns.parquet": "671ec1ea684b170a5ce4f9358b2b27e7b4d59eebb3d0dd8f0b93863925ec2db4",
+    "world_returns.parquet": "e9a5421a4a662f21e9eeddc35a352cd82070f2030873d3bd91dd0cd5750f8079",
+    "membership.parquet": "24b0c3f6aaf82765e58d7567ac596a2dc1a1170331b3ec38ec512908a116d241",
+    "benchmark_returns.parquet": "c78b2068d03155076dbf15638fc2cee59096160f6683bbe5c32294efea69661c",
+    "world_prices.parquet": "11e3cf9e17a529876641602ef6b5c4dbc0302ed50a425407844004be608ca62f",
+    "candidates.csv": "2a8e8d12781bf61ba43bfe44d4e743f2ff8521df1a342567fa6df9feab148125",
+    "CALM.json": "5c0aedb4e1212be227f4a3f25265713341d09300771f4ef6cae4b00e536e0f41"
+  }
+}

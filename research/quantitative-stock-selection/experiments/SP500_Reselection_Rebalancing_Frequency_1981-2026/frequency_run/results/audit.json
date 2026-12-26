@@ -1,0 +1,20 @@
+{
+  "daily_rows": 11586,
+  "daily_columns": 448,
+  "annual_max_reconciliation_error": 1.1474568517577666e-10,
+  "signals_before_execution": true,
+  "all_correlation_caps_satisfied": true,
+  "cost_monotonic": true,
+  "annual_rosters_exact": 46,
+  "annual_rosters_total": 46,
+  "annual_selections_exact": 322,
+  "annual_selections_total": 322,
+  "forced_exit_ticker_dates": 205,
+  "forced_exit_stale_over_1_session": 53,
+  "forced_exit_removal_day_quote_exists": 70,
+  "over_50_held_events": 76,
+  "selected_untradeable_events": 55,
+  "frozen_held_events": 127,
+  "selection_untradeable_events": 3,
+  "max_stale_weight_all": 0.0423063578533886
+}

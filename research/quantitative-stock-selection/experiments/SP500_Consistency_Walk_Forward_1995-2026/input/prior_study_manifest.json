@@ -1,0 +1,58 @@
+{
+  "input_sha256": {
+    "wiki_2019.csv": "761a566cbee92135471bd409b20d4d97c147730c046985ccd73a894dbe57862c",
+    "wiki_2020.csv": "a76b17d94162cc106501e3ad8c2469c6b29e43b6aebbd831503b94ac4adef493",
+    "no_trade_days.csv": "b02752ed51a1fa7b19b0f90771e28cc87a9e546da1e87d8fd559d669da383821",
+    "membership_intervals.parquet": "a68fc79922980db6545d2d23e2e2ad8ac90c0a03072efeeb3dcbe1f73349998b",
+    "exit_gaps.csv": "7fd978df63316793d0b9c7497ba13aa48789f71c02b2db919e884fb0f215364a",
+    "wiki_2018.csv": "f430bc6a3b51941436d75a6fccd1d5fce88fe19b5ff31df4697dfa521c2ab5f0",
+    "wiki_2024.csv": "62f5e7f01dcb86ddb6bb4ea24694ef3cde7f2bedb8276c24f5c5e39bcba62fec",
+    "wiki_2009.csv": "600c52455149f0b5bd5bc362a604ffddeaecd0459f18d6e8ee6765de612750fb",
+    "wiki_2014.csv": "7cd2bc3b275b23c92aa1974261b77defb9dae33269196034ca40cc7ef57bdeb7",
+    "wiki_2016.csv": "3b1121ef6a8fad00a47b699a05f604eaae6e99e1105967c6c001305e017b8f77",
+    "wiki_2012.csv": "783090a827a59928ce51b0d53fc16ad5556fa572ce27cf2bb21bf51972007021",
+    "crsp_permnos.csv": "e05aed933a8e671eff7d3c14b9a54e452e24d244c0164a80238fd01bd4ada220",
+    "wiki_2025.csv": "18126e4440f5013fc8170dd888b9a3ea61f23c65bca17496db656a9fa5cee271",
+    "wiki_2011.csv": "f3b73adabac9b234825b92dcdf633a7535eecceaa5abdca959a19aa328093f85",
+    "wiki_2026.csv": "4714aac203f15340a53dc0f0242d08de4235cd372321ff0615cad72aff3b494b",
+    "wiki_2013.csv": "4adacb5276073daa9f6755ff268f86537e1c5f496f33e8767606448dafcad7b4",
+    "wiki_2027.csv": "f5b67659d15bde30645448334637c749274c2d60679c30aa03eb7b243eb7669a",
+    "prices.parquet": "188b004a9a226105a4ceda00b1cd24a4c825297ce68e3028934479221eca9b68",
+    "wiki_2021.csv": "260c3f366f67efdfb59bcbce474d69b5b61294ac6b633907a1d209c1077a0f7a",
+    "wiki_2010.csv": "deabdfa6421c8e517183cb475002eaeb081ce4d465831dcb150092e12c51bfd6",
+    "wiki_2008.csv": "e274dfef3a3470211515c9fe3a38d516f083468b38d88a54fae899035b976036",
+    "wiki_2023.csv": "da67f994183a255181c5773a993f1a75304092a5288002cb9d02122155cd5313",
+    "wiki_2017.csv": "b9870368872375abf44d016f86f49d88663195a058503210f7a328fdf1f5b1d4",
+    "wiki_2015.csv": "cdfc9b53cd1db3a1bae7928be1ee56419a0da54be0ed717e8ddbcd757abb9dd8",
+    "wiki_2022.csv": "5a78e839d8cec44e6f6e1fd11c654b1e3359c315890c8a3b1d7a0bfab3e69ead",
+    "S&P500 Return YTD 2026.ods": "6e5a392c842a248eaa0e62f6f5f5089c2d7e80a87fb2707c483fe5cd56e017bc"
+  },
+  "historical_observations": 27427,
+  "supplied_observations": 497,
+  "ranked_years": 56,
+  "security_labels": 1706,
+  "history_status": {
+    "ok": 27720,
+    "ok_exit_last_trade_proxy": 207,
+    "carried_end_unresolved": 97,
+    "carried_start_untradeable": 9,
+    "unresolved_exit_gap": 5,
+    "missing_or_nonpositive_start": 5,
+    "ok_exit_gap_next_trade_raw_ratio": 3,
+    "missing_or_negative_end": 1
+  },
+  "identity_2026": {
+    "active_release_exact_normalized": 497
+  },
+  "classification_status": {
+    "unclassified": 19019,
+    "exact_dated_ticker": 8831,
+    "explicit_rename_alias": 74
+  },
+  "versions": {
+    "duckdb": "2.0.1",
+    "pandas": "2.2.3",
+    "numpy": "2.3.5"
+  },
+  "date_max": "2026-12-21"
+}

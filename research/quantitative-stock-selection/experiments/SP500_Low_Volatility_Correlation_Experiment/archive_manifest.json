@@ -1,0 +1,54 @@
+{
+  "archive": "SP500_Low_Volatility_Correlation_Experiment.zip",
+  "archive_sha256": "49f58c3fd845cf7b37124cdbe7249a047cd3fe02d64832ea0b0e15e7095add34",
+  "archive_bytes": 364091,
+  "entries": [
+    {
+      "path": "README.md",
+      "bytes": 2874,
+      "sha256": "573d4fc0b79942814bfb3fa6ff4898c2707a06577702aeb5cabb7774d0be4083"
+    },
+    {
+      "path": "experiment.py",
+      "bytes": 6052,
+      "sha256": "1fb2cda891948d2e1c9485994c6f851f6459d8a152ef8870ae1e5910042813d4"
+    },
+    {
+      "path": "results/summary.csv",
+      "bytes": 8746,
+      "sha256": "97cd407cf93d2b42832f32143ab2ce1a362bd6cbfb6067a2525927024eb238c1"
+    },
+    {
+      "path": "results/annual.csv",
+      "bytes": 97937,
+      "sha256": "92d5ee9c4a7bb339795fb1e8c0693deec9a66251ad1eb2122f8be0793da35fe3"
+    },
+    {
+      "path": "results/time_scale_ic.csv",
+      "bytes": 16614,
+      "sha256": "06c3260665771beabbe39f666bdde5758817d374ef2696c65ba815b49659c1d9"
+    },
+    {
+      "path": "results/sampling_scale.csv",
+      "bytes": 3636,
+      "sha256": "c2312f2d7438319175062671c2d558b72a2b42097082949e73175826861c0a32"
+    },
+    {
+      "path": "results/holdings.csv",
+      "bytes": 1537069,
+      "sha256": "b99979554f5048ec3989d576a8f2c81231575b134d7242913a51b81eabea441b"
+    },
+    {
+      "path": "results/selection_details.csv",
+      "bytes": 32476,
+      "sha256": "8dc332fc0e2a5f0ccfebc42f7f0752d1a225e59032f1796700c2b8c6c3716c1e"
+    }
+  ],
+  "git_included": [
+    "README.md",
+    "experiment.py",
+    "results/summary.csv",
+    "results/time_scale_ic.csv",
+    "results/sampling_scale.csv"
+  ]
+}

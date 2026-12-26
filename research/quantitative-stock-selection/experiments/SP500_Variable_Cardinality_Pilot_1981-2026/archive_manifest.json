@@ -1,0 +1,202 @@
+{
+  "archive": "SP500_Variable_Cardinality_Pilot_1981-2026.zip",
+  "archive_sha256": "86ee2a02de8cd554549939bd256dd03b9705f66788430d3153642094f2b634fc",
+  "archive_bytes": 21897980,
+  "entries": [
+    {
+      "path": "inputs/no_trade_days.csv",
+      "bytes": 203077,
+      "sha256": "b02752ed51a1fa7b19b0f90771e28cc87a9e546da1e87d8fd559d669da383821"
+    },
+    {
+      "path": "inputs/first_day_marks.csv",
+      "bytes": 4081715,
+      "sha256": "92ad4679c9caed895f1171ddfc71cda655f49f66fb21a9157b50148183fcd100"
+    },
+    {
+      "path": "inputs/membership_intervals.parquet",
+      "bytes": 36152,
+      "sha256": "a68fc79922980db6545d2d23e2e2ad8ac90c0a03072efeeb3dcbe1f73349998b"
+    },
+    {
+      "path": "inputs/prior_study_methodology.md",
+      "bytes": 8262,
+      "sha256": "7681078232cc0c10b0540af552f2728fa3405366d6ede6cb5d3943ceb8a3c242"
+    },
+    {
+      "path": "inputs/cap_weighted_total_return.csv",
+      "bytes": 683,
+      "sha256": "5c76bcab28ad8af81ffa011ede0daa802a6b61b9900b93db6584dc5c0f418f12"
+    },
+    {
+      "path": "inputs/cohort.csv",
+      "bytes": 6491963,
+      "sha256": "5675e2052c9b02f8b44756a74cbd33425fde456c390a3add7fd0aa4d44032547"
+    },
+    {
+      "path": "inputs/calendar_rf.csv",
+      "bytes": 1096919,
+      "sha256": "5ebdcb935972bb32f83bfb9ab9c19ebbf5ea930de75d07790656568c8462aa1f"
+    },
+    {
+      "path": "inputs/DTB3.csv",
+      "bytes": 236017,
+      "sha256": "85d6ec1de96c4a96f35f347d1a10bec9de47fb7e042b476ddd1ae1c5ae006426"
+    },
+    {
+      "path": "inputs/year_stats.csv",
+      "bytes": 9543509,
+      "sha256": "eb139f326c22296657cda71d3fbd84612de5b5370729efffd25482cc9d66d567"
+    },
+    {
+      "path": "inputs/prior_study_manifest.json",
+      "bytes": 3099,
+      "sha256": "25b7a650fc3721b284582f5baaa8c17e9dae0b8657bc34cf3c190a035dff2258"
+    },
+    {
+      "path": "engine.cpp",
+      "bytes": 7728,
+      "sha256": "b32f4323bd36fa5b9888ff69fb365e9feb362960f3c646ac3c22c321e48f02ba"
+    },
+    {
+      "path": "results/paths_1999.npz",
+      "bytes": 716490,
+      "sha256": "7e5336e0ec65bd209d11846d7919d401985a926199a87a1db1d2ad12c823d2c1"
+    },
+    {
+      "path": "results/summary.csv",
+      "bytes": 1281991,
+      "sha256": "1542a400f004bb3a83a299400090967052f6723ea57483007117f94990d77e2e"
+    },
+    {
+      "path": "results/identity_audit.csv",
+      "bytes": 4533,
+      "sha256": "f964d4d1ddf99412e9efde9dd102901d534d32ab67334c0ad11f443ff753b15e"
+    },
+    {
+      "path": "results/manifest.json",
+      "bytes": 2096,
+      "sha256": "26dc133bf6658672b44e87f10c0f9ef977849cf6ca9ce5b13e7cf14af29afc83"
+    },
+    {
+      "path": "results/paths_1981.npz",
+      "bytes": 1199185,
+      "sha256": "b303a41f8e16884b3f0e605d67332e21500580188503b2a8d2240807f8ab88c0"
+    },
+    {
+      "path": "results/latest_targets.csv",
+      "bytes": 13699,
+      "sha256": "7d78696c3ca37ad4e6078702fe03ac74a83db6299062785689e65ed19afb619e"
+    },
+    {
+      "path": "results/target_events.csv.gz",
+      "bytes": 13943,
+      "sha256": "3a0b8d8ceb7a4e998c8b0eab9c1b38b2dc2a947e2dcb82efaf508cbd2f7eca44"
+    },
+    {
+      "path": "results/eligibility.csv",
+      "bytes": 9408,
+      "sha256": "b70e5ad371534ff1a7cb76db66c9135937bec1275c24821d23a9189aba8faae5"
+    },
+    {
+      "path": "results/full_universe_comparison.csv",
+      "bytes": 27955,
+      "sha256": "6f2df1cdd0bc6e6abbb306a9c09cb3d3f4d642da822e5b1a0a7c1a870d726855"
+    },
+    {
+      "path": "results/fixed_count_comparison.csv",
+      "bytes": 2930316,
+      "sha256": "469e6e275528991e930a7ad99b72014fb40fe57276878fb9717a14a534c84e94"
+    },
+    {
+      "path": "results/paths_2011.npz",
+      "bytes": 399786,
+      "sha256": "154737d5cad4fd2107cc47a5eb0a1fc70a0a1c626517574776f6b5643f3b0c21"
+    },
+    {
+      "path": "results/cap_benchmark.csv",
+      "bytes": 244,
+      "sha256": "348bf3ab3ef093a625747aa9fd6fe2c4e886083cd8291cff3c02edf1b60de268"
+    },
+    {
+      "path": "results/paths_2019.npz",
+      "bytes": 211893,
+      "sha256": "ad54103a47edc9f89be2d3df097a6ce093d5c86bdfd2e14bf14ffc89f1790824"
+    },
+    {
+      "path": "results/input_tickers.csv",
+      "bytes": 1582,
+      "sha256": "7ff194cc05fd47d1889d4963037a51efbdcf826d88517d2ef90f56fb3483900e"
+    },
+    {
+      "path": "results/support_audit.csv",
+      "bytes": 1509,
+      "sha256": "de4efe0d61c4d6c08f06940c8f661fd60c2cd5c0fd7755fb7adc6e1899414dd9"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4805,
+      "sha256": "3d3b8c7e59ba7be881900bf2dba69167d33377c1b1138ac218682ea545a5d972"
+    },
+    {
+      "path": "prior_manifest.json",
+      "bytes": 1324,
+      "sha256": "4640d8417881d6af716a8b0c54bff795a733500a6e31f11a6ef3463131ba1b6c"
+    },
+    {
+      "path": "test_engine.py",
+      "bytes": 2009,
+      "sha256": "e7a2016043f8d9916b01cc8208f35deda88bbb789459826233aa9686b89e0c60"
+    },
+    {
+      "path": "audit.py",
+      "bytes": 1515,
+      "sha256": "24b63f4e0d6c3471f9d9b12d0bc2ede8bf2fe214f358c7a2ac92be6e208bae58"
+    },
+    {
+      "path": "prior/2y_2y_paths.npz",
+      "bytes": 6261094,
+      "sha256": "874391542a14360cf2967da0e0bafde9bb95aa534d624ae315697bfc2dc1c2fb"
+    },
+    {
+      "path": "prior/1y_3y_paths.npz",
+      "bytes": 6251032,
+      "sha256": "5cef114d30b295b822ba0bb31887fd8b5bd1052fa3eac0dda0d35efd00ec76d6"
+    },
+    {
+      "path": "prepare.py",
+      "bytes": 2732,
+      "sha256": "d1b38449dd640ac344934d3a94250a7ccd9b1c44ca9ac9c3fa71a044c0cc3879"
+    },
+    {
+      "path": "PRIOR_METHOD.md",
+      "bytes": 6623,
+      "sha256": "8be06ca0f899058f09c0f49be4f750e31cb38137314c1182f2d446f6028dab1c"
+    },
+    {
+      "path": "run.py",
+      "bytes": 9861,
+      "sha256": "64efe004cb54533528eb704a11955219ac25390264106f8d36190da5142b356e"
+    },
+    {
+      "path": "S&P500_subset.ods",
+      "bytes": 30529,
+      "sha256": "5c1fd11a64ca0ca8ab6d20f611af7d64e72b49dba6d85ee05354cc2af2103f52"
+    }
+  ],
+  "git_included": [
+    "inputs/prior_study_methodology.md",
+    "inputs/prior_study_manifest.json",
+    "engine.cpp",
+    "results/manifest.json",
+    "results/full_universe_comparison.csv",
+    "results/support_audit.csv",
+    "README.md",
+    "prior_manifest.json",
+    "test_engine.py",
+    "audit.py",
+    "prepare.py",
+    "PRIOR_METHOD.md",
+    "run.py"
+  ]
+}

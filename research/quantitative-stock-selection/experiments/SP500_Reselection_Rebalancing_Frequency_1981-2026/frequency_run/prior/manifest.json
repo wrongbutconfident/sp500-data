@@ -1,0 +1,16 @@
+{
+  "price_sha256": "188b004a9a226105a4ceda00b1cd24a4c825297ce68e3028934479221eca9b68",
+  "inputs": {
+    "no_trade_days.csv": "b02752ed51a1fa7b19b0f90771e28cc87a9e546da1e87d8fd559d669da383821",
+    "first_day_marks.csv": "92ad4679c9caed895f1171ddfc71cda655f49f66fb21a9157b50148183fcd100",
+    "prior_study_methodology.md": "7681078232cc0c10b0540af552f2728fa3405366d6ede6cb5d3943ceb8a3c242",
+    "cap_weighted_total_return.csv": "5c76bcab28ad8af81ffa011ede0daa802a6b61b9900b93db6584dc5c0f418f12",
+    "cohort.csv": "5675e2052c9b02f8b44756a74cbd33425fde456c390a3add7fd0aa4d44032547",
+    "calendar_rf.csv": "5ebdcb935972bb32f83bfb9ab9c19ebbf5ea930de75d07790656568c8462aa1f",
+    "DTB3.csv": "85d6ec1de96c4a96f35f347d1a10bec9de47fb7e042b476ddd1ae1c5ae006426",
+    "year_stats.csv": "eb139f326c22296657cda71d3fbd84612de5b5370729efffd25482cc9d66d567",
+    "prior_study_manifest.json": "25b7a650fc3721b284582f5baaa8c17e9dae0b8657bc34cf3c190a035dff2258"
+  },
+  "numpy": "2.3.5",
+  "pandas": "2.2.3"
+}

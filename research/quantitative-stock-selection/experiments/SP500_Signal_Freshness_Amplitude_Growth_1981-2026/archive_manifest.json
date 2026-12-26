@@ -1,0 +1,278 @@
+{
+  "archive": "SP500_Signal_Freshness_Amplitude_Growth_1981-2026.zip",
+  "archive_sha256": "77d43597c8adeeebcfdd34db0cd38141712d68c2c74b6ab8a3bd934347bf90c0",
+  "archive_bytes": 87501450,
+  "entries": [
+    {
+      "path": "signal_delivery/inputs/no_trade_days.csv",
+      "bytes": 203077,
+      "sha256": "b02752ed51a1fa7b19b0f90771e28cc87a9e546da1e87d8fd559d669da383821"
+    },
+    {
+      "path": "signal_delivery/inputs/first_day_marks.csv",
+      "bytes": 4081715,
+      "sha256": "92ad4679c9caed895f1171ddfc71cda655f49f66fb21a9157b50148183fcd100"
+    },
+    {
+      "path": "signal_delivery/inputs/membership_intervals.parquet",
+      "bytes": 36152,
+      "sha256": "a68fc79922980db6545d2d23e2e2ad8ac90c0a03072efeeb3dcbe1f73349998b"
+    },
+    {
+      "path": "signal_delivery/inputs/prior_study_methodology.md",
+      "bytes": 8262,
+      "sha256": "7681078232cc0c10b0540af552f2728fa3405366d6ede6cb5d3943ceb8a3c242"
+    },
+    {
+      "path": "signal_delivery/inputs/cap_weighted_total_return.csv",
+      "bytes": 683,
+      "sha256": "5c76bcab28ad8af81ffa011ede0daa802a6b61b9900b93db6584dc5c0f418f12"
+    },
+    {
+      "path": "signal_delivery/inputs/cohort.csv",
+      "bytes": 6491963,
+      "sha256": "5675e2052c9b02f8b44756a74cbd33425fde456c390a3add7fd0aa4d44032547"
+    },
+    {
+      "path": "signal_delivery/inputs/calendar_rf.csv",
+      "bytes": 1096919,
+      "sha256": "5ebdcb935972bb32f83bfb9ab9c19ebbf5ea930de75d07790656568c8462aa1f"
+    },
+    {
+      "path": "signal_delivery/inputs/annual_rankings.csv",
+      "bytes": 9836711,
+      "sha256": "8418d34778fb7652802191a711fb4e5d8d1a9cefd839529c2f5e291408e59f7e"
+    },
+    {
+      "path": "signal_delivery/inputs/DTB3.csv",
+      "bytes": 236017,
+      "sha256": "85d6ec1de96c4a96f35f347d1a10bec9de47fb7e042b476ddd1ae1c5ae006426"
+    },
+    {
+      "path": "signal_delivery/inputs/year_stats.csv",
+      "bytes": 9543509,
+      "sha256": "eb139f326c22296657cda71d3fbd84612de5b5370729efffd25482cc9d66d567"
+    },
+    {
+      "path": "signal_delivery/inputs/prior_study_manifest.json",
+      "bytes": 3099,
+      "sha256": "25b7a650fc3721b284582f5baaa8c17e9dae0b8657bc34cf3c190a035dff2258"
+    },
+    {
+      "path": "signal_delivery/freshness_robustness.txt",
+      "bytes": 2539,
+      "sha256": "b2a58304e41e0fffb2d8e6fab32b0a4bddc0c33789979613c156f44d6d596182"
+    },
+    {
+      "path": "signal_delivery/growth_audit.py",
+      "bytes": 2966,
+      "sha256": "58b49d331c18c226b64c8c2b8df8f38a89bc7fce2471e1d255808a3ee8a88a34"
+    },
+    {
+      "path": "signal_delivery/prior_frequency_summary.csv",
+      "bytes": 1432158,
+      "sha256": "9a9e3d07bdc06544910d0cc61ef041f4d2486a6ddd7a05bee4e3ce7526c46671"
+    },
+    {
+      "path": "signal_delivery/results/method_means.csv",
+      "bytes": 821,
+      "sha256": "0f9747f5b4198a22a3ee5c7f4d955239f83fc3d26b625ee91a52def7b2938cd4"
+    },
+    {
+      "path": "signal_delivery/results/freshness_subperiod.csv",
+      "bytes": 8501,
+      "sha256": "9e8300571e223e8edae6e8666b33997067a5abe64d64b30427c6109a2a51170e"
+    },
+    {
+      "path": "signal_delivery/results/audit.json",
+      "bytes": 692,
+      "sha256": "9cead580c03de213bdb9f592aa1e49bb293d8803683a487334ddc0fed7c258e0"
+    },
+    {
+      "path": "signal_delivery/results/summary.csv",
+      "bytes": 4606333,
+      "sha256": "4959ac45258c9e395bd95356b3e63938bbeab51c53efd4d74f723962a5d23d9b"
+    },
+    {
+      "path": "signal_delivery/results/annual.csv",
+      "bytes": 7333560,
+      "sha256": "b2173fc4025aa6a1a3fd82c5ae2823b36b4522978c88ba927fa563da74d63824"
+    },
+    {
+      "path": "signal_delivery/results/growth_rank_persistence.csv",
+      "bytes": 4888,
+      "sha256": "09ddcaa6a821117deac9157d5e62c51fe5ec993c9e1851a68c63434516d243c3"
+    },
+    {
+      "path": "signal_delivery/results/matched_ablation_details.csv",
+      "bytes": 156397,
+      "sha256": "b2d894d261599ad56f87393cc549a650eb10083be3604228850d9c7244b35463"
+    },
+    {
+      "path": "signal_delivery/results/manifest.json",
+      "bytes": 1443,
+      "sha256": "29df55674023f262ec0f2182c29ab7f9010c96793d4a9cce68e45d5aae0245f7"
+    },
+    {
+      "path": "signal_delivery/results/events.csv.gz",
+      "bytes": 4543646,
+      "sha256": "68d2c5dbe4b4f5ab15a48fdf456719932097efb9b4378cc1296393359158d5f6"
+    },
+    {
+      "path": "signal_delivery/results/forward_summary.csv",
+      "bytes": 36777,
+      "sha256": "75023a07e5f4d15888605234ba38d785c021e5312039d21ff9d53e17ce0c7b44"
+    },
+    {
+      "path": "signal_delivery/results/freshness_summary.csv",
+      "bytes": 3897,
+      "sha256": "ff7d2efe193c5bb90d05e2efde5bb2b3690cda1c8956d8957f8f6a7f63bba55f"
+    },
+    {
+      "path": "signal_delivery/results/growth_freshness_common.csv",
+      "bytes": 19589,
+      "sha256": "ebf3115ada170a382def61d702fd3c0a0ac6b0fb87346d471941c6067fc16271"
+    },
+    {
+      "path": "signal_delivery/results/annual_membership_audit.csv",
+      "bytes": 703,
+      "sha256": "f67b5491db5b92200d3aa91800955187dd1d92fd64abe16e15c778c6d10aa257"
+    },
+    {
+      "path": "signal_delivery/results/growth_rank_deciles.csv",
+      "bytes": 29970,
+      "sha256": "fb78634d53ffe1072f1411705feb4354c21cdff50c68b3a4cb52f613e2dc51c1"
+    },
+    {
+      "path": "signal_delivery/results/freshness_forecasts.csv",
+      "bytes": 1986927,
+      "sha256": "8470878720a4dd66202592c8ce453bd959a7a9ea2f74de9f550b7eb633ff9c2f"
+    },
+    {
+      "path": "signal_delivery/results/kernel_method_cagr_means.csv",
+      "bytes": 1509,
+      "sha256": "a755437d296ca6950c7ec20d720fb55487487a945b327a518d4e49af11486553"
+    },
+    {
+      "path": "signal_delivery/results/freshness_ew_matched.csv",
+      "bytes": 1343,
+      "sha256": "e24b6f9b198579aa8230159af55f1bb56d0456417ce049125548ae964e6005bd"
+    },
+    {
+      "path": "signal_delivery/results/matched_ablation.csv",
+      "bytes": 3434,
+      "sha256": "22db33f0509bf5e33092a836fef0831716d381acbf63d69b984fcde876e7cdeb"
+    },
+    {
+      "path": "signal_delivery/results/daily_paths.npz",
+      "bytes": 32455107,
+      "sha256": "f0b7325ea874be86a960ea81e6a5084b6aeacee6be3ed99b17caca05e01561cb"
+    },
+    {
+      "path": "signal_delivery/results/forward_diagnostics.csv.gz",
+      "bytes": 7678641,
+      "sha256": "bf332f60480c94a8d3018724702fc2fa0eb5252220a477d1471d9df486cebf07"
+    },
+    {
+      "path": "signal_delivery/results/selection.csv",
+      "bytes": 7747082,
+      "sha256": "0072c3bb72ad9126dfa669135bf7ac66b3274ce6920c4538f9cca2d57fae9da2"
+    },
+    {
+      "path": "signal_delivery/results/holdings.csv.gz",
+      "bytes": 25905760,
+      "sha256": "c2669550c629174d53fb0247989d969ce4530550fe3649faba91925fb0a01f13"
+    },
+    {
+      "path": "signal_delivery/README.md",
+      "bytes": 9921,
+      "sha256": "8f6a0babb9476ae6a1c9f47731fe5dbdef286c5b20537abc36beb52de4203117"
+    },
+    {
+      "path": "signal_delivery/ablation.py",
+      "bytes": 1635,
+      "sha256": "b469847889fd08245e10dd11cf9949bb726d89dfaaf7f461888e9686d7de5743"
+    },
+    {
+      "path": "signal_delivery/freshness_robustness.py",
+      "bytes": 1373,
+      "sha256": "48302485e103d08842949192ff98ca69f4e7837c445de8329b18f20d39ada0a1"
+    },
+    {
+      "path": "signal_delivery/experiment.py",
+      "bytes": 15423,
+      "sha256": "e80b2dc3dc17570c2478c5b1d7ce7f10fd26b24f737830bb892a11c4288fe49c"
+    },
+    {
+      "path": "signal_delivery/prior_optimizer.cpp",
+      "bytes": 5487,
+      "sha256": "e5ae459c13743732811341fb4b62b6ba151a73ad4036eecf8692a608747cb29f"
+    },
+    {
+      "path": "signal_delivery/audit.py",
+      "bytes": 3296,
+      "sha256": "bcb1345b186e643fa7696849691db4351aedc204d2d775de988d3f33484eac4e"
+    },
+    {
+      "path": "signal_delivery/prior/manifest.json",
+      "bytes": 1324,
+      "sha256": "4640d8417881d6af716a8b0c54bff795a733500a6e31f11a6ef3463131ba1b6c"
+    },
+    {
+      "path": "signal_delivery/prior_frequency_manifest.json",
+      "bytes": 1324,
+      "sha256": "4640d8417881d6af716a8b0c54bff795a733500a6e31f11a6ef3463131ba1b6c"
+    },
+    {
+      "path": "signal_delivery/optimizer.cpp",
+      "bytes": 2933,
+      "sha256": "c37e30c7c798f96c6cab30ed264a59ba4e590624e51fa2f25d8caad0280e4265"
+    },
+    {
+      "path": "signal_delivery/prior_minimum_corr_var_summary.csv",
+      "bytes": 11583026,
+      "sha256": "ba07bd1a4d042f35005621e8b3d4796fe868d714480b76cd8f5293595a0dd12b"
+    },
+    {
+      "path": "signal_delivery/ablation.txt",
+      "bytes": 1548,
+      "sha256": "e038d8cdb205be3757d3d3ef97f33c37117cf251c06c09df1badfe89fac3050a"
+    },
+    {
+      "path": "signal_delivery/comparison.txt",
+      "bytes": 13900,
+      "sha256": "ed066de4199c8481e56e2f8cf510418de440a79b9214e70653d89077df342fae"
+    },
+    {
+      "path": "signal_delivery/compare.py",
+      "bytes": 3308,
+      "sha256": "83adc79c97d1e79880dee0d693ffbea10e5e582f2ef07696eaa9d04069e75466"
+    }
+  ],
+  "git_included": [
+    "signal_delivery/inputs/prior_study_methodology.md",
+    "signal_delivery/inputs/prior_study_manifest.json",
+    "signal_delivery/freshness_robustness.txt",
+    "signal_delivery/growth_audit.py",
+    "signal_delivery/results/method_means.csv",
+    "signal_delivery/results/audit.json",
+    "signal_delivery/results/growth_rank_persistence.csv",
+    "signal_delivery/results/manifest.json",
+    "signal_delivery/results/forward_summary.csv",
+    "signal_delivery/results/freshness_summary.csv",
+    "signal_delivery/results/annual_membership_audit.csv",
+    "signal_delivery/results/matched_ablation.csv",
+    "signal_delivery/README.md",
+    "signal_delivery/ablation.py",
+    "signal_delivery/freshness_robustness.py",
+    "signal_delivery/experiment.py",
+    "signal_delivery/prior_optimizer.cpp",
+    "signal_delivery/audit.py",
+    "signal_delivery/prior/manifest.json",
+    "signal_delivery/prior_frequency_manifest.json",
+    "signal_delivery/optimizer.cpp",
+    "signal_delivery/ablation.txt",
+    "signal_delivery/comparison.txt",
+    "signal_delivery/compare.py"
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "archive": "SP500_Volatility_Correlation_Lookback_Grid_1981-2026.zip",
+  "archive_sha256": "663f8effc178775534c0fee71afbe88c64c7d6e34a364d82883c06522740b01f",
+  "archive_bytes": 11565896,
+  "entries": [
+    {
+      "path": "README.md",
+      "bytes": 4785,
+      "sha256": "4217ebd393319e9d107249261f67dd06024e9ccac27d65560ea0e5bdd567c429"
+    },
+    {
+      "path": "experiment.py",
+      "bytes": 10269,
+      "sha256": "7f7b74dd8b49487d8bd207048c2b206b1be8e205b4aa66cb4daf6a021b2a65d4"
+    },
+    {
+      "path": "audit.py",
+      "bytes": 1384,
+      "sha256": "a55637779600af1ec73b9c23f2f9c50238cf64a1d7fbc4f3fa249e4dbaef5b19"
+    },
+    {
+      "path": "results/summary.csv",
+      "bytes": 174547,
+      "sha256": "ee18c01ecd31993a96a77d8acd3b7a2982eee030058ff5bca73d6e56cb5d3f81"
+    },
+    {
+      "path": "results/annual.csv",
+      "bytes": 489209,
+      "sha256": "aa412604eff6613a7f501688ce95752771c336bf27ced16030ae1178afbaf439"
+    },
+    {
+      "path": "results/manifest.json",
+      "bytes": 994,
+      "sha256": "5e453a31c67591d5a2a1957ad6c6f9819a94279ac8093138b3a436442b93bc41"
+    },
+    {
+      "path": "results/holdings.csv",
+      "bytes": 8379934,
+      "sha256": "f1522541ed2e13814823f9b57ff466e6cf3da8e959724f14f24539d820f5c76c"
+    },
+    {
+      "path": "results/forecast_common_origins_summary.csv",
+      "bytes": 5596,
+      "sha256": "912a08f59f1927dfb227b6cdc2cc28b88633216ad041151d0a7c7723c2455036"
+    },
+    {
+      "path": "results/forecast.csv",
+      "bytes": 213040,
+      "sha256": "8ba5b213f9659f8fa25ad6a21486524b0aa92b9072a19630dda7684695fb7f57"
+    },
+    {
+      "path": "results/selection.csv",
+      "bytes": 432278,
+      "sha256": "4d76c8239ebc00f25c8419dde828f7756a8d833e50e2778e1850839e9f7ebc72"
+    },
+    {
+      "path": "results/daily_returns.csv.gz",
+      "bytes": 10231620,
+      "sha256": "49277a2750cccda20bfdeccfcd240e1069b2ba3b75a3b4a692699a30cedbb58a"
+    }
+  ],
+  "git_included": [
+    "README.md",
+    "experiment.py",
+    "audit.py",
+    "results/manifest.json",
+    "results/forecast_common_origins_summary.csv"
+  ]
+}

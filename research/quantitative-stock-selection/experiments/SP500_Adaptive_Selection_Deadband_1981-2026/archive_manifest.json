@@ -1,0 +1,268 @@
+{
+  "archive": "SP500_Adaptive_Selection_Deadband_1981-2026.zip",
+  "archive_sha256": "e929c440db6cf4c5a89fb977b0a900848435a6f8f39191abfc36fb10ec93afb4",
+  "archive_bytes": 14642557,
+  "entries": [
+    {
+      "path": "inputs/no_trade_days.csv",
+      "bytes": 203077,
+      "sha256": "b02752ed51a1fa7b19b0f90771e28cc87a9e546da1e87d8fd559d669da383821"
+    },
+    {
+      "path": "inputs/first_day_marks.csv",
+      "bytes": 4081715,
+      "sha256": "92ad4679c9caed895f1171ddfc71cda655f49f66fb21a9157b50148183fcd100"
+    },
+    {
+      "path": "inputs/membership_intervals.parquet",
+      "bytes": 36152,
+      "sha256": "a68fc79922980db6545d2d23e2e2ad8ac90c0a03072efeeb3dcbe1f73349998b"
+    },
+    {
+      "path": "inputs/prior_study_methodology.md",
+      "bytes": 8262,
+      "sha256": "7681078232cc0c10b0540af552f2728fa3405366d6ede6cb5d3943ceb8a3c242"
+    },
+    {
+      "path": "inputs/cap_weighted_total_return.csv",
+      "bytes": 683,
+      "sha256": "5c76bcab28ad8af81ffa011ede0daa802a6b61b9900b93db6584dc5c0f418f12"
+    },
+    {
+      "path": "inputs/cohort.csv",
+      "bytes": 6491963,
+      "sha256": "5675e2052c9b02f8b44756a74cbd33425fde456c390a3add7fd0aa4d44032547"
+    },
+    {
+      "path": "inputs/calendar_rf.csv",
+      "bytes": 1096919,
+      "sha256": "5ebdcb935972bb32f83bfb9ab9c19ebbf5ea930de75d07790656568c8462aa1f"
+    },
+    {
+      "path": "inputs/DTB3.csv",
+      "bytes": 236017,
+      "sha256": "85d6ec1de96c4a96f35f347d1a10bec9de47fb7e042b476ddd1ae1c5ae006426"
+    },
+    {
+      "path": "inputs/year_stats.csv",
+      "bytes": 9543509,
+      "sha256": "eb139f326c22296657cda71d3fbd84612de5b5370729efffd25482cc9d66d567"
+    },
+    {
+      "path": "inputs/prior_study_manifest.json",
+      "bytes": 3099,
+      "sha256": "25b7a650fc3721b284582f5baaa8c17e9dae0b8657bc34cf3c190a035dff2258"
+    },
+    {
+      "path": "replay.py",
+      "bytes": 2669,
+      "sha256": "0aca66ac43972710757e3ebfa951b64dfe6cbb7d71c71a75f701712933ce6ef4"
+    },
+    {
+      "path": "engine.cpp",
+      "bytes": 6134,
+      "sha256": "a1bf22bb30d1996b05c4aa07dca2e29be32390f0d242c5a439add83837d4c2c1"
+    },
+    {
+      "path": "results/2y_2y_eligibility.csv",
+      "bytes": 10510,
+      "sha256": "12eb9b02e18b4e543e39091a4b445f0a2ad844c58e74551d6ff24f8611804d0e"
+    },
+    {
+      "path": "results/2y_10y_eligibility.csv",
+      "bytes": 10510,
+      "sha256": "518d04aea6749d3223c40526a0b3347aa8be479975d2d650c3d9aa0ca9d95646"
+    },
+    {
+      "path": "results/summary.csv",
+      "bytes": 5229920,
+      "sha256": "a7e46fd3b758b55d425f3154a4c3d97be5bbcc6d822121e5bdd324658de88051"
+    },
+    {
+      "path": "results/annual.csv",
+      "bytes": 5812649,
+      "sha256": "c6b02b10a6b9580d495c614b7a9267c559f34c2862da09a0bfbfcf6768afcad9"
+    },
+    {
+      "path": "results/1y_3y_replay.csv",
+      "bytes": 699439,
+      "sha256": "82defc68b5b363557b81034a1fbce82a1c00adcf04b36887b500cc180b4c693f"
+    },
+    {
+      "path": "results/2y_10y_annual.csv",
+      "bytes": 1190774,
+      "sha256": "894bf748f4903b7a3d682bdb1fadcb30f781c456aff660602c508d19ab781008"
+    },
+    {
+      "path": "results/2y_5y_eligibility.csv",
+      "bytes": 10510,
+      "sha256": "3a8c25c1be8fc28773e1dddec4ef018105200c4c4717616e1029a64c2103c4cc"
+    },
+    {
+      "path": "results/prior_calendar_reconciliation.csv",
+      "bytes": 241,
+      "sha256": "ad5bc3f8c5059e4c3741ee7b1778243c6ab9b6dfc765283630b44bfaf8e2267a"
+    },
+    {
+      "path": "results/analysis.log",
+      "bytes": 4784,
+      "sha256": "6f027c487aa39b78b01e05ea8266eb50e1db64dfd7d96812d8cc04ed65e26b5a"
+    },
+    {
+      "path": "results/input_manifest.json",
+      "bytes": 1145,
+      "sha256": "046cb1122e264f4b12692a704b280674c6a139f58a8079c619965b2f56ed9d85"
+    },
+    {
+      "path": "results/1y_3y_annual.csv",
+      "bytes": 1179821,
+      "sha256": "62909af060745c83c259cc08ec84b95111275e86d40a48b3c3c4f8f86086d174"
+    },
+    {
+      "path": "results/5y_5y_eligibility.csv",
+      "bytes": 10510,
+      "sha256": "3a8c25c1be8fc28773e1dddec4ef018105200c4c4717616e1029a64c2103c4cc"
+    },
+    {
+      "path": "results/2y_2y_replay.csv",
+      "bytes": 699444,
+      "sha256": "bafa076c5b94ec66a003f37aca350fb237163975ad18c6be7b17e647ba057cda"
+    },
+    {
+      "path": "results/2y_2y_annual.csv",
+      "bytes": 1178907,
+      "sha256": "5b911497088a1198c1cf5fedc0866500d62504e2b92821b24b2710ad1b5a84e8"
+    },
+    {
+      "path": "results/2y_2y_summary.csv",
+      "bytes": 1082171,
+      "sha256": "83eddc74a65b706e81a763271da8185bfb19f359a22407efb90dde75006a92aa"
+    },
+    {
+      "path": "results/replay_summary.csv",
+      "bytes": 3404302,
+      "sha256": "0471081846a7243dd98fc51af533cb136f7ce83ef95f11c51707c7378e4abbe6"
+    },
+    {
+      "path": "results/rule_robustness.csv",
+      "bytes": 840810,
+      "sha256": "c1e37ab08172b43a5fad0034ba749da9adff8fa0969a9eb5c16c7a332c50be91"
+    },
+    {
+      "path": "results/2y_10y_replay.csv",
+      "bytes": 704191,
+      "sha256": "18839a3815893272d40125b2a196ff2cefaeb3e88eb79d22a93b762433b924ea"
+    },
+    {
+      "path": "results/5y_5y_replay.csv",
+      "bytes": 699299,
+      "sha256": "f42ffc162b22d21f264f0be793cbb8e779ba4cd0426e4a899427a26dba800986"
+    },
+    {
+      "path": "results/5y_5y_summary.csv",
+      "bytes": 1076147,
+      "sha256": "92b8b61159b8dcc36072f8096422db69fa506bd79f11059f40715677c53a12a4"
+    },
+    {
+      "path": "results/2y_5y_summary.csv",
+      "bytes": 1075047,
+      "sha256": "b607e74053aa9c826d19d48d8a6421ce1cdc390e09fc5fd4fa017a63b0817f2a"
+    },
+    {
+      "path": "results/2y_5y_annual.csv",
+      "bytes": 1177524,
+      "sha256": "7b4d1886bb24ff1085f04ce461d853668f1db39870ff282ec9acf45908f6f44d"
+    },
+    {
+      "path": "results/2y_10y_summary.csv",
+      "bytes": 1076967,
+      "sha256": "0cbf200c2cc1caa376355e1deb1263e1ae88a87e8a401492aaf22eb75f2737eb"
+    },
+    {
+      "path": "results/1y_3y_summary.csv",
+      "bytes": 1079549,
+      "sha256": "6dc4942e384cdd5d360f9423ff5cba4d867253a99b298dbaa31c1890b63d22b6"
+    },
+    {
+      "path": "results/support_audit.csv",
+      "bytes": 218,
+      "sha256": "3fabf6eb1bb1099d830c951adac2e5792554ce5a33b536351eb59dcd56ed0a63"
+    },
+    {
+      "path": "results/5y_5y_annual.csv",
+      "bytes": 1174959,
+      "sha256": "09abd621e29a12bf5bcbe672fae9e014cb8d1def704b4f33b2864d823f415d53"
+    },
+    {
+      "path": "results/paired_comparison.csv",
+      "bytes": 8612304,
+      "sha256": "3cf6ab6a3d63cf7c089b4fdcc6171bdced42570294d889f757e030d3b38904e2"
+    },
+    {
+      "path": "results/2y_5y_replay.csv",
+      "bytes": 699833,
+      "sha256": "d3ee13d99d9fa9b66f6e4a0fce940bfaf352b469bb0a57a89c575286fcc19905"
+    },
+    {
+      "path": "results/1y_3y_eligibility.csv",
+      "bytes": 10510,
+      "sha256": "9c9263d450009da29ba8262e5cc118f507548951fa8adf0ae118322eb7b85b52"
+    },
+    {
+      "path": "README.md",
+      "bytes": 11048,
+      "sha256": "def5e041b0d0e008d65df0405c7790d5337e4becbcf918d79261a872ff1cdd41"
+    },
+    {
+      "path": "prior_manifest.json",
+      "bytes": 1324,
+      "sha256": "4640d8417881d6af716a8b0c54bff795a733500a6e31f11a6ef3463131ba1b6c"
+    },
+    {
+      "path": "prior_deadband_control.csv",
+      "bytes": 50410,
+      "sha256": "ec149088f566e808628e9109d2e25b4031134a701301a431e49f7bf74df88f59"
+    },
+    {
+      "path": "test_engine.py",
+      "bytes": 1738,
+      "sha256": "dbf7ca9517bce61ee37be082128f2f8df2dc5d107cd30419dfa6953b47d87eac"
+    },
+    {
+      "path": "prepare.py",
+      "bytes": 2732,
+      "sha256": "d1b38449dd640ac344934d3a94250a7ccd9b1c44ca9ac9c3fa71a044c0cc3879"
+    },
+    {
+      "path": "replay.cpp",
+      "bytes": 2027,
+      "sha256": "edb2a9f6a68b4efcce31932faaf7af0f1d6e4714ef567b4fa4a1a293c77f32ee"
+    },
+    {
+      "path": "analyze.py",
+      "bytes": 4396,
+      "sha256": "e87eedaa2e0582561f29a2ccaa4c390130c5282e3d932702986b4aa4398beafe"
+    },
+    {
+      "path": "run.py",
+      "bytes": 8643,
+      "sha256": "4558e2403391bde713a9b62c49e8a908efbba38f3068c7411c8626bb0e1e4db7"
+    }
+  ],
+  "git_included": [
+    "inputs/prior_study_methodology.md",
+    "inputs/prior_study_manifest.json",
+    "replay.py",
+    "engine.cpp",
+    "results/prior_calendar_reconciliation.csv",
+    "results/input_manifest.json",
+    "results/support_audit.csv",
+    "README.md",
+    "prior_manifest.json",
+    "test_engine.py",
+    "prepare.py",
+    "replay.cpp",
+    "analyze.py",
+    "run.py"
+  ]
+}

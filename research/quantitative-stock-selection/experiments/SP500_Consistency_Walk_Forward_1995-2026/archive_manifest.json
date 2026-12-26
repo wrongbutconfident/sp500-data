@@ -1,0 +1,139 @@
+{
+  "archive": "SP500_Consistency_Walk_Forward_1995-2026.zip",
+  "archive_sha256": "a4e520e7a9d4d4409b8d832609b6384d3022d1b3bda57d77219b9087790b1c0b",
+  "archive_bytes": 6731554,
+  "entries": [
+    {
+      "path": "README.md",
+      "bytes": 8537,
+      "sha256": "e8a7a6410e996e194c43fd648a2726a9c5760e53c9e578f1f751f6468b9e2b06"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 122,
+      "sha256": "c970cf988ba28bfcaacd807824903f27b178c292131efc066e1b707df7b43ec6"
+    },
+    {
+      "path": "backtest.py",
+      "bytes": 11580,
+      "sha256": "0d40e7d0a4724107ba28e305343d84ff37ece8ac329f576f8af946427bd86743"
+    },
+    {
+      "path": "extract_marks.py",
+      "bytes": 1760,
+      "sha256": "577515ef9af92b26a71f791cf01a8b5050c6077c7600074d82937f9701798358"
+    },
+    {
+      "path": "additional_audits.py",
+      "bytes": 2859,
+      "sha256": "7d59d4d214766fa10c16aa3d89b686dcaf68eff0f54c5e434206c52147b94acf"
+    },
+    {
+      "path": "test_backtest.py",
+      "bytes": 1784,
+      "sha256": "33d86b6c587feb7e182f1153b8bcd1490984b5b84984893aee8f3d142193c743"
+    },
+    {
+      "path": "input/first_day_marks.csv",
+      "bytes": 2649555,
+      "sha256": "f3cb1af5c3ca001680036ba21d452137b100acdb1ad6710e9a12737208a688ca"
+    },
+    {
+      "path": "input/prior_study_methodology.md",
+      "bytes": 8262,
+      "sha256": "7681078232cc0c10b0540af552f2728fa3405366d6ede6cb5d3943ceb8a3c242"
+    },
+    {
+      "path": "input/cap_weighted_total_return.csv",
+      "bytes": 409,
+      "sha256": "9311094b3fc658614d4acb67940423fcd99acf29f19f6bbbe1eb4aab384a9fa9"
+    },
+    {
+      "path": "input/cohort.csv",
+      "bytes": 6491963,
+      "sha256": "5675e2052c9b02f8b44756a74cbd33425fde456c390a3add7fd0aa4d44032547"
+    },
+    {
+      "path": "input/prior_study_manifest.json",
+      "bytes": 3099,
+      "sha256": "25b7a650fc3721b284582f5baaa8c17e9dae0b8657bc34cf3c190a035dff2258"
+    },
+    {
+      "path": "input/2026_supplied_rankings.csv",
+      "bytes": 102317,
+      "sha256": "e8b36e969a5f2a30f8eb22893d26f5c198fccbcc4d0dd9390bbae82b3e35e80f"
+    },
+    {
+      "path": "results/performance_summary.csv",
+      "bytes": 504368,
+      "sha256": "fa313e0c2b73317ca56d4158b93431552be59ab76c440eff91dbc6f5b4b29172"
+    },
+    {
+      "path": "results/2026_attachment_comparison.csv",
+      "bytes": 2108,
+      "sha256": "eb5641aa57182b2e5f76e341fb948a6f26fbb59db1489e042020600c7cb296ed"
+    },
+    {
+      "path": "results/2026_attachment_comparison_holdings.csv",
+      "bytes": 249094,
+      "sha256": "461d4e1204bed544ec719b89a52b26efa0ab3256a88e32964a6fc44b3c6d6bf1"
+    },
+    {
+      "path": "results/overnight_mark_stress.csv",
+      "bytes": 1362,
+      "sha256": "c70e55287bc96ce031875fa89e6ee15780c1941309f4ce71e8514f6950b5c96f"
+    },
+    {
+      "path": "results/primary_annual.csv",
+      "bytes": 58816,
+      "sha256": "b99f80295bce7fab787e27d6215971aba401e94d86ba3d4338dbfe1df39fb48a"
+    },
+    {
+      "path": "results/annual_results.csv",
+      "bytes": 630807,
+      "sha256": "9f436030ede9a69bff321256301cd9f2e0aeb8a8c0191cb3ad8697b8ac5f9c39"
+    },
+    {
+      "path": "results/eligibility.csv",
+      "bytes": 5227,
+      "sha256": "590e5beee4348f948a691fe16e27635458a59ad64f232cd0d149146cb6c73478"
+    },
+    {
+      "path": "results/holdings_audit.csv",
+      "bytes": 22404625,
+      "sha256": "e40c6dc98886079d0438c2688e945a6440669e0d71e547515103beaac63ae3eb"
+    },
+    {
+      "path": "results/wealth_chart.png",
+      "bytes": 201362,
+      "sha256": "e813a67dc9c87ca5584102d6714d0dc21c7046fe56743f995a81058301b58a93"
+    },
+    {
+      "path": "results/exit_proxy_holdings.csv",
+      "bytes": 40501,
+      "sha256": "ffb176f33932c8e6d20f7a5ebff37cd8af7f011d737ac31727358f62edc2ee47"
+    },
+    {
+      "path": "results/missing_holdings.csv",
+      "bytes": 14809,
+      "sha256": "a84ab0a5aa2c8dfecc75b7585c3622d1aec1511aa3bff93370cbd6c2d7d165af"
+    },
+    {
+      "path": "results/run_manifest.json",
+      "bytes": 658,
+      "sha256": "d8849fa7359bc9877c969d379577db99e6eee6294f7a7918b1a12918b086b1ed"
+    }
+  ],
+  "git_included": [
+    "README.md",
+    "requirements.txt",
+    "backtest.py",
+    "extract_marks.py",
+    "additional_audits.py",
+    "test_backtest.py",
+    "input/prior_study_methodology.md",
+    "input/prior_study_manifest.json",
+    "results/2026_attachment_comparison.csv",
+    "results/run_manifest.json"
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "archive": "SP500_Consistency_Deciles.zip",
+  "archive_sha256": "97c9aa15785917923a0fb65478c9d527ca91e0c0a778834fd61f380f969c3eef",
+  "archive_bytes": 3359322,
+  "entries": [
+    {
+      "path": "deciles.py",
+      "bytes": 2564,
+      "sha256": "05fd04d18faff305f438db7fd000d5dc2d19eca3e4f6780029713022122defd6"
+    },
+    {
+      "path": "backtest.py",
+      "bytes": 11580,
+      "sha256": "0d40e7d0a4724107ba28e305343d84ff37ece8ac329f576f8af946427bd86743"
+    },
+    {
+      "path": "DECILE_README.md",
+      "bytes": 917,
+      "sha256": "a4eea67df99ed4b858937f20f112e2b9062ae97ed09d39212a2e75d44969efb6"
+    },
+    {
+      "path": "input/prior_study_manifest.json",
+      "bytes": 3099,
+      "sha256": "25b7a650fc3721b284582f5baaa8c17e9dae0b8657bc34cf3c190a035dff2258"
+    },
+    {
+      "path": "input/cohort.csv",
+      "bytes": 6491963,
+      "sha256": "5675e2052c9b02f8b44756a74cbd33425fde456c390a3add7fd0aa4d44032547"
+    },
+    {
+      "path": "input/cap_weighted_total_return.csv",
+      "bytes": 409,
+      "sha256": "9311094b3fc658614d4acb67940423fcd99acf29f19f6bbbe1eb4aab384a9fa9"
+    },
+    {
+      "path": "input/2026_supplied_rankings.csv",
+      "bytes": 102317,
+      "sha256": "e8b36e969a5f2a30f8eb22893d26f5c198fccbcc4d0dd9390bbae82b3e35e80f"
+    },
+    {
+      "path": "input/first_day_marks.csv",
+      "bytes": 2649555,
+      "sha256": "f3cb1af5c3ca001680036ba21d452137b100acdb1ad6710e9a12737208a688ca"
+    },
+    {
+      "path": "input/prior_study_methodology.md",
+      "bytes": 8262,
+      "sha256": "7681078232cc0c10b0540af552f2728fa3405366d6ede6cb5d3943ceb8a3c242"
+    },
+    {
+      "path": "decile_results/holdings.csv",
+      "bytes": 6580353,
+      "sha256": "b340c93d433010a577de110524a58672b2263ce5af785ac32c4aa1b396c9cc42"
+    },
+    {
+      "path": "decile_results/signals.csv",
+      "bytes": 628718,
+      "sha256": "7a18c56654a3bf0cb65349ffd336f1545c9f87fbf14be1ef46969ea8b3c775ee"
+    },
+    {
+      "path": "decile_results/rank_correlations.csv",
+      "bytes": 1122,
+      "sha256": "6520c7b4486d4acc3a0f7fa89630a33e23161872964d0eb715e83d6de7911709"
+    },
+    {
+      "path": "decile_results/spreads.csv",
+      "bytes": 494,
+      "sha256": "2909bffdd2384b3d969bca4a170e0ac1e9c9e6a11ca693414163dabf780c7237"
+    },
+    {
+      "path": "decile_results/annual.csv",
+      "bytes": 99254,
+      "sha256": "3158b767789a5133354013384481bc9475081c87b54f77a6c1dfd1ccd4f4e2b7"
+    },
+    {
+      "path": "decile_results/summary.csv",
+      "bytes": 14322,
+      "sha256": "51474ea665c674ab482e516ec9b34e841cb2431e19c5b8b82efaec1e3106c06f"
+    }
+  ],
+  "git_included": [
+    "deciles.py",
+    "backtest.py",
+    "DECILE_README.md",
+    "input/prior_study_manifest.json",
+    "input/prior_study_methodology.md",
+    "decile_results/spreads.csv",
+    "decile_results/summary.csv"
+  ]
+}

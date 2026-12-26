@@ -1,0 +1,10 @@
+{
+  "baseline_max_abs_difference": {
+    "CAGR": 5.551115123125783e-17,
+    "vol": 5.551115123125783e-17,
+    "Sharpe": 0.0,
+    "drawdown": 5.551115123125783e-17
+  },
+  "rules": 58,
+  "selection_count_audit": "passed"
+}

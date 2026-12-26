@@ -1,0 +1,134 @@
+{
+  "archive": "SP500_World89_Minimum_Variance_1981-2026.zip",
+  "archive_sha256": "f194f37686fc1858d7d14b3c182c65b5a4533366074f6b8b6fa6fe9405970774",
+  "archive_bytes": 1986536,
+  "entries": [
+    {
+      "path": "union_minvar/inputs/cap_weighted_total_return.csv",
+      "bytes": 683,
+      "sha256": "5c76bcab28ad8af81ffa011ede0daa802a6b61b9900b93db6584dc5c0f418f12"
+    },
+    {
+      "path": "union_minvar/inputs/old_manifest.json",
+      "bytes": 1324,
+      "sha256": "4640d8417881d6af716a8b0c54bff795a733500a6e31f11a6ef3463131ba1b6c"
+    },
+    {
+      "path": "union_minvar/inputs/calendar_rf.csv",
+      "bytes": 1096919,
+      "sha256": "5ebdcb935972bb32f83bfb9ab9c19ebbf5ea930de75d07790656568c8462aa1f"
+    },
+    {
+      "path": "union_minvar/inputs/original_control.csv",
+      "bytes": 19242,
+      "sha256": "c98ec57de24b17eda7cc9ba25cd1a553a445114354b5f42e1355d08b257a2560"
+    },
+    {
+      "path": "union_minvar/inputs/new_manifest.json",
+      "bytes": 1005,
+      "sha256": "76314c8a1dcfb9a41cd59fed39aa6e38252ac68f861abc03a9c6826ea27cffd9"
+    },
+    {
+      "path": "union_minvar/engine.cpp",
+      "bytes": 6134,
+      "sha256": "a1bf22bb30d1996b05c4aa07dca2e29be32390f0d242c5a439add83837d4c2c1"
+    },
+    {
+      "path": "union_minvar/results/nonmember_exposure.csv",
+      "bytes": 8830,
+      "sha256": "25a5ab0823cd4d1eb243bd1136564562a76c714827e6cb10d0a0d16cd482817a"
+    },
+    {
+      "path": "union_minvar/results/target_removals.csv",
+      "bytes": 14725,
+      "sha256": "80439fd21687472e0927f2a174a5fa1ac774b70f716361c44c2188ea0e38e0c4"
+    },
+    {
+      "path": "union_minvar/results/audit.json",
+      "bytes": 482,
+      "sha256": "678ad0f72239facfac4e64dfab87a95892edf2b386857e56bfc7658a592b835a"
+    },
+    {
+      "path": "union_minvar/results/summary.csv",
+      "bytes": 66815,
+      "sha256": "1d0f0c5923ee933ad4469a9df090ef0cb8096c3b5711ac5c65119184bc6699e9"
+    },
+    {
+      "path": "union_minvar/results/annual.csv",
+      "bytes": 75084,
+      "sha256": "fd42a4c6eaa1c42a2b7a0c1638fe5346f08388983b959dbbcf87b1fecbf81cea"
+    },
+    {
+      "path": "union_minvar/results/target_events.csv",
+      "bytes": 160046,
+      "sha256": "5dedd27de574da57aecc0ea3d9fba7c248553c57b3a0b429f837c32eb176e12a"
+    },
+    {
+      "path": "union_minvar/results/paired_years.csv",
+      "bytes": 5533,
+      "sha256": "3d99b776cbe6b89fa3cc722ad5de571977dfa4e6df0410fe42489137b894ef92"
+    },
+    {
+      "path": "union_minvar/results/eligibility.csv",
+      "bytes": 6035,
+      "sha256": "ea63071ba10ab186c1231c0f04f7117417843befdff347c25dd15f4e4b5a0370"
+    },
+    {
+      "path": "union_minvar/results/annual_holdings.csv",
+      "bytes": 1019613,
+      "sha256": "3e39d6258bdcfa4e4ceab82df9a04dd45cab45eacfa66d7d396effedd81d3348"
+    },
+    {
+      "path": "union_minvar/results/daily_paths.npz",
+      "bytes": 495394,
+      "sha256": "7cf4e1fb034867b658a6a3811746ac4461d354267a3885efd1c4481d74d2fd16"
+    },
+    {
+      "path": "union_minvar/results/selection_frequency.csv",
+      "bytes": 160058,
+      "sha256": "76fa2d0e3fc339221e09e1afff648642c3351ba9432f63a6cb1884a130d8d335"
+    },
+    {
+      "path": "union_minvar/results/run_manifest.json",
+      "bytes": 531,
+      "sha256": "08ac0ea4812393622ff414e6380c155c06a7f44e0313487329f08d50f3147d59"
+    },
+    {
+      "path": "union_minvar/results/daily_returns.csv.gz",
+      "bytes": 849891,
+      "sha256": "ef335fccb9a26785838d8b8d3d29b114b84c42a51e145f592083647d1d4d6ce0"
+    },
+    {
+      "path": "union_minvar/README.md",
+      "bytes": 5592,
+      "sha256": "c732d5b2aeb86ac6640b176d8ce68e5bdda2c666a5c9770c0d603f0e235ca098"
+    },
+    {
+      "path": "union_minvar/run.log",
+      "bytes": 239,
+      "sha256": "9f2d5d6eb7d0a950cd8786841db8af010769d7bcd5189e3302ae2cabc51e80d8"
+    },
+    {
+      "path": "union_minvar/audit.py",
+      "bytes": 2008,
+      "sha256": "c4415c3daa9fe0bb8bcc3bebddcb15bc4f7120e290c615b78ac3e3c34f46baf2"
+    },
+    {
+      "path": "union_minvar/run.py",
+      "bytes": 11254,
+      "sha256": "f9f14b0c07d891c70fde78ca6adcdfc017291030e27fd5acf791fecc2fbd5468"
+    }
+  ],
+  "git_included": [
+    "union_minvar/inputs/old_manifest.json",
+    "union_minvar/inputs/new_manifest.json",
+    "union_minvar/engine.cpp",
+    "union_minvar/results/audit.json",
+    "union_minvar/results/summary.csv",
+    "union_minvar/results/paired_years.csv",
+    "union_minvar/results/run_manifest.json",
+    "union_minvar/README.md",
+    "union_minvar/audit.py",
+    "union_minvar/run.py"
+  ]
+}

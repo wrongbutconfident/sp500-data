@@ -1,0 +1,18 @@
+{
+  "origins": {
+    "SP500": 1981,
+    "SP500_matched": 1981,
+    "World89": 1998,
+    "Union": 1981
+  },
+  "historical_price_hash": "f0a4a3f656cd9b2e22b5b9ef2eb1b83dc1181ca9767ec7fa01fba3563b0f2a4e",
+  "old_price_hash": "188b004a9a226105a4ceda00b1cd24a4c825297ce68e3028934479221eca9b68",
+  "engine_hash": "a1bf22bb30d1996b05c4aa07dca2e29be32390f0d242c5a439add83837d4c2c1",
+  "start": "1981-01-02 00:00:00",
+  "end": "2026-12-21 00:00:00",
+  "versions": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "pyarrow": "25.0.1"
+  }
+}

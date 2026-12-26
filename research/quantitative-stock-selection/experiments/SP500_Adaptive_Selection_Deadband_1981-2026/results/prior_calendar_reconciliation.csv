@@ -1,0 +1,6 @@
+metric,rows,max_abs_error
+cagr,160,1.1379786002407855e-14
+daily_excess_sharpe,160,1.396660564978447e-13
+daily_vol,160,5.967448757360216e-16
+daily_max_drawdown,160,1.7014167852380524e-14
+mean_annual_oneway_turnover,160,1.1102230246251565e-15

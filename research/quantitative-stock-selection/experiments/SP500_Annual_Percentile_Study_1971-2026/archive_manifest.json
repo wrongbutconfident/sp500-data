@@ -1,0 +1,322 @@
+{
+  "archive": "SP500_Annual_Percentile_Study_1971-2026.zip",
+  "archive_sha256": "bc4813ea0982a50e2c6ddbf0832fdaf4dbfe641a73e3b5f4d27b2d9440c8f719",
+  "archive_bytes": 4585709,
+  "entries": [
+    {
+      "path": "README.md",
+      "bytes": 8262,
+      "sha256": "7681078232cc0c10b0540af552f2728fa3405366d6ede6cb5d3943ceb8a3c242"
+    },
+    {
+      "path": "fetch_industries.py",
+      "bytes": 2872,
+      "sha256": "67eb695a455ab2030111b2b7ef1df0c81db96d8661f9d7407d5ebd98f3341d86"
+    },
+    {
+      "path": "input/S&P500 Return YTD 2026.ods",
+      "bytes": 44190,
+      "sha256": "6e5a392c842a248eaa0e62f6f5f5089c2d7e80a87fb2707c483fe5cd56e017bc"
+    },
+    {
+      "path": "input/crsp_permnos.csv",
+      "bytes": 24065,
+      "sha256": "e05aed933a8e671eff7d3c14b9a54e452e24d244c0164a80238fd01bd4ada220"
+    },
+    {
+      "path": "input/exit_gaps.csv",
+      "bytes": 691,
+      "sha256": "7fd978df63316793d0b9c7497ba13aa48789f71c02b2db919e884fb0f215364a"
+    },
+    {
+      "path": "input/membership_intervals.parquet",
+      "bytes": 36152,
+      "sha256": "a68fc79922980db6545d2d23e2e2ad8ac90c0a03072efeeb3dcbe1f73349998b"
+    },
+    {
+      "path": "input/no_trade_days.csv",
+      "bytes": 203077,
+      "sha256": "b02752ed51a1fa7b19b0f90771e28cc87a9e546da1e87d8fd559d669da383821"
+    },
+    {
+      "path": "input/wiki_2008.csv",
+      "bytes": 72359,
+      "sha256": "e274dfef3a3470211515c9fe3a38d516f083468b38d88a54fae899035b976036"
+    },
+    {
+      "path": "input/wiki_2009.csv",
+      "bytes": 68771,
+      "sha256": "600c52455149f0b5bd5bc362a604ffddeaecd0459f18d6e8ee6765de612750fb"
+    },
+    {
+      "path": "input/wiki_2010.csv",
+      "bytes": 69098,
+      "sha256": "deabdfa6421c8e517183cb475002eaeb081ce4d465831dcb150092e12c51bfd6"
+    },
+    {
+      "path": "input/wiki_2011.csv",
+      "bytes": 68969,
+      "sha256": "f3b73adabac9b234825b92dcdf633a7535eecceaa5abdca959a19aa328093f85"
+    },
+    {
+      "path": "input/wiki_2012.csv",
+      "bytes": 68893,
+      "sha256": "783090a827a59928ce51b0d53fc16ad5556fa572ce27cf2bb21bf51972007021"
+    },
+    {
+      "path": "input/wiki_2013.csv",
+      "bytes": 68834,
+      "sha256": "4adacb5276073daa9f6755ff268f86537e1c5f496f33e8767606448dafcad7b4"
+    },
+    {
+      "path": "input/wiki_2014.csv",
+      "bytes": 79900,
+      "sha256": "7cd2bc3b275b23c92aa1974261b77defb9dae33269196034ca40cc7ef57bdeb7"
+    },
+    {
+      "path": "input/wiki_2015.csv",
+      "bytes": 80470,
+      "sha256": "cdfc9b53cd1db3a1bae7928be1ee56419a0da54be0ed717e8ddbcd757abb9dd8"
+    },
+    {
+      "path": "input/wiki_2016.csv",
+      "bytes": 80512,
+      "sha256": "3b1121ef6a8fad00a47b699a05f604eaae6e99e1105967c6c001305e017b8f77"
+    },
+    {
+      "path": "input/wiki_2017.csv",
+      "bytes": 80323,
+      "sha256": "b9870368872375abf44d016f86f49d88663195a058503210f7a328fdf1f5b1d4"
+    },
+    {
+      "path": "input/wiki_2018.csv",
+      "bytes": 80726,
+      "sha256": "f430bc6a3b51941436d75a6fccd1d5fce88fe19b5ff31df4697dfa521c2ab5f0"
+    },
+    {
+      "path": "input/wiki_2019.csv",
+      "bytes": 80811,
+      "sha256": "761a566cbee92135471bd409b20d4d97c147730c046985ccd73a894dbe57862c"
+    },
+    {
+      "path": "input/wiki_2020.csv",
+      "bytes": 80826,
+      "sha256": "a76b17d94162cc106501e3ad8c2469c6b29e43b6aebbd831503b94ac4adef493"
+    },
+    {
+      "path": "input/wiki_2021.csv",
+      "bytes": 80836,
+      "sha256": "260c3f366f67efdfb59bcbce474d69b5b61294ac6b633907a1d209c1077a0f7a"
+    },
+    {
+      "path": "input/wiki_2022.csv",
+      "bytes": 80381,
+      "sha256": "5a78e839d8cec44e6f6e1fd11c654b1e3359c315890c8a3b1d7a0bfab3e69ead"
+    },
+    {
+      "path": "input/wiki_2023.csv",
+      "bytes": 79965,
+      "sha256": "da67f994183a255181c5773a993f1a75304092a5288002cb9d02122155cd5313"
+    },
+    {
+      "path": "input/wiki_2024.csv",
+      "bytes": 131812,
+      "sha256": "62f5e7f01dcb86ddb6bb4ea24694ef3cde7f2bedb8276c24f5c5e39bcba62fec"
+    },
+    {
+      "path": "input/wiki_2025.csv",
+      "bytes": 132092,
+      "sha256": "18126e4440f5013fc8170dd888b9a3ea61f23c65bca17496db656a9fa5cee271"
+    },
+    {
+      "path": "input/wiki_2026.csv",
+      "bytes": 138206,
+      "sha256": "4714aac203f15340a53dc0f0242d08de4235cd372321ff0615cad72aff3b494b"
+    },
+    {
+      "path": "input/wiki_2027.csv",
+      "bytes": 139232,
+      "sha256": "f5b67659d15bde30645448334637c749274c2d60679c30aa03eb7b243eb7669a"
+    },
+    {
+      "path": "rank_sp500.py",
+      "bytes": 19155,
+      "sha256": "9b38cafe99112460a7745ee3fc21e2ee087780c85e9bc3c9fdaf5b7412ca56f1"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 59,
+      "sha256": "a66021ccd8fbfd539bb3db8a6c3937cba62bbb518d1f54b07f8beb6192928f0a"
+    },
+    {
+      "path": "results/2026_missing_returns.csv",
+      "bytes": 110,
+      "sha256": "5e917babb1d821b6a70b42ca6e99c7d3afe735cfaf21a6baba3ab5347f22f8d2"
+    },
+    {
+      "path": "results/2026_roster_return_comparison.csv",
+      "bytes": 39937,
+      "sha256": "ef73b472c8047cb00cff4d5d7b2deb1003fdbaeaa01a6950702441f7a276c099"
+    },
+    {
+      "path": "results/2026_supplied_rankings.csv",
+      "bytes": 102317,
+      "sha256": "e8b36e969a5f2a30f8eb22893d26f5c198fccbcc4d0dd9390bbae82b3e35e80f"
+    },
+    {
+      "path": "results/2026_upstream_start_cohort_sensitivity.csv",
+      "bytes": 136008,
+      "sha256": "181bd182ea9c52adc6791cf6cba0dabc3afe31022c1ca0d2aeea31ed835ea08b"
+    },
+    {
+      "path": "results/all_security_summary.csv",
+      "bytes": 313525,
+      "sha256": "f87ccad7576b4ae151f59a6643ebeeed5528b94e984b91d8050b3cd2822ebdc9"
+    },
+    {
+      "path": "results/annual_rankings.csv",
+      "bytes": 9836711,
+      "sha256": "8418d34778fb7652802191a711fb4e5d8d1a9cefd839529c2f5e291408e59f7e"
+    },
+    {
+      "path": "results/annual_top5.csv",
+      "bytes": 97208,
+      "sha256": "f904e3f940123735f68fd07703d70f9f5a9c0a76216a0af8e1d3f81df4bade2e"
+    },
+    {
+      "path": "results/duplicate_price_keys.csv",
+      "bytes": 14,
+      "sha256": "38195af450700c9f5a0fc637812305a192898a436039484f3a104eed2b7b429b"
+    },
+    {
+      "path": "results/historical_cohort_audit.csv",
+      "bytes": 6491963,
+      "sha256": "5675e2052c9b02f8b44756a74cbd33425fde456c390a3add7fd0aa4d44032547"
+    },
+    {
+      "path": "results/historical_only_summary.csv",
+      "bytes": 257561,
+      "sha256": "77eb98bdb5d028e60a2c85e5d98b6088ffaaf694f50b5420fd121d01dc97d96b"
+    },
+    {
+      "path": "results/industry_annual.csv",
+      "bytes": 254400,
+      "sha256": "0beba715855fb1aa21b738dd08c25019951438c6c2ce7d0bb491f884336b1d68"
+    },
+    {
+      "path": "results/industry_decade_persistence.csv",
+      "bytes": 103,
+      "sha256": "d5bea8fdf2851289b4ee4b589377c02478c0d971a9b4a5e7b7115d36dfa921e4"
+    },
+    {
+      "path": "results/industry_decades.csv",
+      "bytes": 82536,
+      "sha256": "01dde148f2d7f634c51b0d93ceb2795e1f19e3413effa8ca4458ba1c86fee660"
+    },
+    {
+      "path": "results/industry_family_sensitivity.csv",
+      "bytes": 45120,
+      "sha256": "ee3cb0b57e34164025f939cb654ade15f3bb4bf085defe94c5cf787d49cc4fcb"
+    },
+    {
+      "path": "results/industry_summary.csv",
+      "bytes": 58457,
+      "sha256": "b5afd4550a6c1c297532d7a884f6d542592201964a1b7ea741aeb63d825e4a44"
+    },
+    {
+      "path": "results/issuer_proxy_annual.csv",
+      "bytes": 2302170,
+      "sha256": "96740910a0cefd316921060478cbe53200cdf97a3ebb2dddb27ca2ae8c116199"
+    },
+    {
+      "path": "results/issuer_proxy_primary_leaderboard.csv",
+      "bytes": 163455,
+      "sha256": "0d9ef36a6f3a54cd255bd5b5b7babcca50cb44d70123edbbd374f075c1a7eec2"
+    },
+    {
+      "path": "results/manifest.json",
+      "bytes": 3099,
+      "sha256": "25b7a650fc3721b284582f5baaa8c17e9dae0b8657bc34cf3c190a035dff2258"
+    },
+    {
+      "path": "results/primary_leaderboard.csv",
+      "bytes": 197417,
+      "sha256": "e3dd0cea8db8c6a28294bd5426828ce7ebaeef23504968e1b28912aabc0301fc"
+    },
+    {
+      "path": "results/primary_median_leaderboard.csv",
+      "bytes": 197417,
+      "sha256": "a98a966248b957fc397a449a099785a0954d2ee191edd2222cee6474cda1d446"
+    },
+    {
+      "path": "results/sector_annual.csv",
+      "bytes": 33853,
+      "sha256": "99b712769fbc7897887454c21faaed72a36fdccc3d18344e5a29501499258b48"
+    },
+    {
+      "path": "results/sector_decade_persistence.csv",
+      "bytes": 102,
+      "sha256": "128a8bc9d474f1233f23f8e749f9eed3fb4cd0d560990c9c85e919a32d52c7b4"
+    },
+    {
+      "path": "results/sector_decades.csv",
+      "bytes": 6864,
+      "sha256": "4f8c0c8246f4bd1470dea1e340afbb3c6cdad97836059412c3cb8f767e7dd074"
+    },
+    {
+      "path": "results/sector_summary.csv",
+      "bytes": 4125,
+      "sha256": "eb276ee939c82b7ad0760ecb088be7b45654e51d63c0b41bc0aa91d97276ceb2"
+    },
+    {
+      "path": "results/security_decade_persistence.csv",
+      "bytes": 226,
+      "sha256": "413053ff25b38e734d989b66432e8e6293b6acbbee88321808bbe0d8ff4d552a"
+    },
+    {
+      "path": "results/security_decades.csv",
+      "bytes": 588317,
+      "sha256": "4295d6c0c66335456ac6c014174103ade367766946eb390ef442960afb6ee4e5"
+    },
+    {
+      "path": "results/security_identity_audit.csv",
+      "bytes": 53192,
+      "sha256": "1e8c3d47d4db286dffdb786ae7606c3ccdc6d1854827f149411d0140aa5ab691"
+    },
+    {
+      "path": "results/status_counts.csv",
+      "bytes": 3437,
+      "sha256": "fd1c515a5e8d662004d4359ca8aeafbc730bae97bae93007191703920c134d28"
+    },
+    {
+      "path": "results/strict_start_cohort_leaderboard_1971_2026.csv",
+      "bytes": 164566,
+      "sha256": "e2bced64ecebbd2acf40f4124cea3c8c241128584c8e4dc2ea706c350f7acb59"
+    },
+    {
+      "path": "results/yearly_coverage.csv",
+      "bytes": 2330,
+      "sha256": "b7b92c6d0064b5e22d9e436ddb5fe18073b374299e68f320db936ce3cc3056e9"
+    },
+    {
+      "path": "test_rank_sp500.py",
+      "bytes": 640,
+      "sha256": "9910af50b704cb5b133d9c27d1d031f6214433f279f5749a4f3fe6914fac2eb2"
+    }
+  ],
+  "git_included": [
+    "README.md",
+    "fetch_industries.py",
+    "rank_sp500.py",
+    "requirements.txt",
+    "results/industry_decade_persistence.csv",
+    "results/industry_summary.csv",
+    "results/manifest.json",
+    "results/sector_decade_persistence.csv",
+    "results/sector_summary.csv",
+    "results/security_decade_persistence.csv",
+    "results/status_counts.csv",
+    "results/yearly_coverage.csv",
+    "test_rank_sp500.py"
+  ]
+}

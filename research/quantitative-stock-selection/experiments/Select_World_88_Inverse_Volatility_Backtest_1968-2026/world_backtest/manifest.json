@@ -1,0 +1,12 @@
+{
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "pyarrow": "25.0.1",
+  "hashes": {
+    "adjusted_prices.parquet": "11e3cf9e17a529876641602ef6b5c4dbc0302ed50a425407844004be608ca62f",
+    "adjusted_prices_uncorrected.parquet": "071171d83723bfdf1c267b64cdbf56ad1f42a8002ecbe13b6c595f3b24f6d6e3",
+    "unfiltered_prices.parquet": "b593613bde979542d1f493ebc35158d401c9b5c4717deab85fa4cfe29258eaf3",
+    "candidates.csv": "2a8e8d12781bf61ba43bfe44d4e743f2ff8521df1a342567fa6df9feab148125",
+    "DTB3.csv": "5f42b46cec79ec0216fe37bbe358866ced3317848ce479ad82d9ee6a1d19584f"
+  }
+}

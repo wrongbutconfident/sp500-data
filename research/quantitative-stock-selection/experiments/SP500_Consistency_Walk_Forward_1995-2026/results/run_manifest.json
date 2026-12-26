@@ -1,0 +1,12 @@
+{
+  "input_sha256": {
+    "first_day_marks.csv": "f3cb1af5c3ca001680036ba21d452137b100acdb1ad6710e9a12737208a688ca",
+    "prior_study_methodology.md": "7681078232cc0c10b0540af552f2728fa3405366d6ede6cb5d3943ceb8a3c242",
+    "cap_weighted_total_return.csv": "9311094b3fc658614d4acb67940423fcd99acf29f19f6bbbe1eb4aab384a9fa9",
+    "cohort.csv": "5675e2052c9b02f8b44756a74cbd33425fde456c390a3add7fd0aa4d44032547",
+    "prior_study_manifest.json": "25b7a650fc3721b284582f5baaa8c17e9dae0b8657bc34cf3c190a035dff2258",
+    "2026_supplied_rankings.csv": "e8b36e969a5f2a30f8eb22893d26f5c198fccbcc4d0dd9390bbae82b3e35e80f"
+  },
+  "pandas": "2.2.3",
+  "numpy": "2.3.5"
+}

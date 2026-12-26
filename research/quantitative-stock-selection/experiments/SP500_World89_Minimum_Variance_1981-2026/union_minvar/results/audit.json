@@ -1,0 +1,21 @@
+{
+  "max_abs_baseline_difference": {
+    "CAGR": 0.0,
+    "vol": 0.0,
+    "Sharpe": 0.0,
+    "DD": 0.0
+  },
+  "annual_target_signals": {
+    "SP500": 46,
+    "SP500_matched": 46,
+    "Union": 46,
+    "World89": 29
+  },
+  "all_targets_unique_50": true,
+  "all_target_variance_shares_sum_to_one": true,
+  "membership_audit_pass": true,
+  "union_higher_return_years": 25,
+  "union_lower_vol_years": 35,
+  "union_higher_return_years_matched": 25,
+  "union_lower_vol_years_matched": 37
+}

@@ -1,0 +1,167 @@
+{
+  "archive": "SP500_Minimum_Correlation_and_Variance_1981-2026.zip",
+  "archive_sha256": "ffff0f33fad0a237bff70bc86b25d64d5aba862695948ae5a0d8601506586b6d",
+  "archive_bytes": 39379736,
+  "entries": [
+    {
+      "path": "diversification_delivery/prior_frequency_summary.csv",
+      "bytes": 1432158,
+      "sha256": "9a9e3d07bdc06544910d0cc61ef041f4d2486a6ddd7a05bee4e3ce7526c46671"
+    },
+    {
+      "path": "diversification_delivery/cap_weighted_total_return.csv",
+      "bytes": 683,
+      "sha256": "5c76bcab28ad8af81ffa011ede0daa802a6b61b9900b93db6584dc5c0f418f12"
+    },
+    {
+      "path": "diversification_delivery/extra_comparison.txt",
+      "bytes": 4477,
+      "sha256": "bf1766bef99010e0e584cb9785f7fd4d116ea04bd99aa4d6ee4aae8de314e73f"
+    },
+    {
+      "path": "diversification_delivery/results/audit.json",
+      "bytes": 628,
+      "sha256": "b9ac1ff4a7b6b88e565c69d9fd54221bfcb1cf42bb96f07b8d92389366831cd7"
+    },
+    {
+      "path": "diversification_delivery/results/objective_cap_means.csv",
+      "bytes": 882,
+      "sha256": "d6cc57870a9b98cbb53ae0a1fc9aa8ad9f40683e82c853a40a58c12f470a069b"
+    },
+    {
+      "path": "diversification_delivery/results/summary.csv",
+      "bytes": 11583026,
+      "sha256": "ba07bd1a4d042f35005621e8b3d4796fe868d714480b76cd8f5293595a0dd12b"
+    },
+    {
+      "path": "diversification_delivery/results/annual.csv",
+      "bytes": 18348829,
+      "sha256": "6725c9f08870f998046c6c5bf47fa144640f5310ba0519131f370f7a3f04efca"
+    },
+    {
+      "path": "diversification_delivery/results/full_rankings.csv",
+      "bytes": 1114117,
+      "sha256": "418dae974b57f8df331a1603b80de500abb11715f82be77731f96bc5726618fe"
+    },
+    {
+      "path": "diversification_delivery/results/manifest.json",
+      "bytes": 1347,
+      "sha256": "4aa9fb31b153c1a76882a1224b1b65dd67d441226a957211fca0ee67b75f1d78"
+    },
+    {
+      "path": "diversification_delivery/results/events.csv.gz",
+      "bytes": 10006744,
+      "sha256": "a21c837cb1ae401c4952ca27aeae4fc711656a3f351c22cc9e54f269ed4b5349"
+    },
+    {
+      "path": "diversification_delivery/results/forecast_summary.csv",
+      "bytes": 25693,
+      "sha256": "a4b73b8fa35153c967581fea5f095fa5f9faba706e5079cbe4a46204c8ad53b1"
+    },
+    {
+      "path": "diversification_delivery/results/execution_reconciliation.csv",
+      "bytes": 366,
+      "sha256": "f077e189ce5a68c8560250092e4ce8a02993a67800fbc0c88bba3147f1241c04"
+    },
+    {
+      "path": "diversification_delivery/results/prior_forward_diagnostics.csv.gz",
+      "bytes": 411835,
+      "sha256": "e1b812cd740e16e3f1f28f178ddf7943c2cd7b2cc54afae7210999be486e7058"
+    },
+    {
+      "path": "diversification_delivery/results/annual_membership_audit.csv",
+      "bytes": 703,
+      "sha256": "f67b5491db5b92200d3aa91800955187dd1d92fd64abe16e15c778c6d10aa257"
+    },
+    {
+      "path": "diversification_delivery/results/selection_means.csv",
+      "bytes": 749,
+      "sha256": "76743f7b5e39030d596e3e30428280793e39322150cd57e7e759d33dcd3e01ed"
+    },
+    {
+      "path": "diversification_delivery/results/forward_diagnostics.csv.gz",
+      "bytes": 4171384,
+      "sha256": "533e700a9686ad22e32435230758acdf75b0fa40fdf5ab2a0af42f3de2bd9198"
+    },
+    {
+      "path": "diversification_delivery/results/selection.csv",
+      "bytes": 5580752,
+      "sha256": "58ba64d2af0285e88ed34afeb06deaa27415e3e4e6b4b5cf5dde55735d56801f"
+    },
+    {
+      "path": "diversification_delivery/results/holdings.csv.gz",
+      "bytes": 15728013,
+      "sha256": "aed6d04726b8a67c2f820370e55f0a964e41049e6b6e632f4953e256ee8d2641"
+    },
+    {
+      "path": "diversification_delivery/benchmark.py",
+      "bytes": 4647,
+      "sha256": "2ccb2471b81033251a3122a3188afded5450991b02eeb2c7de28aaf21cab252d"
+    },
+    {
+      "path": "diversification_delivery/README.md",
+      "bytes": 8301,
+      "sha256": "a1a791fddd0b9bbcde6ae608667ecf8e02dbbe53a9a4673781fcfb5eb603da16"
+    },
+    {
+      "path": "diversification_delivery/experiment.py",
+      "bytes": 11562,
+      "sha256": "311bae7b3fd3128df0d1ca81b07f2cf8579f138a7a919b4ec6eb3e7134a89e50"
+    },
+    {
+      "path": "diversification_delivery/audit.py",
+      "bytes": 2428,
+      "sha256": "c49d4ed4235d9a053437665c5ad7df949b77ba6c1c1c2f21910cbb26f4f9ff26"
+    },
+    {
+      "path": "diversification_delivery/daily_paths_sha256.txt",
+      "bytes": 114,
+      "sha256": "6fa2a4549a5e1bf2608e12ebb7d7d215feeb8a15d5984f3f33f923da636840cf"
+    },
+    {
+      "path": "diversification_delivery/prior_frequency_manifest.json",
+      "bytes": 1324,
+      "sha256": "4640d8417881d6af716a8b0c54bff795a733500a6e31f11a6ef3463131ba1b6c"
+    },
+    {
+      "path": "diversification_delivery/optimizer.cpp",
+      "bytes": 5487,
+      "sha256": "e5ae459c13743732811341fb4b62b6ba151a73ad4036eecf8692a608747cb29f"
+    },
+    {
+      "path": "diversification_delivery/extra_compare.py",
+      "bytes": 1498,
+      "sha256": "f1e264c1f893ba5b0a53848f8f9e00947c671f7b4490d84415431df3805dd3e3"
+    },
+    {
+      "path": "diversification_delivery/comparison.txt",
+      "bytes": 7844,
+      "sha256": "8f25b9dba41fae5445b9d10ab19c1ab806ba8b6dc3b31cc0562cb6e0e03f8813"
+    },
+    {
+      "path": "diversification_delivery/compare.py",
+      "bytes": 3032,
+      "sha256": "31047dafaa48169449451452887d1a811281da84343aa05c7cae913dce426e7e"
+    }
+  ],
+  "git_included": [
+    "diversification_delivery/extra_comparison.txt",
+    "diversification_delivery/results/audit.json",
+    "diversification_delivery/results/objective_cap_means.csv",
+    "diversification_delivery/results/manifest.json",
+    "diversification_delivery/results/forecast_summary.csv",
+    "diversification_delivery/results/execution_reconciliation.csv",
+    "diversification_delivery/results/annual_membership_audit.csv",
+    "diversification_delivery/results/selection_means.csv",
+    "diversification_delivery/benchmark.py",
+    "diversification_delivery/README.md",
+    "diversification_delivery/experiment.py",
+    "diversification_delivery/audit.py",
+    "diversification_delivery/daily_paths_sha256.txt",
+    "diversification_delivery/prior_frequency_manifest.json",
+    "diversification_delivery/optimizer.cpp",
+    "diversification_delivery/extra_compare.py",
+    "diversification_delivery/comparison.txt",
+    "diversification_delivery/compare.py"
+  ]
+}
