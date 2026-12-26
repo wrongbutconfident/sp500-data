@@ -1,0 +1,12 @@
+test_coordinated_sign_and_prefix (test_experiment.Tests.test_coordinated_sign_and_prefix) ... ok
+test_corr (test_experiment.Tests.test_corr) ... ok
+test_history_excludes_overlap (test_experiment.Tests.test_history_excludes_overlap) ... ok
+test_holm (test_experiment.Tests.test_holm) ... ok
+test_independent_no_event (test_experiment.Tests.test_independent_no_event) ... ok
+test_loo_regression (test_experiment.Tests.test_loo_regression) ... ok
+test_roster (test_experiment.Tests.test_roster) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.088s
+
+OK
