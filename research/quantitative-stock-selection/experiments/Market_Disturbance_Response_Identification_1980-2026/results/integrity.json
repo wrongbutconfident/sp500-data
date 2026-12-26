@@ -1,0 +1,20 @@
+{
+  "fingerprint_rows": 176834,
+  "causal_member_rows": 173671,
+  "events": 1804,
+  "observed_member_rows": {
+    "beta": 173263,
+    "corr": 173263,
+    "cov": 173263,
+    "exposure": 173263,
+    "post_return": 171992,
+    "recovery_days": 171992
+  },
+  "prediction_rows": 56459,
+  "events_with_predictions": 1779,
+  "eval_rows_2011_2025": 23544,
+  "unique_keys": true,
+  "label_embargo": true,
+  "direct_history_checks": 3600,
+  "optimizer_not_run": "No positive correction-supported primary gain"
+}
