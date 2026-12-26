@@ -1,0 +1,20 @@
+{
+  "sources": {
+    "sp500_returns.parquet": "671ec1ea684b170a5ce4f9358b2b27e7b4d59eebb3d0dd8f0b93863925ec2db4",
+    "membership.parquet": "24b0c3f6aaf82765e58d7567ac596a2dc1a1170331b3ec38ec512908a116d241",
+    "benchmark_returns.parquet": "c78b2068d03155076dbf15638fc2cee59096160f6683bbe5c32294efea69661c"
+  },
+  "mdri_fingerprints_sha256": "5976071ddfbca9668be9eacf40d971673d17f0f0bf2d913981c81b53cd753c2d",
+  "rows": 282089,
+  "origins": 563,
+  "observed": 281431,
+  "first": "1979-12-31 00:00:00",
+  "last": "2026-11-30 00:00:00",
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "pyarrow": "25.0.1"
+  }
+}
