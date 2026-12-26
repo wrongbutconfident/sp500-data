@@ -1,0 +1,19 @@
+{
+  "sources": {
+    "coord/inputs/sp500_returns.parquet": "671ec1ea684b170a5ce4f9358b2b27e7b4d59eebb3d0dd8f0b93863925ec2db4",
+    "coord/inputs/membership.parquet": "24b0c3f6aaf82765e58d7567ac596a2dc1a1170331b3ec38ec512908a116d241",
+    "coord/inputs/benchmark_returns.parquet": "c78b2068d03155076dbf15638fc2cee59096160f6683bbe5c32294efea69661c",
+    "coord/results/events.csv": "c0993e431310e5ddf6b94faaebc723d8efebf56425d21893a754917289e45d76",
+    "coord/results/event_ledger.parquet": "f752ade303e9a63810a497b82d523e5423100fd98fc9d2ed8a7121f887dce3c7"
+  },
+  "reconstruction_max_error": 3.9380360083941714e-07,
+  "rows": 176834,
+  "events": 1804,
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "pyarrow": "25.0.1"
+  }
+}
