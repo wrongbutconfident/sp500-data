@@ -1,0 +1,1 @@
+PASS: threshold, event evidence, earliest eligibility, no overlapping ticker intervals, and independently reconstructed roster/qualification on sampled sessions.
