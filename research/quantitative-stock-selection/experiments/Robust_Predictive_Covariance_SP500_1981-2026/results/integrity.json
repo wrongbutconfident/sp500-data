@@ -1,0 +1,10 @@
+{
+  "unique_holdings": true,
+  "weights": true,
+  "prior_exact": true,
+  "robust_dominates_seeds": true,
+  "primary_tests": 10,
+  "rows": 1518,
+  "holdings": 75900,
+  "selection_dates": 46
+}
